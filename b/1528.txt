@@ -1,0 +1,3943 @@
+Pride and Prejudice, a Play Founded on Jane Austen's Novel	Steele MacKaye	11:ACT I|21:I should not mind anything at all.|31:I had to practise with Lydia.|71:I am perfectly convinced, Mr. Darcy, that you have no defect|75:I was admiring your daughter's work, Madam.|91:I shall respect your confidence, Mr. Wickham.|94:I will not trust myself on that subject.|116:I have, sir.|119:I have no criticisms for the arrangements.|124:I am not in the habit of insisting with Darcy.|128:I dare say you will find him very agreeable.|138:I do not dance the reel, Colonel Forster.|156:I hope not.|181:ACT III|209:I fear the apothecary might object.|211:I hope you are pleased with Kent, Miss Elizabeth.|223:I have only met Colonel Fitzwilliam since coming here.|226:I am not one and twenty.|250:I am grieved, Miss Bennet. Grieved indeed!|256:ACT IV|280:I must run and tell mamma.|283:I think there cannot be too little said on that subject.|292:I never heard that it was.|297:I will make no promise of the kind.<align=center><b>PRIDE AND PREJUDICE</b></align>
+
+
+<align=center><b>A PLAY</b></align>
+
+
+<align=center><b>PRIDE AND PREJUDICE</b></align>
+
+
+<align=center><b>A PLAY</b></align>
+
+
+<align=center><b>FOUNDED ON JANE AUSTEN'S NOVEL</b></align>
+
+	<i>BY</i>
+
+<align=center><b>MRS. STEELE MACKAYE</b></align>
+
+
+<align=center><b>NEW YORK DUFFIELD AND COMPANY</b></align>
+<align=center><b>1906</b></align><align=center><b>COPYRIGHT, 1906, BY DUFFIELD &</b></align>
+<align=center><b>COMPANY.</b></align>
+
+	Published September, 1906.
+	———
+
+<align=center><b>SPECIAL COPYRIGHT NOTICE.</b></align>
+
+	This play is fully protected by copyright,
+all requirements of the
+	law having been complied with.
+Performances may be given only with
+	the written permission of Duffield &
+Company, agents for Mrs.
+	Steele Mackaye, owner of the acting
+rights.
+
+	Extract from the law relating to copyright:
+
+	"SEC. 4996. Any person publicly
+performing or representing any
+	dramatic or musical composition for
+which a copyright has been	obtained, without the consent of the
+proprietor of said dramatic or
+	musical composition or his heirs or
+assigns, shall be liable for
+	damages therefor, such damages in all
+cases to be assessed at such
+	sum not less than one hundred dollars for
+the first and fifty
+	dollars for every subsequent performance
+as to the Court shall
+	appear just. If the unlawful performance
+and representation be
+	wilful and not for profit, such person or
+persons shall be guilty
+	of a misdemeanor, and upon conviction
+be imprisoned for a period
+	not exceeding one year."
+
+
+<align=center><b>PERSONS OF THE PLAY</b></align>
+
+	MR. DARCY—(OF PEMBERLEY,
+DERBYSHIRE). <i>"Possessed of a fine tall</i>
+	person, handsome features, noble mien,and ... ten thousand a year
+	... clever ... haughty, reserved and
+fastidious; his manners,
+	though well-bred, were not inviting.
+'Some people call him proud,'
+	said Mrs. Reynolds, the housekeeper at
+Pemberley, 'but I am sure I
+	never saw anything of it.... He is the best
+landlord and the best
+	master that ever lived.'"
+
+	MR. BINGLEY—(OF NETHERFIELD,
+HERTFORDSHIRE, DARCY'S FRIEND).
+	<i>"Just what a young man ought to be;</i>
+<i>sensible and good-humoured,</i>
+	lively ... such happy manners! So much
+ease, with such perfect good
+	breeding.... Also handsome, which a
+young man ought likewise to be
+	if he possibly can."
+
+	COLONEL FITZWILLIAM—(COUSIN TO
+DARCY). <i>"About thirty, not</i>
+	handsome, but in person and addressmost truly the gentleman."
+
+	MR. BENNET—(OF LONGBOURN). <i>"An</i>
+<i>odd mixture of quick parts,</i>
+	sarcastic humour, reserve and caprice.
+He was fond of the country
+	and of books, and from these tastes had
+arisen his principal
+	enjoyments."
+
+	MR. COLLINS—(A COUSIN OF MR.
+BENNET, AND NEXT IN THE ENTAIL OF
+	LONGBOURN ESTATE.) <i>"A tall, heavy-</i>
+<i>looking young man of</i>
+	five-and-twenty. His air was grave and
+stately, and his manners
+	very formal. His veneration for his
+patroness, Lady Catherine de
+	Bourg, mingling with a very good opinion
+of himself and of his
+	authority as a clergyman ... made him
+altogether a mixture of pride
+	and obsequiousness, self-importance and
+humility."	SIR WILLIAM LUCAS—(AN INTIMATE
+FRIEND AND NEIGHBOUR OF THE
+	BENNETS). <i>"Formerly in trade in Meryton</i>
+<i>... he had risen to the</i>
+	honour of knighthood by an address to
+the King during his
+	mayoralty. The distinction had ... given
+him a disgust to his
+	business, and, ... quitting it, he had
+removed ... to Lucas Lodge,
+	where he could think with pleasure of his
+own importance, and ...
+	occupy himself solely in being civil to all
+the world."
+
+
+<align=center><b>COLONEL FORSTER—(THE COLONEL OF</b></align>
+<align=center><b>THE REGIMENT STATIONED AT</b></align>
+<align=center><b>MERYTON).</b></align>
+
+	MR. WICKHAM—(AN OFFICER IN THE
+REGIMENT). <i>"Endowed with all the</i>
+	best parts of beauty—a fine countenance,
+a good figure, and a very	pleasing address. As false and deceitful as
+he is insinuating."
+
+
+<align=center><b>MR. DENNY—(ANOTHER OFFICER IN</b></align>
+<align=center><b>THE REGIMENT).</b></align>
+
+
+<align=center><b>HARRIS—(THE BUTLER AT</b></align>
+<align=center><b>LONGBOURN).</b></align>
+
+	MRS. BENNET—(THE WIFE OF MR.
+BENNET). <i>"A woman of mean</i>
+	understanding, little information, and
+uncertain temper. When she
+	was discontented she fancied herself
+nervous. The business of her
+	life was to get her daughters married; its
+solace was visiting and
+	news."
+
+	JANE—(ELDEST DAUGHTER OF MR. AND
+MRS. BENNET). <i>"She united with</i>
+	great strength of feeling a composure oftemper and a uniform
+	cheerfulness of manner. Her mild and
+steady candour always pleaded
+	allowances, and urged the possibility of
+mistakes."
+
+	ELIZABETH—(THEIR SECOND
+DAUGHTER). <i>"Although not so handsome as</i>
+	Jane, her face was rendered uncommonly
+intelligent by the beautiful
+	expression of her dark eyes. She had a
+lively, playful disposition,
+	which delighted in anything ridiculous,
+with more quickness of
+	observation and less pliancy of temper
+than her sister. There was a
+	mixture of sweetness and archness in her
+manner which made it
+	difficult for her to affront anybody."
+
+	LYDIA—(THEIR YOUNGEST DAUGHTER).
+<i>"A stout, well-grown girl of</i>
+	fifteen, with a fine complexion and a
+good-humoured countenance—a	favourite with her mother, whose
+affection had brought her into
+	public at an early age."
+
+	LADY LUCAS—(THE WIFE OF SIR
+WILLIAM). <i>"Not too clever to be a</i>
+	valuable neighbour to Mrs. Bennet."
+
+	CHARLOTTE LUCAS—(DAUGHTER OF SIR
+WILLIAM AND LADY LUCAS). <i>"A</i>
+	sensible, intelligent young woman, about
+twenty-seven, ...
+	Elizabeth's intimate friend."
+
+	MISS BINGLEY—(SISTER OF MR.
+BINGLEY). <i>"A very fine lady ... but</i>
+	proud and conceited."
+
+	LADY CATHERINE DE BOURG—(AUNT OF
+DARCY AND PATRONESS OF MR.
+	COLLINS). <i>"A tall, large woman, with</i>
+<i>strongly marked features,</i>
+	which might once have been handsome.
+Her air was not	conciliating.... Whatever she said, was
+spoken in so authoritative
+	a tone as marked her self-importance."
+
+
+<align=center><b>HILL—(THE HOUSEKEEPER AT</b></align>
+<align=center><b>LONGBOURN).</b></align>
+
+
+<align=center><b>MARTHA—(THE MAID AT MR.</b></align>
+<align=center><b>COLLINS'S PARSONAGE).</b></align><align=center><b>ACT I</b></align>
+
+
+<align=center><b>THE DRAWING-ROOM AT LONGBOURN</b></align>
+
+
+<align=center><b>ACT II</b></align>
+
+
+<align=center><b>THE ORANGERY AT NETHERFIELD</b></align>
+
+
+<align=center><b>ONE MONTH LATER</b></align>
+
+
+<align=center><b>ACT III</b></align>
+
+
+<align=center><b>MR. COLLINS'S PARSONAGE AT</b></align>
+<align=center><b>HUNSFORD</b></align><align=center><b>THREE MONTHS LATER</b></align>
+
+
+<align=center><b>ACT IV</b></align>
+
+
+<align=center><b>THE SHRUBBERY AT LONGBOURN</b></align>
+
+
+<align=center><b>ONE WEEK LATER</b></align>
+
+
+<align=center><b>PLACE: ENGLAND TIME: 1796</b></align>
+
+	"In the novels of the last hundred years
+there are vast numbers of
+	young ladies with whom it might be a
+pleasure to fall in love,—but
+	to live with and to marry, I do not know
+that any of them can come
+	into competition with <i>Elizabeth</i>
+<i>Bennet."—GEORGE</i> SAINTSBURY.
+	Preface to the Peacock Edition of "Pride
+and Prejudice."<align=center><b>ACT I</b></align>
+
+
+<align=center><b>PRIDE AND PREJUDICE</b></align>
+
+
+<align=center><b>A PLAY</b></align>
+
+
+<align=center><b>ACT I</b></align>
+
+	<i>The drawing-room at Longbourn. At the back, wide glass doors open upon a terrace which overlooks an English landscape. It is winter, and coals are burning in the fireplace. On each side of the glass doors are rounded recesses with windows. On one side of the room a door opens into the library. On the other side is a door to the hall—the chief entrance of the house. The room is handsomely furnished in eighteenth century style.</i> MR. <i>and</i> MRS. BENNET <i>are discovered sitting on either side of the table.</i> MRS. BENNET <i>is</i><i>knitting—MR.</i> BENNET <i>reading.</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[After a slight pause and laying down her knitting.]</i>
+	My dear Mr. Bennet, did not you hear me? Did you know that Netherfield Park is let at last?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Continues reading and does not answer.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Impatiently.]</i> Do not you want to know who has taken it?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Ceases reading and looks up at her with an amused smile.]</i> You want to tell me, and I have no objection to hearing it.<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[With animation.]</i> Why, my dear, you must know Lady Lucas says that Netherfield is taken by a young man of large fortune from the North of England. His name is Bingley, and he is <i>single,</i> my dear. Think of that, Mr. Bennet! A single man of large fortune; four or five thousand pounds a year. What a fine thing for our girls!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	How so? How can it affect them?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	My dear Mr. Bennet, how can you be so tiresome! You must know that I am thinking of his marrying one of them.<align=center><b>MR. BENNET.</b></align>
+
+	Is that his design in settling here?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Design!—Nonsense! How can you talk so? But it is very likely that he will fall in love with one of them, and therefore you must visit him as soon as you can. Consider your daughters, Mr. Bennet! Only think what an establishment it would be for one of them! Sir William and Lady Lucas are determined to go merely on that account. Indeed you must go, for it will be impossible for us to visit him if <i>you</i> do not.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Who has risen during this last speech and now stands with his back to the fire, facing</i> MRS. BENNET.] You are overscrupulous, surely. I dare say Mr. Bingley will be very glad to see you, and Iwill send a few lines to assure him of my hearty consent to his marrying whichever he chooses of the girls—though I must throw in a good word for my little Lizzy.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Sharply.]</i> I desire you will do no such thing! Lizzy is not a bit better than the others. She is not half as handsome as Jane, nor as good-humoured as Lydia. But you are always giving her the preference.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Not unless she deserves it, my dear. But in this particular instance my poor little Lizzy is the only one who is unprovided for. Lydia and the others belong in the schoolroom, and you tell me that Mr. Collins has already spoken for Jane.<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, that odious Mr. Collins! I wish he had never come here. I wish I might never hear his name again!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Mr. Collins odious! You surprise me! I thought that he had won your full approval.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Fretfully.]</i> Oh, well, since he had to be your cousin, and since you <i>will</i> not do anything about the entail, I suppose it will be a mercy if he does marry Jane. <i>[Half crying.]</i> But I do think, Mr. Bennet, it is the hardest thing in the world that we have no son of our own, so that your property has to be entailed away from your own wife and children, so if you should die, we may all be turned out of the house whenever this Mr. Collins pleases. <i>[In bewailing tone.]</i> Hecertainly does seem to have all the luck in the world. Here he has just got this good living from that grand Lady Catherine de Bourg.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	But, my dear, that will soon be <i>your</i> luck, as well. You forget that your daughter is to profit by it.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, perhaps. I don't know about <i>that,</i> but, <i>[With renewed excitement.]</i> I <i>do</i> know that it is too monstrous that after you are gone I shall be forced to make way for this man and live to see him master in this house!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	My dear, do not give way to such gloomy thoughts. Let us hope for better things. Letus flatter ourselves that I may be the survivor.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[This is not very consoling to</i> MRS. BENNET; <i>and therefore, instead of making answer, she goes on as before.]</i> If it was not for the entail I should not mind it.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	What should not you mind?
+
+<align=center><b>MRS. BENNET.</b></align><align=center><b>I should not mind anything at all.</b></align>
+
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Let us be thankful that you are preserved from a state of such insensibility. But it certainly is a most iniquitous affair, and nothing can clear Mr. Collins from the guilt of inheriting Longbourn. However, you know he is doing his best to mend matters. He has not only handsomely apologised for his fault, but he has now assured us of his readiness to make every possible amends by marrying one of the girls. Surely, my dear, you must acknowledge that this plan is excessively generous on his part.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Dolefully.]</i> Well, I suppose it might be worse.<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Cheerfully.]</i> Decidedly worse. With Jane so well settled, and a single man like Mr. Bingley in prospect, I think you should be quite cheerful.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Excited once more.]</i> Mr. Bingley! We shall never know Mr. Bingley. Oh, Mr. Bennet, you take delight in vexing me. You have no compassion on my poor nerves.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	You mistake, my dear. I have a high respect for your nerves. They are my old friends. I have heard you mention them with consideration these twenty years at least.<align=center><b>MRS. BENNET.</b></align>
+
+	Ah! You do not know what I suffer.
+
+<align=center><b>LYDIA.</b></align>
+
+	<i>[Bursting into the room, followed by</i> JANE.] Oh, that horrid practice! <i>[Looking back at</i> JANE.] Jane does so keep me at it. <i>[Throwing herself into a chair.]</i> La, I'm tired to death.
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Who sees that her mother is half crying, goes and stands behind her chair, puts her hand affectionately on her shoulder, and bends over her.]</i> Does your head ache, mamma?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Of course my head aches. Your father is so teasing. I cannot persuade him to call onMr. Bingley at Netherfield, so I suppose we shall never know him.
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Smiling.]</i> But you forget, mamma, that we shall meet him at the assemblies, and Lady Lucas has promised to introduce him.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	I do not believe Lady Lucas will do any such thing. She has daughters of her own. She is a selfish, hypocritical woman, and I have no opinion of her.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	No more have I, and I am glad to find that you do not depend on her serving you.<align=center><b>MRS. BENNET.</b></align>
+
+	I may have to depend on her after all, Mr. Bennet, since you will do nothing to help me. <i>[Fretfully to</i> LYDIA, <i>who has been yawning and coughing.]</i> Don't keep coughing, Lydia, for Heaven's sake! Have a little compassion on my nerves.
+	[LYDIA <i>pouts and looks unutterable things.]</i>
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Lydia has no discretion in her coughs. She times them ill.
+
+<align=center><b>LYDIA.</b></align>
+
+	I do not cough for my own amusement, papa. Jane, when is your next ball?<align=center><b>JANE.</b></align>
+
+	To-morrow fortnight.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Starting excitedly.]</i> Ay, so it is—and Lady Lucas does not come back till the day before. So you see it will be impossible for her to introduce Mr. Bingley, for she will not know him herself.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Then, my dear, you may have the advantage of your friend, and <i>you</i> can introduce Mr. Bingley to <i>her.</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Impossible, Mr. Bennet, when I am not acquainted with him myself. How can you be so teasing?<align=center><b>MR. BENNET.</b></align>
+
+	I honour your circumspection. A fortnight's acquaintance is certainly very little. But if <i>we</i> do not venture, somebody else will, and if <i>you</i> decline the office <i>I</i> will take it upon myself.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[As the two girls stare at their father.]</i> Oh, nonsense—nonsense! I am sick of Mr. Bingley!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	I am sorry to hear that; but why did not you tell me so before? If I had known as much a week ago, I certainly should not have called upon him.<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Springing from her chair and throwing her arms about</i> MR. BENNET'S <i>neck.]</i> What! You have really called upon him? Oh, how good in you, my dear Mr. Bennet!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	It is very unlucky; but as I have actually paid the visit—and as he will very likely return it at any time, and bring his friend, Mr. Darcy, with him—we cannot now avoid the acquaintance of Mr. Bingley and his party.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, my dear Mr. Bennet, I was sure you loved your girls too well to neglect such an acquaintance. [MR. BENNET <i>deftly takes her hands from his shoulders. She stands looking fondly at him.]</i> Well, how pleased I am! And it was such a good joke that youshould have already paid Mr. Bingley a visit and never said a word about it.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Yes. Yes. Well, I must go to the library. <i>[He goes to the door, but stops for a moment.]</i> Now, Lydia, you can cough as much as you choose. <i>[He goes out.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Looking after</i> MR. BENNET.] What an excellent father you have, girls! <i>[Turns to the girls.]</i> I do not know how you will ever make him amends for his kindness, or me either, for that matter. At our time of life it is not so pleasant to be making new acquaintances every day. But for your sakes we would do anything. <i>[Looking about her.]</i> Where is Lizzy? Lydia, my love, where is your sister?<align=center><b>LYDIA.</b></align>
+
+	Oh, she is out walking with Charlotte Lucas and that dismal Mr. Collins.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Lizzy—out walking with Mr. Collins? Why didn't <i>you</i> go, Jane?
+
+<align=center><b>JANE.</b></align><align=center><b>I had to practise with Lydia.</b></align>
+
+
+<align=center><b>LYDIA.</b></align>
+
+	I'm sure I would have excused you. But what is Mr. Collins here for, mamma? I am sure I caught Mr. Wickham and Colonel Forster laughing at him the day we went to Meryton. Why does papa have a cousin like that?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	He really cannot help it. It is the entail, my love—[Mysteriously.] But I hope that all you girls will be very civil to him, Jane especially.
+
+<align=center><b>JANE.</b></align>
+
+	I—mamma?<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Embarrassed.]</i> Yes—my love.—You see——
+	<i>[She is interrupted by the sound of laughter outside, and</i> ELIZABETH'S <i>voice.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Very well, Mr. Collins.
+	[MRS. BENNET <i>makes a sudden awed gesture of silence to the girls, who fail to understand.</i> ELIZABETH <i>enters by the glass doors. She is dressed in winter walking costume: a large hat,—fur-trimmed pelerine, and a large muff. She stops in the doorway and looks at</i> MRS. BENNET, <i>half puzzled and smiling.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Well, what is it, mamma? What is the matter?<align=center><b>MRS. BENNET.</b></align>
+
+	Nothing. Hush! What have you done with Mr. Collins?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Laughing.]</i> Oh, Mr. Collins is safe! He has gone round to the library.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[With a sigh of relief.]</i> How providential!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking back.]</i> But I have brought someone else with me.
+	[MR. WICKHAM <i>and</i> CHARLOTTE LUCAS <i>come in gaily.]</i><align=center><b>ALL.</b></align>
+
+	<i>[Exclaiming.]</i> Oh, Mr. Wickham!
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[To</i> MRS. BENNET.] How do you do, Mrs. Bennet? This is indeed a pleasure. <i>[Going over to</i> JANE.] Miss Bennet, I am <i>so</i> glad to see you. <i>[Reproachfully.]</i> You were not with our party! <i>[To</i> LYDIA.] Why do you never come to Meryton, Miss Lydia? Mr. Denny is quite downcast.
+
+<align=center><b>LYDIA.</b></align>
+
+	<i>[Pouting.]</i> La, Mr. Denny!
+
+<align=center><b>WICKHAM.</b></align>
+
+	And many others beside him, Miss Lydia.
+	[LYDIA <i>giggles.</i> WICKHAM <i>returns to</i> MRS. BENNET.]<align=center><b>MRS. BENNET.</b></align>
+
+	Well, 'tis an age since we saw you, Mr. Wickham. What <i>have</i> you been doing?
+
+<align=center><b>WICKHAM.</b></align>
+
+	Colonel Forster keeps me so busy that I have no time for enjoyment.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, Mr. Wickham bears all the marks of an harassed and overworked man.
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Bowing to</i> ELIZABETH.] Thank you, Miss Elizabeth. You have given me the very terms I needed. <i>[To</i> MRS. BENNET.] You see before you, Mrs. Bennet, an harassed and overworked man. Miss Elizabeth will bear witness that I was on my way to a business appointment when I yielded to temptationand went off for a walk with her and Miss Lucas and their irreproachable escort.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And Miss Elizabeth will also testify that you yielded with the celerity and ease of long practice.
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Laughing; to</i> ELIZABETH.] But in this case who was the tempter?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, I will admit that Mr. Collins was partially responsible.
+	<i>[All laugh.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Come, Lizzy, you have been talking to Mr. Wickham all the morning. Now, let some ofthe rest of us have a chance. <i>[Turning to</i> WICKHAM.] You must stay to dinner, Mr. Wickham.
+
+<align=center><b>WICKHAM.</b></align>
+
+	I wish I might. That is indeed a temptation. But you know Miss Elizabeth has just reminded me of my duty.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, nobody ever minds Lizzy!
+
+<align=center><b>WICKHAM.</b></align>
+
+	Truly, I cannot to-day, Mrs. Bennet. It is too bad, but I am to meet Colonel Forster <i>[Smiling at</i> ELIZABETH] on important <i>business</i> at the Drake Farm.<align=center><b>MRS. BENNET.</b></align>
+
+	Well, I am very sorry.
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Hesitatingly.]</i> I might perhaps bring Colonel Forster in for a few moments on the way back—that is, if we return this way.
+
+<align=center><b>ALL.</b></align>
+
+	Oh, yes, do.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, indeed. Tell Colonel Forster we should be delighted to see him.
+
+<align=center><b>WICKHAM.</b></align>
+
+	Thank you, I will. But now I really must be gone. <i>[Bowing brightly to</i> JANE <i>and</i> LYDIA.] Good morning.	<i>[To</i> CHARLOTTE LUCAS.] Good morning, Miss Lucas. You must let me hear more about those clever plans of yours. I am vastly interested in them. <i>[To</i> ELIZABETH.] Good morning, Miss Elizabeth. <i>[Laughing.]</i> You must try to temper your justice with mercy the next time I join you in a walk. <i>[Pausing, he looks at</i> MRS. BENNET, <i>who is standing between her daughters.]</i> Do you know, Mrs. Bennet, that you always remind me of one of my old schoolboy phrases. <i>Filiæ pulchræ!—Mater pulchrior!</i> Good-bye.
+	<i>[He runs off laughing. He has only gone a few steps when</i> LYDIA, <i>who has been standing close to the door, runs out and calls to him.]</i>
+
+<align=center><b>LYDIA.</b></align>
+
+	Oh, Mr. Wickham!
+	[WICKHAM <i>turns and</i> LYDIA <i>runs up to him and whispers something in his ear.</i> WICKHAM <i>laughs, then shakes his finger at her, still laughing, and goes off.</i> LYDIA<i>stops outside and watches him.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	Really, mamma, I think you should speak to Lydia. She is too forward.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Nonsense! You are jealous.
+
+<align=center><b>JANE.</b></align>
+
+	Jealous! Of Lydia?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, she is no more forward than any of you. All you girls are crazy about Mr. Wickham. <i>[Indulgently.]</i> But I can't wonder at it. He certainly is a most engaging young man. What were those French words he said to me as he went out, Lizzy?<align=center><b>ELIZABETH.</b></align>
+
+	They were Latin, dear. He paid a very charming compliment to our pretty mamma. He said—The daughters are lovely, but the mother is lovelier. You know papa always says that you are handsomer than any of us.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	My dear Lizzy, I certainly have had my share of beauty, but I don't pretend to be anything extraordinary now. [MR. COLLINS <i>enters.]</i> Oh, Mr. Collins, there you are.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Bowing profoundly.]</i> I do not find Mr. Bennet in the library, Madam. Do you know where he is?<align=center><b>MRS. BENNET.</b></align>
+
+	Why, really, Mr. Collins, I can't imagine. Did you enjoy your walk?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Most assuredly, Madam. The beauties of nature, not only in the landscape, but also <i>[Bowing to</i> ELIZABETH <i>and</i> CHARLOTTE LUCAS.] in the blooming countenances of my fair companions, made our expedition a peculiarly enjoyable one.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, I am very glad of it, I am sure. <i>[To</i> JANE <i>and</i> LYDIA.] Girls, we haven't told Lizzy and Charlotte the news.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	What news, mamma?<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Looking at</i> CHARLOTTE <i>with an ill- concealed triumph.]</i> Oh, nothing of consequence, Lizzy, only your father has just told us that we may expect a visit at any time from our new neighbour, Mr. Bingley, and that friend of his who is stopping with him.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, Mr. Bingley! That will be entertaining. <i>[Suddenly with mischief she turns to</i> MR. COLLINS, <i>who all through this latter conversation has been staring at</i> JANE <i>with solemn persistence.]</i> Do not you think so, Mr. Collins?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Starting from his absorption.]</i> Eh? What? <i>[Pompously again.]</i> Excuse me, Miss Elizabeth, on what subject did you ask myopinion?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	I asked you if you didn't think it was a very pleasant thing to meet new neighbours.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Most assuredly, Miss Elizabeth, if those neighbours are possessed of those qualifications which redound to their own credit, and to the edification of their friends. Otherwise, as a clergyman, I must hesitate in my approval. <i>[To</i> MRS. BENNET.] You realise, I am sure, Madam, the caution which should ever be exercised where my amiable young cousins are concerned.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, mamma, you really should be cautious.<align=center><b>MRS. BENNET.</b></align>
+
+	Nonsense! Why, my dear Mr. Collins, we have found out all about them. Mr. Bingley and Mr. Darcy are connected with some of the most respectable families in England.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[In amazement.]</i> Mr. Darcy? Mr. Fitzgerald Darcy! My dear Madam, can it be possible that you are to be honoured by a visit from him? Respectable indeed! Why, he is the nephew of my noble patroness, Lady Catherine de Bourg. It is true that I have never yet had the honour of meeting him—but he frequently visits his aunt, and she has promised to bring him on some occasion to inspect my humble abode. I am surprised, indeed, by this civility on his part. <i>[Anxiously.]</i> I only fear there may be some mistake, for Mr. Darcy has the reputation of possessing a very natural pride of birth; but if your information isindeed to be relied upon, I think Lady Catherine would consent to my approval of this visit, provided my fair cousins will keep in mind the proper attitude of respectful humility which should be assumed toward a person of his superior station.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	We will promise you, Mr. Collins, never for one instant to forget either Mr. Darcy's exalted position or our own insignificance.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Looking at her with admiration.]</i> With that assurance, Miss Elizabeth, I think even Lady Catherine would be satisfied. So I need no longer withhold my sanction.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Curtsying.]</i> We thank you, sir.<align=center><b>MR. COLLINS.</b></align>
+
+	This is the very attitude of mind I could desire. <i>[To</i> MRS. BENNET.] I think, with your permission, I will now retire again to the library. <i>[Going over smilingly to</i> JANE.] There was a volume of Fordyce's sermons that you may remember I was reading to you in this room yesterday. I do not find it in the library. Do you know where it is? <i>[Looking about him.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	I haven't seen it, Mr. Collins. I will try to find it for you. <i>[She starts as if to go out of the room.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Wishing to leave them together.]</i> No—no, Lydia will find it. Lydia, my love, go see if you can find the sermons for Mr. Collins.
+	[LYDIA, <i>with a grimace, rises slowly from</i><i>her chair.]</i>
+
+<align=center><b>CHARLOTTE LUCAS.</b></align>
+
+	Oh, Mrs. Bennet, I am quite sure that I saw the book in the hall. I will go fetch it.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Sharply.]</i> On no account, Charlotte. Lydia will find the book. Lizzy, go and get the mud off your shoes.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Oh, I will not trouble any of you ladies.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	It is no trouble, Mr. Collins. Charlotte, if you will come with me, I have a parcel I should like to send your mother.<align=center><b>MR. COLLINS.</b></align>
+
+	But I assure you, Madam——
+
+	<i>[As they go out,</i> MRS. BENNET—looking
+<i>daggers at</i>
+	CHARLOTTE—tries <i>to keep</i> MR. COLLINS
+<i>with</i> JANE.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Lydia will find your book, Mr. Collins.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	On no account, Madam——
+
+	<i>[With awkward gallantry</i> MR. COLLINS
+<i>ushers out the</i>
+	ladies—LYDIA <i>rebellious, CHARLOTTE</i>
+<i>somewhat</i> offended.]<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With an amused smile, having watched the party vanish, turns to</i> JANE <i>and speaks to her in mock-heroic fashion.]</i> Miss Bennet! Do you realise the honour which is so soon to fall upon our humble home, and our gratefully humble selves?
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Smiling.]</i> Oh, Lizzy!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Do you really grasp in its full significance the fact that we may soon be honoured by a visit from Mr. Bingley of Netherfield and Mr. Fitzgerald Darcy, nephew of the Lady Catherine de Bourg?<align=center><b>JANE.</b></align>
+
+	Oh, Lizzy, Mr. Collins is a little pompous, but he seems a very well-meaning young man—indeed, sometimes quite agreeable.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking quizzically, but affectionately, at her sister.]</i> No one can be anything but agreeable in the mind of our dear Jane. This time, however, I quite agree with you, I am as delighted as papa with Mr. Collins. I can see that his mixture of servility and importance promises well.
+
+<align=center><b>JANE.</b></align>
+
+	And I think Mr. Bingley and Mr. Darcy promise well. If the half of what our neighbours say is true, Mr. Bingley will give us all sorts of gaieties. <i>[Slyly.]</i> Who knows? We may find him as entertaining as Mr. Wickham.<align=center><b>ELIZABETH.</b></align>
+
+	As Mr. Wickham? Then, dear Jane, we shall be rich indeed. <i>[Counting on her fingers.]</i> For hospitality—Mr. Bingley; for conversation—Mr. Wickham; for grandeur—Mr. Darcy, and the agreeable Mr. Collins!
+
+<align=center><b>JANE.</b></align>
+
+	Oh, Lizzy! Can not you let the poor man alone?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	With all my heart. I will gladly let him alone. You shall have him all to yourself. <i>[Mischievously.]</i> If only Mr. Collins knew your good opinion of him! But he is too modest to find it out for himself.<align=center><b>JANE.</b></align>
+
+	<i>[Playfully pulling</i> ELIZABETH'S <i>ear.]</i> You are a tease!
+
+<align=center><b>HARRIS.</b></align>
+
+	<i>[Entering.]</i> The two gentlemen from Netherfield have just brought their horses into the paddock, Madam.
+
+<align=center><b>JANE.</b></align>
+
+	Show them in, Harris, and speak to Mrs. Bennet at once.
+	[HARRIS <i>bows and goes out.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	They have come soon, Lizzy. Really this is very civil in them.<align=center><b>ELIZABETH.</b></align>
+
+	Uncommonly civil. Come with me, Jane. I must make myself tidy. Mud and dirty petticoats for Mr. Darcy!—Oh, that would never do.
+
+	<i>[They run off, laughing. There is a short</i>
+<i>pause. Then</i> MR. BINGLEY
+	<i>and</i> MR. DARCY <i>enter. The latter is very</i>
+<i>quiet, with an air of</i>
+	scornful hauteur. <i>BINGLEY, on</i> the
+contrary, has a gracious and
+	animated manner. <i>HARRIS ushers</i> them
+in, much impressed.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[To</i> HARRIS.] You will announce us to Mr. Bennet and the ladies.
+	[HARRIS <i>goes out.]</i>
+	Do you know, Darcy, I believe that was George Wickham we saw just now, goingtoward the Drake Farm.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Quietly.]</i> I think there is no doubt of it.
+
+<align=center><b>BINGLEY.</b></align>
+
+	But what is he doing here?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[With assumed indifference.]</i> Probably it is his regiment which is stationed at Meryton.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Excitedly.]</i> No, Darcy! You don't mean it! Why, confound it, if I had had any notion of that—I ... I....<align=center><b>DARCY.</b></align>
+
+	<i>[Contemptuously.]</i> I don't think we need mind Wickham.
+
+<align=center><b>BINGLEY.</b></align>
+
+	But I do mind! To think that I should bring you into the neighbourhood of that rascal——
+
+<align=center><b>DARCY.</b></align>
+
+	He must live somewhere, I suppose.
+
+<align=center><b>BINGLEY.</b></align>
+
+	Yes, unfortunately. But, Darcy, you are a puzzle to me.—You are, indeed! How can you speak with any charity of a man who for years abused the patience and generous kindness of your father, and who so lately has attempted against your family the most dastardly action that——<align=center><b>DARCY.</b></align>
+
+	<i>[Interrupting him with hauteur.]</i> We have already said too much of George Wickham. I prefer not to discuss him further.
+
+	[BINGLEY <i>turns away hurt and</i>
+<i>embarrassed.</i> DARCY <i>seeing the</i>
+	effect of his words and manner, goes to
+him kindly, and speaks to
+	him in a changed voice.]
+
+	Bingley, I entirely understand your indignation. Indeed, I share it so fully that I dare not trust myself to think of the man's villainy. It is better that I say nothing of him, even to you.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Moved.]</i> I am sure, I beg your pardon, Darcy.<align=center><b>DARCY.</b></align>
+
+	It is rather for me to ask yours.
+
+	<i>[There follows an awkward pause, which</i>
+<i>BINGLEY at length breaks by</i>
+	speaking in a tone of forced gaiety.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	Pretty place, this.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[With a shrug.]</i> Very small.
+
+<align=center><b>BINGLEY.</b></align>
+
+	What has the size to do with it? I think we are in luck to have such charming neighbours. You know we saw two of the young ladies going through the lane the other day. Why, Darcy, one of them is themost beautiful creature I ever beheld—and the other—the one with the dark eyes—she is uncommonly pretty. Don't you think so?
+
+<align=center><b>DARCY.</b></align>
+
+	She is tolerable, but fine eyes cannot change family connections.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Quickly.]</i> What do you mean?
+
+<align=center><b>DARCY.</b></align>
+
+	I think I have heard you say that their uncle is an attorney in Meryton.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Shortly.]</i> Yes.<align=center><b>DARCY.</b></align>
+
+	And that they have another in London who lives somewhere near Cheapside.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[With irritation.]</i> If they had uncles enough to fill all Cheapside, it wouldn't make them one jot less handsome.
+
+<align=center><b>DARCY.</b></align>
+
+	But it must materially lessen their chances of marrying men of any consideration in the world.
+
+<align=center><b>BINGLEY.</b></align>
+
+	Of marrying? You go fast, Darcy.<align=center><b>DARCY.</b></align>
+
+	Perhaps. But I am in no humour to give consequence to young ladies. I am here to please you, Bingley—and—[He <i>smiles meaningly.]</i> knowing your disposition, I think it is just as well that I came.
+
+	[BINGLEY <i>is about to reply when the door</i>
+<i>opens and</i> MRS. BENNET
+	<i>enters, followed by</i> JANE <i>and</i> ELIZABETH.
+<i>The two young men</i>
+	make ceremonious bows. <i>MRS. BENNET</i>
+<i>curtsies</i> and then advances
+	with delighted fussiness.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Good morning, gentlemen. I am so sorry that Mr. Bennet has gone for his walk.
+
+	<i>[As she looks a little puzzled from one to</i>
+<i>the other,</i> BINGLEY	<i>advances.]</i>
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	Good morning, Mrs. Bennet. I am Mr. Bingley, your new neighbour at Netherfield. This is my friend, Mr. Darcy, of Pendleton, Derbyshire. <i>[All bow and curtsy.]</i> Mr. Bennet has been so kind as to call upon us, and we are most happy to have the honour of waiting upon the ladies of his family.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	We are delighted to see you, I am sure! Mr. Bingley—Mr. Darcy—[Indicating JANE]—my eldest daughter, Miss Bennet. <i>[Indicating</i> ELIZABETH]—Miss Elizabeth Bennet.
+	<i>[The girls make low curtsies—the gentlemen bow.]</i>
+	Will not you be seated, gentlemen? <i>[The guests and ladies seat themselves.]</i> I amsure you must like Netherfield, Mr. Bingley. I do not know a place in the country that is equal to Netherfield. You will not think of quitting it in a hurry, I hope, though you have but a short lease.
+
+<align=center><b>BINGLEY.</b></align>
+
+	Whatever I do is done in a hurry, Mrs. Bennet, and therefore if I should resolve to quit Netherfield I should probably be off in five minutes. At present, however, <i>[looking intently at</i> JANE] I consider myself as quite fixed here.
+
+<align=center><b>JANE.</b></align>
+
+	It is very pleasant to have Netherfield open once more, although you must both miss London. There is so much gaiety in London.<align=center><b>DARCY.</b></align>
+
+	Yes, in a country neighbourhood you move in a confined and unvarying society.
+	[MRS. BENNET <i>looks vexed at this speech.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	But people themselves alter so much that there is something new to be observed in them forever.
+	[DARCY <i>turns and looks at</i> ELIZABETH <i>with surprise and interest.]</i>
+
+<align=center><b>BINGLEY.</b></align>
+
+	Then you are a student of character, Miss Elizabeth. It must be an amusing study.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, Lizzy always likes to watch people. <i>[Looking at</i> DARCY.] And there are plenty ofpeople about, even if you do live in the country. The country is a vast deal pleasanter than London, is not it, Mr. Bingley?
+
+<align=center><b>BINGLEY.</b></align>
+
+	When I am in the country I never wish to leave it, and when I am in town it is pretty much the same. They have each their advantages and I am equally happy in either.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Ay—that is because <i>you</i> have the right disposition. <i>[Looking at</i> DARCY.] But that gentleman seemed to think the country was nothing at all.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Quickly.]</i> Indeed, mamma, you are mistaken. You quite mistook Mr. Darcy. Heonly meant that there is not such a variety of people to be met with in the country as in town, which you must acknowledge to be true.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Certainly, my dear, nobody said there was—but as to not meeting with many people in this neighbourhood, I believe there are few neighbourhoods larger. I know we dine with four-and-twenty families.
+
+	<i>[As all become embarrassed at this</i>
+<i>speech,</i> BINGLEY <i>comes to the</i>
+	rescue.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	Yes, there are many fine estates hereabout. Can you see Sir William Lucas' place from the garden? I am not quite sure Ihave placed it.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, yes, there is a fine view of the chimneys from the terrace. Sir William is our nearest neighbour. Such an agreeable man—so genteel, and so easy—— <i>[Rising, she goes toward the glass doors.]</i> Come, Jane, we must show Mr. Bingley Sir William's chimneys.
+	[MRS. BENNET, BINGLEY, <i>and</i> JANE <i>go out upon the terrace.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Smiling mischievously.]</i> Would not you also like to see the chimneys, Mr. Darcy?
+
+<align=center><b>DARCY.</b></align>
+
+	Thank you. Like yourself, I prefer people to places.<align=center><b>ELIZABETH.</b></align>
+
+	Did I say that?
+
+<align=center><b>DARCY.</b></align>
+
+	Not precisely. But I have drawn that conclusion.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Gathering her sewing materials, begins to embroider.]</i> Well, I can laugh at people better than places, and I dearly love a laugh.
+
+<align=center><b>DARCY.</b></align>
+
+	Isn't that rather a dangerous trait, Miss Bennet? The wisest and the best of men may be rendered ridiculous by a person whose first object in life is a joke.<align=center><b>ELIZABETH.</b></align>
+
+	Certainly. But I hope I never ridicule what is wise or good. Whims and inconsistencies do divert me, I own, and I laugh at them whenever I can. <i>[Mischievously.]</i> But these, I suppose, are precisely what you are without.
+
+<align=center><b>DARCY.</b></align>
+
+	Perhaps that is not possible for anyone. But it has been the study of my life to avoid those weaknesses which often expose a strong understanding to ridicule.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And in your list of weaknesses do you include such faults as vanity and pride, for instance?<align=center><b>DARCY.</b></align>
+
+	Yes, vanity is a weakness, indeed, but <i>pride,</i> where there is a real superiority of mind—pride will be always under good regulation.
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I am perfectly convinced, Mr. Darcy, that</b></align>
+<align=center><b>you have no defect.</b></align>
+
+
+<align=center><b>DARCY.</b></align>
+
+	I have made no such pretension, Miss Bennet. I have faults enough. My temper I dare not vouch for. I cannot forget the follies and vices of others against myself. My good opinion once lost is lost forever.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	That is a failing, indeed. Implacable resentment <i>is</i> a shade in a character. But you have chosen your fault well. I really cannot laugh at it. You are safe from me.
+
+<align=center><b>DARCY.</b></align>
+
+	There is, I believe, in every disposition a tendency to some particular evil—a natural defect which not even the best educationcan overcome.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And your defect is a propensity to hate everybody.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Smiling.]</i> And yours to wilfully misunderstand them.
+
+	<i>[Voices are heard outside.</i> ELIZABETH
+<i>applies herself to her</i>
+	embroidery. <i>BINGLEY, JANE, and MRS.</i>
+<i>BENNET return</i> from the
+	terrace.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	The surrounding country is really charming, Mrs. Bennet.<align=center><b>MRS. BENNET.</b></align>
+
+	<i>We</i> think so. But you must give us a ball at Netherfield, Mr. Bingley, and then you will see that some of the people who live here are worth knowing.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Distressed.]</i> Oh, mamma!
+
+<align=center><b>JANE.</b></align>
+
+	Mamma!
+
+<align=center><b>BINGLEY.</b></align>
+
+	Certainly, Mrs. Bennet. I had already decided upon it. I told Mr. Darcy only yesterday that as soon as my sister, Miss Bingley, arrived, and Nicholas could make white soup enough, I should send out my cards. Did not I, Darcy?<align=center><b>DARCY.</b></align>
+
+	<i>[Very stiffly.]</i> I believe you did.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, that is vastly good in you, Mr. Bingley; and then, perhaps, your friend may change his mind about the country. <i>[To</i> DARCY.] You didn't come to admire Sir William's chimneys, Mr. Darcy.
+
+<align=center><b>DARCY.</b></align><align=center><b>I was admiring your daughter's work,</b></align>
+<align=center><b>Madam.</b></align>
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, you should see Jane's work. Lizzy is all for books, like her father. She is a great reader and has no pleasure in anything else. Jane, show your embroidered parrot to Mr. Bingley.
+
+<align=center><b>JANE.</b></align>
+
+
+<align=center><b>I do not think Mr. Bingley would be</b></align>
+<align=center><b>interested, ma'am.</b></align>
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Eagerly.]</i> Oh, indeed, I should, Miss Bennet; I am very much interested in parrots.—Pray show it to me.<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, and the new hand-screen. I will find it for you.
+	<i>[All three withdraw, leaving</i> ELIZABETH <i>and</i> DARCY <i>together.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	And so you are a great reader and take no pleasure in anything else?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Mamma does not understand. I deserve neither such praise nor such censure. I am <i>not</i> a great reader, and I have pleasure in many things.
+
+<align=center><b>DARCY.</b></align>
+
+	So I should have thought.<align=center><b>BINGLEY.</b></align>
+
+	<i>[Looking at the screen which he holds in his hand.]</i>
+	It is amazing to me how young ladies can have patience to be so very accomplished as they are; to think how you all paint tables and cover screens and net purses. It is quite wonderful.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Do you agree with your friend, Mr. Darcy?
+
+<align=center><b>DARCY.</b></align>
+
+	His list of the common extent of accomplishments has too much truth. But I cannot boast of knowing more than half a dozen young ladies in the whole range of my acquaintance that are really accomplished.<align=center><b>ELIZABETH.</b></align>
+
+	Then you must comprehend a great deal in your idea of an accomplished woman.
+
+<align=center><b>DARCY.</b></align>
+
+	Perhaps. To deserve the word, a woman must have a thorough knowledge of music, singing, drawing, dancing, and the modern languages. She must also possess a certain something in her air and manner of walking—the tone of her voice—her address and expression, and to all this she must yet add something more substantial—[With <i>a little bow to</i> ELIZABETH.] in the improvement of her mind by extensive reading.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Laughing.]</i> I am no longer surprised at your knowing only six accomplished women! I rather wonder at your knowingany.
+
+<align=center><b>HARRIS.</b></align>
+
+	<i>[Enters and announces.]</i> Colonel Forster and Mr. Wickham.
+	<i>[The gentlemen enter, smiling.]</i>
+
+<align=center><b>WICKHAM.</b></align>
+
+	Here I am again, Mrs. Bennet. I found that Colonel Forster had a message for the young ladies.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	I am delighted to see you. You are just in time to meet our new neighbours. <i>[Introducing the gentlemen.]</i> Colonel Forster, Mr. Wickham—Mr. Bingley, Mr. Darcy.
+
+	<i>[As the gentlemen enter,</i> MR. DARCY <i>has</i>
+<i>his back turned to them</i>	in conversation with <i>ELIZABETH. At</i> the
+sound of <i>WICKHAM'S voice</i>
+	he starts and turns so that he faces the
+latter just in time for
+	the introduction. At sight of <i>DARCY,</i>
+<i>WICKHAM starts</i> and is
+	greatly confused. <i>DARCY stiffens</i> and
+scarcely nods when <i>WICKHAM</i>
+	<i>is introduced. The whole situation is so</i>
+<i>marked that everyone</i>
+	looks on with an astonishment to which
+<i>MRS. BENNET gives</i> audible
+	expression.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, well! If ever there was a proud, stiff man——
+
+<align=center><b>JANE.</b></align>
+
+	<i>[In a dismayed whisper.]</i> Mamma!<align=center><b>BINGLEY.</b></align>
+
+	<i>[Looking distressed, speaks hurriedly.]</i> Oh, Mrs. Bennet, I'm sorry that we cannot wait for Mr. Bennet. We—we—were on the way to meet my steward—and we are already late for the appointment.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Effusively.]</i> I am very sorry you must go, Mr. Bingley. But I hope you will come again. We must engage you soon for dinner.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[In an absent and worried way.]</i> It will be a pleasure.
+	<i>[Then with bows, the party moves toward the door.]</i><align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Bustling.]</i> Your best way to the paddock is by the terrace.
+
+	<i>[The gentlemen have almost reached the</i>
+<i>glass doors when</i> MR.
+	COLLINS <i>comes in excitedly, putting</i>
+<i>himself directly in the way</i>
+	of <i>BINGLEY and DARCY.]</i>
+
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	My dear Miss Elizabeth, I have this moment found out by a singular accident that there is now in this room a near relation of my patroness Lady Catherine de Bourg. Will you present me?
+	<i>[He looks enquiringly from one to the other of the young men.]</i><align=center><b>ELIZABETH.</b></align>
+
+	Mr. Bingley, allow me to present my cousin, Mr. Collins—Mr. Darcy—Mr. Collins.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Taking almost no notice of</i> MR. BINGLEY, <i>he greets</i> MR. DARCY <i>with servile effusion.]</i> My dear sir—I trust you will pardon me for not having paid my respects before. My total ignorance of your presence here must plead my apology. <i>[Looking severely about him at the ladies.]</i> I was not informed of it. Is there any message, sir, which I could take from you to my honoured patroness—your aunt, or to your fair cousin—Miss de Bourg?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Stiffly.]</i> Thank you, I will not trouble you so far.<align=center><b>MR. COLLINS.</b></align>
+
+	It would be no trouble—but an honour and a privilege.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Disgusted, turns from him to</i> BINGLEY.] We are already very late, Bingley.
+
+<align=center><b>BINGLEY.</b></align>
+
+	Yes,—we have no time to lose.
+
+	[DARCY <i>and</i> BINGLEY <i>give passing bows</i>
+<i>and go out by the glass</i>
+	doors. <i>MR. COLLINS keeps</i> by <i>DARCY'S</i>
+<i>side</i> and, as they pass out
+	of sight, is seen still talking to him, to his
+evident annoyance.
+	All the time that the party is bidding good-
+bye to <i>BINGLEY and</i>
+	DARCY, WICKHAM <i>has been moodily</i>
+<i>standing by the fireplace.</i>	ELIZABETH <i>has evidently been concerned</i>
+<i>about him, for throughout</i>
+	the foregoing interview with <i>MR.</i>
+<i>COLLINS, she</i> has looked at
+	WICKHAM <i>from time to time.]</i>
+
+
+<align=center><b>HILL.</b></align>
+
+	<i>[Enters at the door leading to the hall.]</i> May I speak to you, Madam?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, Hill, yes. <i>[To the gentlemen.]</i> Excuse me for a moment. I will return directly. [MRS. BENNET <i>and</i> HILL <i>go out.]</i>
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Oh, Miss Bennet, Miss Elizabeth! Your aunt, Mrs. Phillips, has sent word by me that her card-party is to be on Wednesday. She hopes you will surely be there.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In a pre-occupied way, looking towards</i> WICKHAM.] Oh, yes, we shall go.
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[As he passes the piano, and looking at some music which is on the rack.]</i> Ah! Here is the song you have promised to sing to me. Pray sing it now, Miss Elizabeth.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Really, Colonel Forster, you must excuse me for to-day. Jane will play for you, instead.
+
+<align=center><b>JANE.</b></align>
+
+	Indeed, I cannot, Lizzy.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking meaningly at her.] Please,</i> Jane.
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Oh, do, I beg—Miss Bennet.
+
+	<i>[All through the following interview</i>
+<i>between</i> ELIZABETH <i>and</i>
+	WICKHAM, <i>the tinkle of the instrument is</i>
+<i>heard. During their</i>
+	conversation <i>JANE'S back</i> is <i>turned—also</i>
+<i>COLONEL FORSTER'S as</i>
+	he looks over her music—so that
+<i>ELIZABETH and WICKHAM are</i>
+	practically alone. <i>ELIZABETH returns</i> to
+her embroidery. There is
+	an awkward pause for a moment.
+<i>WICKHAM finally</i> breaks it.]<align=center><b>WICKHAM.</b></align>
+
+	How long has Mr. Darcy been in Hertfordshire, Miss Elizabeth?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Only for a very short time, I believe. He comes from Derbyshire, I understand, and has a very large property there.
+
+<align=center><b>WICKHAM.</b></align>
+
+	Yes, his estate is a noble one. A clear ten thousand per annum. I am well informed on this head—— <i>[Hesitates.]</i> I have been connected with Mr. Darcy's family in a particular manner since my infancy.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Surprised.]</i> Indeed?<align=center><b>WICKHAM.</b></align>
+
+	You may well be surprised, Miss Elizabeth, at this assertion after seeing the very cold manner of our meeting just now. <i>[After a pause.]</i> Are you much acquainted with Mr. Darcy?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	No. Though I have heard of him, I met him for the first time to-day, but even on this short acquaintance I should take him to be an ill-tempered man.
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[As if he had come to a sudden decision.]</i> Miss Elizabeth, you have been a witness of Mr. Darcy's treatment of me to-day, and therefore I feel that I must, for my own justification, acquaint you with the facts of my past connection with him.<align=center><b>ELIZABETH.</b></align><align=center><b>I shall respect your confidence, Mr.</b></align>
+<align=center><b>Wickham.</b></align>
+
+
+<align=center><b>WICKHAM.</b></align>
+
+	I am sure of it. <i>[After a short pause.]</i> Mr. Darcy and I were born in the same parish. My own father, who, to be frank, was steward of the Darcy estates, gave up everything to serve the interests of the Darcy family. Mr. Darcy's father was excessively attached to me:—indeed, I was his godson. He meant to provide for me amply, and thought he had done so. I was destined for the church and Mr. Darcy's father left to me a most valuable living. But the present Mr. Darcy chose to ignore his father's will and gave the living to another man. This closed for me the career for which I was most fitted and left me with almost no means of support.<align=center><b>ELIZABETH.</b></align>
+
+	Good heavens! But how could that be? Why did not you seek legal redress?
+
+<align=center><b>WICKHAM.</b></align>
+
+	There was an informality in the terms of the will which gave me no hope from the law. Mr. Darcy's father had relied implicitly upon the honour of his son.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	But—this is quite shocking. Mr. Darcy deserves to be publicly disgraced!
+
+<align=center><b>WICKHAM.</b></align>
+
+	Sometime or other he will be, but not by me. Till I can forget his father, I can never defy or expose him.<align=center><b>ELIZABETH.</b></align>
+
+	This feeling does you honour. But what can have induced Mr. Darcy to behave so cruelly?
+
+<align=center><b>WICKHAM.</b></align>
+
+	I must attribute it in some measure to his jealousy. His father's uncommon attachment to me irritated him, but the fact is, Miss Elizabeth, as you can see, we are very different men, and he hates me.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	His disposition must be dreadful.
+
+<align=center><b>WICKHAM.</b></align><align=center><b>I will not trust myself on that subject.</b></align>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	To treat in such a manner the godson—the friend—the favourite of his father! How abominable!
+
+<align=center><b>WICKHAM.</b></align>
+
+	And yet, Miss Elizabeth, we must try to be just to him. Mr. Darcy has many good qualities. He can be both liberal and generous. He has also a brother's affection and pride which makes him a careful guardian of his sister.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, he has a sister?<align=center><b>WICKHAM.</b></align>
+
+	Yes. You will hear him cried up as the most attentive and best of brothers. Oh, Mr. Darcy can please when he chooses. Among those who are his equals he is a very different man from what he is to the less prosperous.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Contemptible!
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[Interrupting.]</i> Wickham!
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Starting.]</i> Yes, Colonel Forster.<align=center><b>COLONEL FORSTER.</b></align>
+
+
+<align=center><b>I fear we must be going.</b></align>
+
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Hurriedly to Elizabeth.]</i> Thank you for listening to me. It is hard to be misjudged.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Thank you for your confidence. It is well to know the truth.
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Well, Miss Elizabeth, I hope we shall see you all at your aunt's on Wednesday. Good morning. <i>[To</i> JANE.] Good morning, Miss Bennet. Thank you for the music. Please present my respects to Mrs. Bennet. I am sorry that we cannot wait longer.<align=center><b>WICKHAM.</b></align>
+
+	<i>[Effusively.]</i> Yes, Miss Bennet, be sure to give your mother my best regards. Good morning—[All <i>bow and curtsy. As he is leaving he speaks aside.]</i> Oh, Miss Elizabeth, may I entreat——
+
+<align=center><b>ELIZABETH.</b></align>
+
+	You may depend upon my sympathy.
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Looking at her with an understanding smile.]</i> I am most grateful.
+
+	<i>[The gentlemen go out of the door.</i> JANE
+<i>and</i> ELIZABETH <i>go into</i>
+	the recess and look from the window.
+There is a short pause.]<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Enters, flurried, and looks about her.]</i> Well, have they gone?
+
+	[MR. COLLINS <i>enters through the glass</i>
+<i>doors at the center. He</i>
+	sees <i>MRS. BENNET.]</i>
+
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Oh, Madam, I am just returned from attending on Mr. Darcy. Such a privilege! He was most condescending. I was able to tell him that Lady Catherine was very well on Saturday sennight. He is very like Lady Catherine. I am sure you must have been impressed by his distinguished manners.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, really, Mr. Collins!	<i>[A titter is heard from the recess where</i>
+<i>the girls are seated, and</i>
+	then <i>JANE'S voice.]</i>
+
+
+<align=center><b>JANE.</b></align>
+
+	Oh, Lizzy, hush!
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Hearing this, turns and discovers the two girls. Then he speaks to</i> MRS. BENNET <i>with lowered voice, as if an idea had just come to him.]</i> This meeting is most opportune. Will you kindly step this way for a moment? <i>[He draws</i> MRS. BENNET <i>aside.]</i> May I hope, Madam, for your interest with your fair daughter Jane, in the matter on which we were speaking yesterday? I would solicit the honour of a private audience with her this morning.<align=center><b>MRS. BENNET.</b></align>
+
+	Certainly, Mr. Collins. <i>[Hesitating.]</i> But there have been some changes since then. Some things have happened—I think it is right you should know, that—that Jane is very likely to be soon engaged. <i>[Encouragingly.]</i> But there is Elizabeth. I cannot take it upon myself to say—I cannot possibly answer—but I do not know of any prepossession in her case, and I am sure she can have no objection to listen to you.
+	[MRS. BENNET <i>goes to the fire and stirs it.]</i>
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[As soon as she has finished.]</i> Then Miss Elizabeth let it be, Madam. I was struck by her attitude of respectful awe when I mentioned the Lady Catherine de Bourg. Such modesty and humility of mind cannot but recommend her to my patroness.<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Looking rather astonished at this last speech, but recovering herself.]</i> Yes, my daughter Elizabeth knows what is proper. She will be very happy to listen to you. Shall I call her now?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	I think, Madam, there should be no further loss of time, as my leave of absence extends only to the coming Saturday.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Very well—[She <i>goes to the recess where the two girls are talking together.]</i> Jane, I want you upstairs. Lizzy, Mr. Collins has something he wishes to say to you.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Suspicious and dismayed.]</i> Dear ma'am, Mr. Collins must excuse me. I was just going away myself.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Now, no nonsense, Lizzy! I desire you will stay. Mr. Collins has something <i>very</i> particular to say to you. <i>[As</i> ELIZABETH <i>tries to escape.]</i> Lizzy, I insist upon your staying and hearing Mr. Collins. Come, Jane—[MRS. BENNET <i>and</i> JANE <i>go out.]</i>
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Approaching</i> ELIZABETH, <i>who does not move from the place where her mother left her.]</i> Believe me, my dear Miss Elizabeth, your modesty so far from doing you any disservice rather adds to your other perfections. But allow me to assure you that I have your respected mother's permissionfor this address. <i>[He escorts</i> ELIZABETH <i>with clumsy gallantry to the sofa, then brings a chair and seats himself opposite to her.</i> ELIZABETH <i>has recovered herself sufficiently to begin to enjoy the humour of the situation.]</i> My fair cousin, you must have at least surmised that I am about to ask you to become the companion of my life. And perhaps I had better begin by stating my reasons for this decision before I am run away with by my feelings on this subject. [ELIZABETH <i>is so overcome with laughter at this idea that she can hardly speak, or keep a decent countenance.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, I beg, Mr. Collins——
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	One moment. My reasons for marrying are, first,—that I think it a right thing for every clergyman to set the example ofmatrimony to his parish; second, I am convinced it will add very greatly to my happiness; third, it is the particular advice of that very noble lady whom I have the honour of calling patroness.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With more command of her voice.]</i> Believe me, Mr. Collins——
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Excuse me—one moment. It remains only to be told why my views were directed to Longbourn instead of to my own neighbourhood. The fact is that, being as I am to inherit this estate after the death of your father (who, however, may live many years longer), I could not satisfy myself without resolving to choose a wife from among his daughters, that the loss to them might be as little as possible, when the melancholy event took place. This has beenmy motive, my fair cousin, and I flatter myself it will not sink me in your esteem.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Mr. Collins,—I——
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Rising and approaching nearer to</i> ELIZABETH.] Still one moment more! And now nothing remains for me but to assure you, in the most animated language, of the violence of my affection. To fortune I am perfectly indifferent, and you may assure yourself that no ungenerous reproach on that score shall ever pass my lips when we are married.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Rising in her turn.]</i> You are too hasty, sir! You forget that I have made no answer. Accept my thanks for the compliment youare paying me. I am very sensible of the honour of your proposals, but it is impossible for me to do otherwise than decline them.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[With another formal wave of the hand.]</i> I am not unmindful of the fact that sometimes a young lady's refusal is repeated a second or even a third time. I am, therefore, by no means discouraged by what you have just said, and I shall hope to lead you to the altar ere long.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Upon my word, sir, your hope is rather an extraordinary one after my declaration! You must pay me the compliment of believing what I say. I wish you very happy, and very rich, and, by refusing your hand, do all in my power to prevent your being otherwise. This matter may be considered, therefore,as definitely settled.
+	<i>[She is about to leave the room when</i> MR. COLLINS <i>detains her.]</i>
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	One moment. When I do myself the honour of speaking to you next on this subject, I shall hope to receive a more favourable answer.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Becoming angry.]</i> Really, Mr. Collins, you puzzle me exceedingly. I know not how to express my refusal in such a way as may convince you of its being one.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	You must give me leave to flatter myself, my dear cousin, that your refusals of my address are merely words, of course. I shall choose to attribute them to your wish ofincreasing my love by suspense, according to the usual practice of elegant females.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Very decidedly.]</i> Please do not consider me now as an 'elegant female'; I would rather be paid the compliment of being believed sincere. To accept your proposal is absolutely impossible. Can I speak plainer?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[With awkward gallantry.]</i> You are uniformly charming; but I am persuaded that when my proposals are sanctioned by both your parents they will not fail of being acceptable. Meanwhile I may perhaps best serve my cause by leaving you to consider the matter by yourself for a while.
+
+	<i>[He bows and withdraws to the door.</i>
+ELIZABETH <i>with a gesture as</i>
+	if she gave the whole matter up indespair, and yet half amused,
+	goes to the fireplace. Just as <i>MR. COLLINS</i>
+<i>reaches</i> the door <i>MRS.</i>
+	BENNET <i>opens it.]</i>
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, Mr. Collins, are we to congratulate each other? <i>[Looking doubtfully at</i> ELIZABETH.] Has all gone as you could wish?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	I have every reason to be satisfied, Madam. My cousin has indeed steadily refused this, my first offer, and with considerable warmth, but this refusal would naturally flow from her bashful modesty. With your influence behind me, I have no doubt of my ultimate success.<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, you may depend upon me, Mr. Collins. I will speak to Lizzy myself directly. She is a very headstrong, foolish girl and does not know her own interest. But I will make her know it.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Alarmed.]</i> Pardon me, Madam, but if she is really headstrong and foolish, I know not whether she would altogether be a very desirable wife to a man in my situation. If, therefore, Miss Elizabeth persists in rejecting my suit, perhaps it were better not to force her into accepting me.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Alarmed in her turn.]</i> Sir, you quite misunderstand me. Lizzy is only headstrong in such matters as these. In everything else she is as good-natured a girl as ever lived.Let me see her alone for a moment. That will be the best.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	But Madam—I——
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Almost forcing</i> MR. COLLINS <i>out of the room.]</i> Oh, I shall very soon settle it with her, I am sure. [MR. COLLINS <i>goes out.</i> MRS. BENNET <i>goes quickly to</i> ELIZABETH.] Lizzy, what is the meaning of all this? Have you refused Mr. Collins?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, mamma, but please listen——
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Angrily.]</i> No, I will not listen. I tell you what, Miss Lizzy, if you take it into yourhead to go on refusing every offer of marriage in this way, you will never get a husband at all. I am going at once to the library and speak to your father. You will listen <i>to him</i> perhaps.
+
+	[MRS. BENNET <i>starts to go when she sees</i>
+MR. BENNET <i>outside</i>
+	passing the glass doors. He is just
+returning from his walk and
+	carries a book under his arm.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, there he is now! <i>[She runs to the door, and opens it.]</i> Oh, Mr. Bennet—Mr. Bennet! [MR. BENNET <i>turns.</i> MRS. BENNET <i>runs out, takes him by the arm, and tries to pull him into the room by main force.</i> MR. BENNET, <i>puzzled, submits.]</i><align=center><b>MRS. BENNET.</b></align>
+
+	<i>[While she draws</i> MR. BENNET <i>into the room.]</i> Oh, Mr. Bennet, you are wanted immediately. We are all in an uproar. You must come and make Lizzy marry Mr. Collins, for she vows she will not have him, and, if you do not make haste, Mr. Collins will change his mind and not have <i>her.</i>
+
+<align=center><b>MR. BENNET.</b></align>
+
+	I have not the pleasure of understanding you. Of what are you talking?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Of Mr. Collins and Lizzy! Lizzy declares she will not have Mr. Collins, and Mr. Collins begins to say he will not have Lizzy.<align=center><b>MR. BENNET.</b></align>
+
+	Lizzy? I thought it was Jane.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	No—no—It's Lizzy now!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Ah! And what am I to do on the occasion? It seems a hopeless business.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Speak to Lizzy. There she is. <i>[Pointing to</i> ELIZABETH <i>at the fireplace.]</i> Tell her that you insist upon her marrying him.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Turning to</i> ELIZABETH.] Come here, child. [ELIZABETH <i>goes to her father.]</i> This is an affair of importance. I understand thatMr. Collins has made you an offer of marriage. Is this true?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes—papa—it—is.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Very well—and this offer of marriage you have refused.
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I have, sir.</b></align>
+
+
+<align=center><b>MR. BENNET.</b></align>
+
+	We now come to the point. Your mother insists upon your accepting him. Is it not so, Mrs. Bennet?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, or I will never see her again!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	An unhappy alternative is before you, Elizabeth. From this day, you must be a stranger to one of your parents. Your mother will never see you again, if you do <i>not</i> marry Mr. Collins; and <i>I</i> will never see you again if you <i>do.</i><align=center><b>ACT II</b></align>
+
+	<i>The Conservatory or Orangery at</i>
+<i>Netherfield. On one side, an</i>
+	archway, approached by two or three
+steps and hung with curtains,
+	separates the Orangery from the ball-
+room. On the opposite side is
+	a smaller archway with curtains, which
+are looped back, giving a
+	glimpse of the drawing-room beyond.
+There is another door on the
+	right. <i>BINGLEY is</i> discovered directing
+two <i>FOOTMEN, who</i> are
+	putting a bench in place. <i>DARCY stands</i>
+watching him.
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	A little more to the right, Martin. That will do. Push those lights farther back—behind the trees. Yes, that is better. <i>[Looking about him.]</i> I think that is all. Youmay go. <i>[The men leave the room.]</i> Well, Darcy, do you approve of the arrangements? Have you anything to suggest? Any criticisms?
+
+<align=center><b>DARCY.</b></align><align=center><b>I have no criticisms for the</b></align>
+<align=center><b>arrangements.</b></align>
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Laughing.]</i> But you have for the <i>ball.</i> Yes, I know—still I was really obliged to keep my promise.
+
+<align=center><b>DARCY.</b></align>
+
+
+<align=center><b>I am glad to find that a promise is with</b></align>
+<align=center><b>you an obligation.</b></align>
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	Oh, come, Darcy! I understand. Set your mind at rest. I am going to London with you, although I must say I do not see the necessity for it. I think you are exaggerating the effect of any small attentions of minetoward Miss Bennet. However, we will cling together, and fly a common danger.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Coldly.]</i> Common danger?
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Smiling.]</i> Yes, common danger! I, too, have eyes. Where will you match the wit and vivacity of Miss Elizabeth Bennet?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Quietly.]</i> She is indeed charming, and I admit that were it not for the inferiority of her connections, I might be in some danger. <i>[Very coolly and confidently.]</i> But they form, for me, an insurmountable barrier against any possible peril.<align=center><b>BINGLEY.</b></align>
+
+	Love laughs at bars, Darcy! [DARCY <i>looks annoyed.]</i> No,—I won't! It really is not fair, since it is my fault. You would never have been put to this test if you hadn't been so good as to stay on here with me after that——
+	<i>[Stopping suddenly, and with an entire change from his former bantering tone, he says in a hesitating manner.]</i> Darcy, do you really think you should be silent about Wickham?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Haughtily.]</i> Decidedly! I do not choose to lay my private affairs before the world.
+
+<align=center><b>BINGLEY.</b></align>
+
+	But the fellow is sailing under false colours. You do not know what the result may be. I really must speak of this again,Darcy, even at the risk of offending you. [DARCY <i>makes an impatient gesture.]</i> I am truly concerned at the foothold this rascal has already gained in the Bennet family. What he has failed to accomplish once he may succeed in again. These young ladies have no brother to defend them.
+
+<align=center><b>DARCY.</b></align>
+
+	Neither have they the wealth to excite Wickham's cupidity. At any rate I do not wish to be the one to enlighten the neighbourhood. Besides, I understand that he has left Meryton.
+
+<align=center><b>BINGLEY.</b></align>
+
+	Even so—I—— <i>[He is interrupted by</i> MISS BINGLEY, <i>who enters gaily from the drawing-room.]</i><align=center><b>MISS BINGLEY.</b></align>
+
+	Ah! Here you are! <i>[To</i> DARCY.] Will you be so kind? <i>[She holds out her arm for him to clasp her bracelet.]</i> Your sister Georgiana should be here, Mr. Darcy. <i>[To her brother.]</i> Charles, you should have insisted on her coming.
+
+<align=center><b>BINGLEY.</b></align><align=center><b>I am not in the habit of insisting with</b></align>
+<align=center><b>Darcy.</b></align>
+
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[Laughingly.]</i> Very true. <i>[To</i> DARCY, <i>who has at length succeeded in fastening the bracelet.]</i> Thank you. <i>[Looking about her.]</i> It is vastly pretty, Charles, but I am much mistaken if there are not some among us to whom a ball will be rather a punishment than a pleasure.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Laughing.]</i> If you mean Darcy, he may go to bed, if he pleases, before it begins.
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	But, Charles, it would certainly be more rational if conversation instead of dancing were made the order of the day.<align=center><b>BINGLEY.</b></align>
+
+	Much more rational, my dear Caroline, but it would not be near so much like a ball.
+
+<align=center><b>MARTIN, THE FOOTMAN.</b></align>
+
+	<i>[Entering, to</i> BINGLEY.] Several of the carriages have arrived, sir, and the guests will soon be entering the ball-room.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[To the</i> FOOTMAN.] Very well. <i>[To</i> MISS BINGLEY.] Come Caroline, we must be at our post. We will leave Darcy to make up his mind whether he will join us later.
+
+	[BINGLEY <i>and his sister disappear</i>
+<i>through the archway leading to</i>
+	the ball-room. <i>DARCY does</i> not follow
+them, but walks thoughtfully
+	up and down the room. The sound of a
+voice is heard announcing.]<align=center><b>THE VOICE.</b></align>
+
+	Mrs. Long—the Miss Longs. <i>[A pause.]</i> Colonel Forster and Mr. Denny. <i>[A pause.]</i> Mr. and Mrs. Goulding. <i>[A pause.]</i> Mrs. Bennet—the Miss Bennets. [DARCY <i>stops in his walk and goes toward the ball-room archway—then he walks once more up and down.]</i> Mrs. King—Miss King. [DARCY <i>again moves toward the ball-room; he lifts the curtain, hesitates—looks in—then disappears.]</i> Sir William and Lady Lucas—Miss Lucas—Mr. Robinson.
+
+	<i>[The music now begins, the stage is left</i>
+<i>empty. After a short</i>
+	pause, <i>ELIZABETH and CHARLOTTE</i>
+<i>appear</i> between the curtains of
+	the ball-room archway.]<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Peeps in—then enters.]</i> Isn't this pretty! Come in here for a moment, Eliza. I want to tell you something.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Following her.]</i> Why <i>did</i> I promise to dance with Mr. Darcy just now! Why did not I have more presence of mind!
+
+	<i>[They sit on the bench together while they</i>
+<i>talk; the guests, at</i>
+	the back, pass to and from the drawing-
+room and ball-room, and the
+	sound of music is heard faintly.]
+
+
+<align=center><b>CHARLOTTE.</b></align><align=center><b>I dare say you will find him very</b></align>
+<align=center><b>agreeable.</b></align>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Heaven forbid! That would be the greatest misfortune of all. To find a man agreeable whom one is determined to hate! Do not wish me such an evil.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	I wouldn't be a simpleton, Eliza. You are angry because Wickham is not here, but I wouldn't allow my fancy for him to make me unpleasant in the eyes of a man of ten times his consequence.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	My <i>fancy</i> for Wickham, as you choose to call it, is simply my sympathy for a most ill- used man: also the relief of meeting withgood manners and a good understanding after the insufferable pride of Mr. Darcy, and the stupid pomposity of that <i>dreadful</i> Mr. Collins! [CHARLOTTE <i>starts.]</i> Oh, my dear Charlotte, I have never thanked you half enough for helping us to endure that man. It was so good-natured in you to sacrifice yourself by listening to those interminable speeches of his.—I am more obliged to you than I can express. But oh, what a relief it is to know that he is really gone!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Who has listened to all this tirade in increasing embarrassment.]</i> Oh, don't! Don't, Eliza! You are making it so terribly hard for me. But,—but I must tell you.—I am engaged to Mr. Collins!
+
+	[ELIZABETH <i>is stupefied with surprise</i>
+<i>and looks at</i> CHARLOTTE <i>for</i>
+	a moment in silent and incredulousamazement. Then with difficulty
+	she speaks.]
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Engaged! Engaged to—to Mr. Collins! Oh,
+my dear
+	Charlotte—impossible! <i>[Hopefully.]</i> You
+are joking!
+
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[With spirit.]</i> No, indeed, Eliza, I am in most serious earnest. Why should you be so surprised? Do you think it incredible that Mr. Collins should be able to procure <i>any</i> woman's good opinion, because he was not so happy as to succeed with you?<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Confused.]</i> Oh, no—no—of course not. And,—and you must forgive all I have just said. I couldn't possibly have imagined——
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[More sweetly.]</i> No, Eliza, indeed you could not. <i>[She puts her hand on</i> ELIZABETH'S <i>shoulder.]</i> And we shall be friends still?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Why, of course, of course, dear Charlotte. It was only the—the surprise. You know how fond I am of you. You know I wish you all imaginable happiness.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Yes, I am sure of it. You must be surprised—very much surprised, so lately asMr. Collins was wishing to marry you. But, dear Eliza, when you have had time to think it all over, I hope you will be satisfied with what I have done. I am not romantic. I ask only a comfortable home, and, considering Mr. Collins' situation in life, I am convinced that my chance of happiness with him is as fair as most people can boast on entering the marriage state.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In an absent manner.]</i> Undoubtedly.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Looking at Elizabeth affectionately and wistfully.]</i> And you will come to visit me sometimes? I could not bear to lose you, Eliza!<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking up, and patting</i> CHARLOTTE'S <i>hand.]</i> Surely, Charlotte! <i>[Smiling.]</i> We are to be cousins, you know.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Cheerfully.]</i> Why, so we are!
+	[COLONEL FORSTER <i>comes from the ball-room.</i> LYDIA <i>and</i> DENNY <i>enter from the drawing-room.]</i>
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[Hurriedly going to</i> CHARLOTTE.] I am to have the honour of this reel, I believe, Miss Lucas.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Oh yes, Colonel Forster.
+
+	<i>[She goes out with</i> FORSTER, <i>leaving</i>ELIZABETH <i>alone, still</i>
+	seated. <i>LYDIA and DENNY approach</i>
+<i>ELIZABETH.]</i>
+
+
+<align=center><b>LYDIA.</b></align>
+
+	I think we are being treated abominably ill, Lizzy! It seems that Mr. Wickham has gone off on business somewhere, so he will not be here at all. [LYDIA <i>looks off toward the ball-room.]</i>
+
+<align=center><b>DENNY.</b></align>
+
+	<i>[Aside to</i> ELIZABETH <i>significantly.]</i> I do not imagine his business would have called him away just now if he had not wished to avoid a certain gentleman.
+
+<align=center><b>LYDIA.</b></align>
+
+	<i>[Suddenly.]</i> Why, Mr. Denny—I do believe the reel is half over—I dearly love a reel! Weshall miss it, altogether. Come! <i>[She drags</i> DENNY <i>off.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Alone.]</i> Well! Well! The world is surely upside down. Charlotte and—Collins! <i>What</i> a match!
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Approaching from the ball-room.]</i> Do not you feel a great inclination, Miss Bennet, to seize such an opportunity of dancing a reel?
+	[ELIZABETH <i>makes no answer.]</i>
+	Do not you enjoy the reel, Miss Bennet?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking up.]</i> Oh, I heard you before, but I could not immediately determine what to say in reply. You wanted me, I know, to say—"Yes," that you might have the pleasureof despising my taste; but I always delight in overthrowing that kind of scheme. I have therefore made up my mind to tell you that I do not want to dance a reel at all; and now despise me, if you dare!
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Smiling.]</i> I do not dare.
+
+	[MISS BINGLEY <i>enters from the ball-room</i>
+<i>with an officer. They talk</i>
+	together.]
+
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[Entering from the ball-room, and looking about him, sees</i> ELIZABETH <i>and comes to her.]</i> May I have the honour, Miss Bennet?<align=center><b>ELIZABETH.</b></align><align=center><b>I do not dance the reel, Colonel Forster.</b></align>
+
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Oh, the reel is over. This is our dance.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh!
+
+	<i>[She goes off with</i> COLONEL FORSTER.
+DARCY <i>remains where</i>
+	ELIZABETH <i>leaves him and watches her</i>
+<i>till she disappears into the</i>
+	ball-room. The officer bows and leaves
+<i>MISS BINGLEY.]</i>
+
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[Approaching</i> DARCY.] I can guess the subject of your reverie.<align=center><b>DARCY.</b></align>
+
+
+<align=center><b>I should imagine not.</b></align>
+
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	You are considering how insufferable it would be to pass many evenings in such society. Indeed, I am quite of your opinion. I was never more annoyed. The insipidity and yet the noise;—the nothingness and yet the self-importance of all these people! What would I give to hear your strictures on them!
+
+<align=center><b>DARCY.</b></align>
+
+	Your conjecture is totally wrong. I assure you, my mind was more agreeably engaged. I was meditating on the very great pleasure which a pair of fine eyes in the face of a pretty woman can bestow.<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[Looking at him very meaningly and sweetly, speaks with coquetry.]</i> Indeed! And will not you tell me what lady has the credit of inspiring such reflections?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[With great intrepidity.]</i> Miss Elizabeth Bennet.
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[Taken aback.]</i> Miss Elizabeth Bennet! I am all astonishment! How long has she been such a favourite? Pray when am I to wish you joy?
+
+<align=center><b>DARCY.</b></align>
+
+	That is exactly the question which I expected you to ask. A lady's imagination is very rapid: it jumps from admiration tolove, from love to matrimony in a moment. I knew you would be wishing me joy.
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	Nay, if you are so serious about it I shall consider the matter as absolutely settled. You will have a charming mother-in-law! Of course she will always be at Pemberley with you. Perhaps you might give her a few hints as to the advantage of holding her tongue.
+
+<align=center><b>DARCY.</b></align>
+
+	Thank you. Have you anything else to propose for my domestic felicity?
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	Oh, yes! Let the portrait of your uncle, the attorney, be placed next to your great uncle, the Judge. They are in the same profession, you know, only in different lines. As for your Elizabeth's picture, you must notattempt to have it taken, for what painter could do justice to those beautiful eyes!
+
+<align=center><b>DARCY.</b></align>
+
+	It would not be easy, indeed, to catch their expression; but their colour and shape, and the eyelashes, so remarkably fine, might be copied.
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[Sarcastically.]</i> Oh, I fear not—[ELIZABETH <i>and</i> COLONEL FORSTER, <i>with others, enter from the ball- room—MRS.</i> BENNET <i>with</i> LADY LUCAS <i>from the drawing-room.]</i> Here comes the fair one—[Seeing MRS. BENNET.]—and mamma-in-law as well. I will not intrude on the family party.
+
+	<i>[She goes off laughing and mingles with</i>
+<i>the guests.</i> COLONEL
+	FORSTER <i>bows and leaves</i> ELIZABETH<i>with her mother.</i> BINGLEY
+	<i>enters with</i> JANE <i>from the drawing-room.</i>
+<i>He sees</i> DARCY, <i>who</i>
+	is standing where <i>MISS BINGLEY left</i> him,
+and comes to him.
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	I thought this next dance was the one you liked so much, Darcy. Let me find you a partner.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Starting, as if from a reverie..]</i> So it is. Thank you—I have a partner.
+
+	<i>[He goes to</i> ELIZABETH, <i>bows, and they</i>
+<i>go into the ball-room</i>
+	together. <i>MRS. BENNET and MRS. LONG</i>
+<i>follow</i> them.]<align=center><b>BINGLEY.</b></align>
+
+	<i>[Looking after</i> DARCY <i>with a smile, turns to</i> JANE.] You must be tired, Miss Bennet. I propose that we sit quietly through this dance. Do you agree?
+
+<align=center><b>JANE.</b></align>
+
+	Yes, indeed. <i>[She sits on the bench.]</i> It will be very pleasant. <i>[Looking about her.]</i> How very prettily you have arranged all the rooms, Mr. Bingley.
+
+<align=center><b>BINGLEY.</b></align>
+
+	I am so glad you think so. I feared they were rather inconvenient for so large a party.
+
+<align=center><b>JANE.</b></align>
+
+	Oh, I find them delightful!<align=center><b>BINGLEY.</b></align>
+
+	You are always charitable, Miss Bennet. It seems to me you always manage to see the best side of everything. I never knew you to say an ill word about a person or a place.
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Smiling.]</i> Oh, I fear that is not quite exact. I only try to see things in their best light, perhaps.
+
+<align=center><b>BINGLEY.</b></align>
+
+	That is just it. The rest of us rarely try to see things in that way. So you see I have proved my case. You are too amiable.
+
+<align=center><b>JANE.</b></align>
+
+	Not for to-night, Mr. Bingley. Everybody is of one mind to-night. There is but one point of view—you are giving nothing butpleasure.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Soberly.]</i> I wish it were so—but—— <i>[With impulsive earnestness.]</i> Dear Miss Bennet, I wish to tell you—I must tell you——
+
+	<i>[He is interrupted by the people coming</i>
+<i>in again from the dance.</i>
+	DARCY <i>and</i> ELIZABETH <i>enter with</i> SIR
+WILLIAM LUCAS <i>and others.</i>
+	BINGLEY <i>and</i> JANE <i>rise from their seats</i>
+<i>and walk slowly toward</i>
+	the back of the room. <i>DARCY escorts</i>
+<i>ELIZABETH to</i> a seat and
+	stands by her. They are both silent for a
+moment.]
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	It is your turn to say something now, Mr. Darcy. I talked about the dance, and youought to make some kind of remark on the size of the rooms, or the number of couples.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Smiling.]</i> I assure you I will say whatever you wish.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Very well, that reply will do for the present. Perhaps by and by I may observe that private balls are much pleasanter than public ones.
+
+<align=center><b>DARCY.</b></align>
+
+	Do you talk by rule then?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Sometimes. One must speak a little, you know,—and yet for the advantage of some, conversation ought to be so arranged thatthey may have the trouble of saying as little as possible.
+
+<align=center><b>DARCY.</b></align>
+
+	Are you consulting your own feelings in the present case, or do you imagine that you are gratifying mine?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Archly.]</i> Both, for I have always seen a great similarity in the turn of our minds; we are each of an unsocial, taciturn disposition, unwilling to speak, unless we expect to say something that will amaze the whole room and be handed down to posterity with all the <i>éclat</i> of a proverb.
+
+<align=center><b>DARCY.</b></align>
+
+	This is no very striking resemblance of your own character, I am sure. How near it may be to mine, I cannot pretend to say.You think it a faithful portrait, undoubtedly.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	I shall not decide on my own performance. <i>[There is a short silence; then, as if with an effort,</i> ELIZABETH <i>speaks.]</i> I am surprised not to see Mr. Wickham here to-night. I find that he is a great favourite with the officers. He has made many friends among them.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[With great hauteur.]</i> Mr. Wickham is blessed with such happy manners as may insure his <i>making</i> friends; whether he may be equally capable of <i>retaining</i> them is less certain.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Excitedly.]</i> He has been so unlucky as to lose your friendship, and in a manner which he is likely to suffer from all his life.
+	<i>[They are both silent.]</i>
+
+<align=center><b>SIR WILLIAM LUCAS.</b></align>
+
+	<i>[Coming up to them all urbanity and smiles.]</i> What a charming amusement for young people this dancing is, Mr. Darcy! I consider it as one of the first refinements of polished societies.
+
+<align=center><b>DARCY.</b></align>
+
+	Certainly, sir, and it has the advantage also of being in vogue amongst the less polished societies of the world: every savage can dance.<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Smiling.]</i> Do you often dance at St. James?
+
+<align=center><b>DARCY.</b></align>
+
+	Never, sir.
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	You have a house in town, I conclude.
+	[MR. DARCY <i>bows, but does not speak.]</i>
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	I had once some thoughts of fixing in town myself: but I did not feel quite certain that the air of London would agree with Lady Lucas.
+	[MR. DARCY <i>bows in silence again—ELIZABETH is amused.]</i><align=center><b>SIR WILLIAM.</b></align>
+
+	But I must not further interrupt you, sir! I only wish to tell you once more how highly gratified I have been by your superior dancing; allow me also to say that your fair partner does not disgrace you. It is a great pleasure to see you together. I must hope to—to have this pleasure often repeated, especially when a certain desirable event, my dear Miss Eliza, <i>[Glancing at</i> BINGLEY <i>and</i> JANE, <i>who are talking earnestly together at the back of the scene.]</i> shall take place. What congratulations will then flow in: but let me not interrupt you—you will not thank me, Mr. Darcy, for detaining you from the bewitching converse of that young lady, whose bright eyes are also upbraiding me!
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Murmurs to himself.]</i> So! <i>[Looking earnestly at</i> BINGLEY <i>and</i> JANE, <i>he seems</i><i>much impressed by what</i> SIR WILLIAM <i>has said.</i> ELIZABETH <i>notices this. Recovering himself,</i> DARCY <i>turns to her again.]</i> Sir William's interruption has made me forget what we were talking of.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	I do not think we were speaking at all. Sir William could not have interrupted any two people who had less to say for themselves. We have tried two or three subjects already without success, and what we are to talk of next, I cannot imagine.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Smiling.]</i> What think you of books?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Books? Oh no: I am sure we never read the same, or not with the same feelings.<align=center><b>DARCY.</b></align>
+
+	I am sorry you think so, but if that be the case, there can at least be no want of subject. We may compare our different opinions of them.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	No, I cannot talk of books at a ball—my head is always full of something else.
+
+<align=center><b>DARCY.</b></align>
+
+	The present always occupies you in such scenes, does it?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In an absent manner.]</i> Yes, always. <i>[Suddenly.]</i> I remember hearing you once say, Mr. Darcy, that you hardly ever forgave; that your resentment once created was unappeasable. You are very cautious, Isuppose, as to its being created?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Firmly.]</i> I am.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And never allow yourself to be blinded by prejudice?
+
+<align=center><b>DARCY.</b></align><align=center><b>I hope not.</b></align>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	It is particularly incumbent on those who never change their opinion, to be secure of judging properly at first.
+
+<align=center><b>DARCY.</b></align>
+
+	May I ask to what these questions lead?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Merely to the illustration of your character. I am trying to make it out.
+
+<align=center><b>DARCY.</b></align>
+
+	And what is your success?<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Shaking her head.]</i> I do not get on at all. I hear such different accounts of you as puzzle me exceedingly.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Gravely.]</i> I can readily believe that reports may vary greatly with respect to me; and I could wish, Miss Bennet, that you were not to sketch my character at the present moment, as there is reason to fear that the performance would reflect no credit on either.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	But if I do not take your likeness now I may never have another opportunity.<align=center><b>DARCY.</b></align>
+
+	<i>[Very stiffly.]</i> I would by no means suspend any pleasure of yours.
+	[MISS BINGLEY <i>enters from the ball- room. She comes directly to</i> DARCY <i>and</i> ELIZABETH.]
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	Oh, Mr. Darcy—would you be so good as to go to Charles? He wishes very much to consult with you about some of the table arrangements. You will find him in the dining-parlour. <i>[With exaggerated politeness to</i> ELIZABETH.] That is, if Miss Bennet will permit you.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Carelessly.]</i> Oh, certainly.
+	[DARCY <i>bows and goes out.]</i><align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[To</i> ELIZABETH, <i>after a moment's silence.]</i> So, Miss Bennet, I hear that you are quite delighted with George Wickham. He must have told you all a pretty tale. As to Mr. Darcy's using him ill, it is perfectly false. I do not know the particulars, but I do know that George Wickham has treated Mr. Darcy in a most infamous manner. His coming into the county at all is a most insolent thing. I feel very strongly on this point, Miss Bennet, as Mr. Darcy's interests are so intimately associated with our own. <i>[She watches</i> ELIZABETH.] We hope Miss Georgiana Darcy may some day be my sister. My brother admires her greatly.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With indifference.]</i> Ah!<align=center><b>MISS BINGLEY.</b></align>
+
+	Yes, and therefore we resent these falsehoods and this presumption on the part of George Wickham. But, really, considering his descent, we could not expect much better. He has evidently forgotten to tell you that he is the son of old Wickham, steward to the late Mr. Darcy.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Angrily.]</i> His guilt and his descent appear by your account to be the same. I have heard you accuse him of nothing worse than of being the son of Mr. Darcy's steward, and of <i>that,</i> I can assure you, he informed me himself.
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	<i>[With a sneer.]</i> Oh! I beg your pardon. Excuse my interference; it was kindly meant.	<i>[She goes out.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Insolent girl! You are much mistaken if you expect to influence me by such a paltry attack at this. I see nothing in it but your own wilful ignorance and the malice of Mr. Darcy.
+
+	[FOOTMEN <i>now come in with small</i>
+<i>tables, which they place about the</i>
+	stage. <i>BINGLEY comes</i> in and directs
+them. <i>DARCY follows</i> him.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	[To ELIZABETH, JANE, <i>his sister, and others who have entered.]</i> I thought it would be pleasant to have some of the tables here. <i>[To</i> JANE.] We must have places together.	<i>[With some bustle, all seat themselves. At</i>
+<i>the table on one side</i>
+	are seated <i>DARCY, ELIZABETH, BINGLEY</i>
+<i>and JANE: A</i> little behind
+	them are <i>MISS BINGLEY with COLONEL</i>
+<i>FORSTER, CHARLOTTE LUCAS</i>
+	<i>with an officer. At the table on the</i>
+<i>opposite side is</i> MRS. BENNET
+	<i>with</i> SIR WILLIAM <i>and</i> LADY LUCAS.
+<i>Behind them are more tables</i>
+	at which other guests are seated.]
+
+
+<align=center><b>LYDIA.</b></align>
+
+	<i>[Entering with</i> DENNY, <i>much excited, goes to</i> MRS. BENNET.] Mamma, have you heard the news? Mr. Denny has just told me that the regiment is to leave Meryton, and go to Brighton! Good heavens! What is to become of us, mamma?<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Sympathetically.]</i> Are they really going? Well, my love, it <i>is</i> too bad! I know how you feel. I am sure I cried for two days together when Colonel Millar's regiment went away, five-and-twenty years ago. I thought I should have broken my heart.
+
+<align=center><b>LYDIA.</b></align>
+
+	I am sure I shall break mine. <i>[Coaxingly.]</i> Mamma, might we not <i>all</i> go to Brighton?
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, if we only could! But I fear your father will not hear of it.
+
+<align=center><b>LYDIA.</b></align>
+
+	Oh, papa is so disagreeable! I am sure a little sea-bathing would set me up forever! Wouldn't it, Mr. Denny?<align=center><b>DENNY.</b></align>
+
+	Surely, Miss Lydia. Oh, you must manage it in some way.
+	<i>[They move off and take their places at one of the tables.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Looking after them.]</i> Well, Lady Lucas, it is hard for a lively young girl like my Lydia to be cooped up in a place where there is so little going on. However, <i>[Looking at</i> BINGLEY <i>and</i> JANE.] we are not likely to have it so very dull in the future. <i>[In a loud whisper to</i> LADY LUCAS.] You know what I mean—[Nudging <i>her and laughing.]</i> Jane and Bingley!
+
+<align=center><b>LADY LUCAS.</b></align>
+
+	Ah! Indeed!<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[With importance and in a still louder tone.]</i> Oh, yes! It's quite settled. Such a charming young man—and Netherfield only three miles from Longbourn! And Jane's marrying will be a fine thing for my other girls. They will be sure to meet other rich men who will fall in love with them.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Who has heard the beginning of this conversation, makes a pretext to go to arrange her mother's scarf and says in low tones.]</i> Oh, mamma! Be careful, I beg. Mr. Darcy can hear you!
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	What is Mr. Darcy to me, pray, that I should be afraid of him? I am sure we owe him no such particular civility as to be obliged to say nothing <i>he</i> may not like tohear!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In distress.]</i> For heaven's sake, Madam, speak lower! What advantage can it be to you to offend Mr. Darcy? You will never recommend yourself to his friend by so doing.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	That is enough, Lizzy! I think I can take care of myself. I never knew before that it was a crime to speak to one's friends about what everybody can see plainly enough, who has eyes in his head. <i>[Turning to</i> SIR WILLIAM.] Did <i>you,</i> Sir William?
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Smiling.]</i> Our friends usually have very sharp eyes for what is going on, Mrs. Bennet! <i>[Significantly.]</i> I have, indeed,sometimes expected that <i>you</i> would observe what has been going on in our own household of late.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Sharply.]</i> Going on? What <i>has</i> been going on, Sir William?
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[With an important air.]</i> It is only this, Mrs. Bennet, that Lady Lucas and myself have to ask your congratulations on our very great satisfaction in the recent engagement of our daughter, Charlotte.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Charlotte! Engaged! Why, who in the world is going to marry <i>her?</i>
+
+	[SIR WILLIAM <i>draws himself up with</i>
+<i>offended dignity;</i> LADY LUCAS	<i>bridles.]</i>
+
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	The gentleman whom my daughter has honoured with her hand is your husband's cousin—Mr. Collins!
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Rising in rage and amazement.]</i> Mr. Collins! Marry your Charlotte? Good Lord, Sir William, how can you tell such a story! Do not you know that Mr. Collins is going to marry my Lizzy—or—or one of my other girls!
+
+<align=center><b>LADY LUCAS.</b></align>
+
+	Well, really, Mrs. Bennet!<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Offended.]</i> What I have told you is quite true, nevertheless, Mrs. Bennet. The whole matter was settled before Mr. Collins returned to Hunsford. I am sorry we are not to receive your good wishes.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Hastily.]</i> Oh, but you <i>are,</i> Sir William! Charlotte has already told me all about her engagement, and we shall be most happy to welcome her as a cousin.
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Mollified and with gallantry.]</i> Thank you, Miss Elizabeth! I am sure other congratulations will shortly be in order.
+
+	<i>[He glances significantly at</i> DARCY;
+ELIZABETH <i>draws herself up.</i>
+	SIR WILLIAM, <i>smiling, makes a little bow</i><i>and then turns to the</i>
+	table, where he and <i>LADY LUCAS busy</i>
+themselves with their
+	supper.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[To</i> ELIZABETH.] So Charlotte has told you, has she? I don't believe a word of it!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, mamma!
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	I am sure Mr. Collins has been taken in. Well, I trust they will never be happy together, and I hope the match will be broken off.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Imploringly.]</i> Mamma!
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Turning on</i> ELIZABETH <i>in a rage.]</i> And <i>you</i> are the cause of the whole mischief, Lizzy! I think I have been barbarously used by you all!
+
+	<i>[While this conversation has been going</i>
+<i>on, the other guests have</i>
+	been taking their supper. <i>COLONEL</i>
+<i>FORSTER now</i> rises with a glass
+	of wine in his hand.]
+
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Ladies and gentlemen—— <i>[The buzz of conversation ceases.]</i> Ladies and gentlemen, I should like to propose the health of Mr. Bingley.<align=center><b>ALL.</b></align>
+
+	Mr. Bingley!
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[Raising his glass.]</i> To Mr. Bingley—may the pleasure which he has given us all to- night be but a foretaste of the future happiness which he will both <i>receive</i> and <i>give</i> in this community.
+
+<align=center><b>ALL.</b></align>
+
+	Mr. Bingley—Colonel Forster!—Mr. Bingley!
+	<i>[All drink as</i> BINGLEY <i>bows.]</i>
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Rising.]</i> And may <i>I</i> be allowed to still farther express the sentiments of this community, by proposing another toast in which I am sure you will all join me withenthusiasm? <i>[Raising his glass.]</i> To the Master of Netherfield! May he retain that title from his present fortunate youth, to his future green and honoured old age!
+
+<align=center><b>ALL.</b></align>
+
+	<i>[Drinking.]</i> Mr. Bingley! Sir William! Mr. Bingley!
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Rising.]</i> Ladies and gentlemen! Friends!
+
+<align=center><b>ALL.</b></align>
+
+	Hear! Hear!
+
+<align=center><b>BINGLEY.</b></align>
+
+	I—I really cannot tell you how much I am touched by the very kind words of Colonel Forster and Sir William! And—and I only wish that I deserved them.<align=center><b>ALL.</b></align>
+
+	Indeed, you do!
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Embarrassed and looking toward</i> DARCY, <i>who with folded arms, is staring at the ceiling.]</i> No, I do not. I—I did not like to speak of such a painful thing on an occasion like this, and so I have told no one of the fact that I am about to—to leave Netherfield.
+
+<align=center><b>ALL.</b></align>
+
+	Leave Netherfield! Oh! Oh!
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Still more ill at ease.]</i> Yes.—It is a very sudden decision, but—but important interests have made it necessary for me to—[Lamely.] to leave Netherfield.<align=center><b>SIR WILLIAM.</b></align>
+
+	But only for a time, Mr. Bingley! Let us hope it will only be a—a <i>temporary</i> separation.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Why, surely, Mr. Bingley, you will be back again very soon.
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[In a dogged manner.]</i> No—no. I am afraid my returning at all is extremely uncertain. In fact, I—I expect to leave Netherfield <i>permanently.</i>
+
+	<i>[Great consternation.</i> JANE <i>looks down.</i>
+ELIZABETH <i>looks at</i>
+	DARCY. MISS BINGLEY <i>has a triumphant</i>
+<i>smile.]</i><align=center><b>COLONEL FORSTER.</b></align>
+
+	<i>[Incredulously.]</i> Oh, my dear Mr. Bingley!
+
+<align=center><b>SIR WILLIAM.</b></align>
+
+	<i>[Solemnly.]</i> This is, indeed, a calamity.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[To</i> ELIZABETH.] Good Lord, Lizzy, poor Jane! What——
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, hush, mamma!
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Looks again at</i> DARCY, <i>who remains perfectly calm through all this commotion. This time the sight of him seems to make</i> BINGLEY <i>somewhat angry, and he pulls himself together and speaks in a firmer tone</i><i>and in a more cheerful manner.]</i> But, my friends, nobody knows what may happen. We shall undoubtedly all meet again sometime, and meanwhile, you must not let what I have said spoil your pleasure. <i>[The music is now heard again in the ball-room.]</i> There is the music. We must have another dance together.
+
+	<i>[There is a general movement among the</i>
+<i>guests. Those at the back</i>
+	of the room begin to go into the ball-
+room.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[To</i> JANE, COLONEL FORSTER, <i>and others near him.]</i> Let us make up a set here; I think there will be room.<align=center><b>COLONEL FORSTER.</b></align>
+
+	Capital idea!
+	<i>[The</i> FOOTMEN <i>remove the tables.]</i>
+
+<align=center><b>MISS BINGLEY.</b></align>
+
+	Oh, yes, capital! <i>[With meaning, to</i> DARCY.] Do not you think so, Mr. Darcy?
+	[DARCY <i>bows stiffly, without speaking.]</i>
+
+<align=center><b>COLONEL FORSTER.</b></align>
+
+	Miss Bingley, may I have the pleasure?
+
+	<i>[She bows, looks daggers at</i> DARCY, <i>and</i>
+<i>takes her place in the</i>
+	dance.]
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[To</i> JANE.] Miss Bennet, will you grant me the happiness? [DARCY <i>gives him a look</i><i>which</i> ELIZABETH <i>sees.]</i> The—the <i>final</i> happiness of my stay at Netherfield.
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Curtsies, a tremor in her voice.]</i> Thank you.
+
+	<i>[They begin to form a set with</i> MISS
+BINGLEY <i>and</i> COLONEL
+	FORSTER, LYDIA <i>and</i> DENNY.]
+
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Crossing to</i> ELIZABETH.] May I have the honour, Miss Elizabeth?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking at him with frank hauteur.]</i> Thank you, Mr. Darcy, I am indisposed.
+
+	[DARCY <i>bows, reddens, and crosses to the</i><i>other side of the room.</i>
+	The music begins. Amid embarrassed
+astonishment, <i>SIR WILLIAM and</i>
+	CHARLOTTE LUCAS <i>fill the quadrille set.</i>
+<i>As the dance commences,</i>
+	ELIZABETH <i>and</i> DARCY, <i>standing at</i>
+<i>either side of the dancers,</i>
+	exchange a glance of the keenest pride
+and prejudice.]<align=center><b>ACT III</b></align>
+
+	<i>The parlour of</i> MR. COLLINS'S <i>parsonage</i>
+<i>at Hunsford. At the back</i>
+	of the room is an open door. This door
+leads directly into the
+	garden, beyond which is seen, through an
+opening in the trees of
+	the park opposite, "the prospect of
+Rosings"—the residence of
+	LADY CATHERINE DE BOURG—"a
+<i>handsome, modern building on rising</i>
+	ground." A wide cottage window, also at
+the back of the room, gives
+	a plain view of the passers-by. On either
+side of the parlour is a
+	door, leading to other parts of the house.
+<i>ELIZABETH is</i>
+	discovered standing at the open door and
+looking up at some one
+	outside who is evidently climbing the
+trellis.
+
+	A VOICE <i>(outside.)</i>	Is this the cluster you wish, Miss Bennet?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Mischievously.]</i> No, Colonel Fitzwilliam. Those are buds; the ones higher still. There—by the eaves.
+
+	[ELIZABETH <i>laughingly watches</i>
+COLONEL FITZWILLIAM <i>until he</i>
+	appears with a cluster of half opened
+roses, which he presents to
+	her with a gallant air.]
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Taking the roses and putting them in her girdle.]</i>
+	Thank you.<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	May not I have <i>one,</i> as my reward, Miss Bennet?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Is not accomplishment its own reward?
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	And is not the power to be generous the highest reward that can be given to any accomplishment?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, surely! And so <i>you</i> would have to be generous and get me some more roses: then we should each of us have to invent new speeches, and so we should never be done till we were ready to print a phrase book. However, you have certainly won your rose. <i>[She gives it to him.]</i><align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	Thank you! That phrase-book is a capital idea, Miss Bennet. Nothing could please me better than just such an occupation. It would really be a charity, for Darcy is such a dull fellow these days that I really don't know what to do with myself.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	But we should hardly have the time for such a project. You say that you and Mr. Darcy are to leave Lady Catherine on Saturday.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	Yes, if Darcy doesn't put it off again. He has already paid our aunt a much longer visit than ever before. I am at his disposal, you know. He arranges the business just as he pleases.<align=center><b>ELIZABETH.</b></align>
+
+	I do not know anybody who seems more to enjoy the power of doing what he pleases than Mr. Darcy.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	He likes to have his own way very well, but so do we all. It is only that he has better means of having it than many others. <i>[Looking at his watch.]</i> I suppose I ought to go and look for him now. I expected to find him here, <i>[With a meaning smile.]</i> as not unfrequently happens. But since he is not, he probably expects me to meet him at the Crossroads.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	I imagine your cousin brought you down with him chiefly for the sake of having somebody at his disposal. I wonder he does not marry to secure a lasting convenience ofthat kind. But perhaps his sister does as well for the present,—and, as she is under his sole care, he may do what he likes with her.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	No—that is an advantage which he must share with me. I am joined with him in the guardianship of Miss Darcy.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Are you, indeed? And pray what sort of a guardian do you make? Does your charge give you much trouble? Young ladies of her age are sometimes a little difficult to manage. And, if she has the true Darcy spirit, she may like to have her own way.
+
+	[COLONEL FITZWILLIAM <i>looks at</i>
+ELIZABETH <i>very suspiciously as she</i>
+	makes this last remark.]<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	Why—what?—Why do you suppose Miss Darcy is likely to give us any uneasiness, Miss Bennet?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Carelessly.]</i> Oh, nothing at all! You need not be frightened! I never heard any harm of her; she is a great favourite with a lady of my acquaintance—Miss Bingley. I think I have heard you say that you knew Miss Bingley.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	I know her a little. Her brother is a pleasant, gentlemanlike man. He is a great friend of Darcy's.<align=center><b>ELIZABETH.</b></align>
+
+	Oh, yes. Mr. Darcy is uncommonly kind to Mr. Bingley and takes a prodigious deal of care of him.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	Care of him? Yes, I really believe Darcy does take care of him. From something he has told me, I have reason to think Bingley very much indebted to him. <i>[Stopping.]</i> But I ought to beg his pardon, for I have no right to suppose that Bingley was the person meant.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Curiously, and with ill-concealed anxiety.]</i> What is it you mean?<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	It is a circumstance which, of course, Darcy could not wish to be generally known, because if it were to get round to the lady's family it would be an unpleasant thing.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	You may depend upon my not mentioning it.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	And, remember, that I haven't much reason for supposing it to be Bingley. What he told me was merely this: that he congratulated himself on having lately saved a friend from the inconveniences of a most imprudent marriage, but without names or any other particulars, and I only suspected it to be Bingley from believing him to be the kind of young man to get intoa scrape of that sort.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Trying to suppress her feeling.]</i> Did Mr. Darcy give you his reasons for this interference?
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	I understood that there were some very strong objections against the lady.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Indeed! <i>[Trying to speak calmly.]</i> And what arts did he use to separate them?
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[Smiling.]</i> He did not talk to me of his own arts. He only told <i>me,</i> what I have now told <i>you.</i><align=center><b>ELIZABETH.</b></align>
+
+	Why was your cousin to be the judge?
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	You are rather disposed to call his interference officious?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Growing excited.]</i> I do not see what right Mr. Darcy had to decide on the propriety of his friend's inclination; why, upon his <i>own</i> judgment alone, Mr. Darcy was to determine in what manner his friend was to be happy. <i>[Recovering herself.]</i> But as we know none of the particulars, it is not fair to condemn him. It is not to be supposed that there was much affection in the case.<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	That is not an unnatural surmise, and I believe Darcy told me that he did not think that the lady, at least, was very deeply concerned in the matter. However, to lessen the affection on either side is to lessen the honour of my cousin's triumph very sadly.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Your cousin's triumph——
+	<i>[Greatly excited, she is about to continue, when</i> CHARLOTTE'S <i>voice is heard outside.]</i>
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Yes, Mr. Darcy, I think I saw Colonel Fitzwilliam go up the garden path a few moments ago. <i>[Protesting.]</i> Oh, no, Mr. Darcy, you are too kind! Really——<align=center><b>DARCY.</b></align>
+
+	<i>[Outside.]</i> Pray, allow me.
+
+	[CHARLOTTE <i>enters, accompanied by</i>
+DARCY, <i>who is carrying a</i>
+	basket of eggs. She wears a garden hat
+and gloves.]
+
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Ah, here he is. Good morning, Colonel Fitzwilliam. <i>[To</i> DARCY.] Pray let me have the basket now, Mr. Darcy. [DARCY <i>gives</i> CHARLOTTE <i>the basket, and then turns to</i> ELIZABETH.]
+
+<align=center><b>DARCY.</b></align>
+
+	Good morning, Miss Bennet. [ELIZABETH <i>returns</i> DARCY'S <i>greeting with a self- consciousness which does not escape his notice, but the motive of which he mistakes.</i>DARCY <i>gives a quick glance from</i> ELIZABETH <i>to</i> COLONEL FITZWILLIAM, <i>as he turns to speak to the latter.]</i> Ah, Fitzwilliam, I thought I might find you here.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[Lightly.]</i> Yes, I have been so fortunate as to secure some of Mrs. Collins's early roses for Miss Bennet.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[In surprise.]</i> Really! Have they already opened?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Who has by this time recovered her self- possession.]</i> A very few of them. But Colonel Fitzwilliam was obliged to climb very near to the sun to get me these. <i>[She looks admiringly upon the flowers as she speaks.]</i><align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[Showing the rose which</i> ELIZABETH <i>has given him.]</i>
+	And you see I have my reward.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Smiling faintly.]</i> Colonel Fitzwilliam might not have won his prize so easily, Miss Bennet, had there been others in the field.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Ah, no, Mr. Darcy, I cannot lessen Colonel Fitzwilliam's achievement by admitting any such possibility.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[Gallantly.]</i> Thank you, Miss Bennet!
+	[DARCY <i>turns away with an unconscious look of chagrin.]</i><align=center><b>CHARLOTTE.</b></align>
+
+	Well, surely, my roses will have to bloom their prettiest this season in return for all the attention they have received. <i>[To the young men.]</i> Will not you be seated, gentlemen?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Tartly.]</i> Thanks, no, Mrs. Collins; I merely stopped for Colonel Fitzwilliam; but perhaps his rose-gathering has caused him to abandon our project of taking a walk together this morning.
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	By no means, Darcy, that pleasure has only been deferred.<align=center><b>DARCY.</b></align>
+
+	Very good then. We will go at once, if Mrs. Collins and Miss Bennet will pardon me this hasty call.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Certainly, Mr. Darcy! [ELIZABETH <i>also, absent-mindedly, murmurs her assent, for which</i> DARCY <i>lingers with vague uneasiness before departing with</i> FITZWILLIAM. CHARLOTTE <i>looks at</i> ELIZABETH <i>curiously, then calls to the little maid, who enters.]</i>
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Martha—take these eggs to the pantry. Do not disturb them.<align=center><b>MARTHA.</b></align>
+
+	Very well, ma'am.
+	<i>[She curtsies and goes out.]</i>
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Taking off her hat and gloves.]</i> Now, Eliza, we must get to our work and have a comfortable chat. You have been here nearly two weeks and we really haven't had a good talk yet.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Getting out her embroidery.]</i> Yes, you promised me a quiet visit, Charlotte. But I find you are more lively here than we are at Longbourn.
+	<i>[The two ladies sit at the table with their embroidery.]</i><align=center><b>CHARLOTTE.</b></align>
+
+	But how could I have anticipated the arrival here of two very attentive young gentlemen? <i>[Smiling at</i> ELIZABETH.] It is really quite a surprising coincidence, or else Mr. Darcy has timed his visit to his aunt very cleverly. As to these daily visits to the parsonage—you may be sure I do not take to myself the credit of them. Neither of these young gentlemen would ever come so often to see me. I have to thank you, Eliza, for this civility.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With a little temper.]</i> You may thank a lack of occupation on their part. You know very well my opinion of Mr. Darcy!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Yes. You have often expressed it. I wish I were as well informed of Mr. Darcy'sopinion of Eliza.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	When you know the one, you know the other. They are identical.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Well, perhaps under the circumstances, that is the most satisfactory condition of things. And do we hold the same opinion of Colonel Fitzwilliam?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Tossing her head.]</i> Oh, Colonel Fitzwilliam!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Looking at</i> ELIZABETH <i>sharply, and after a short silence.]</i> And so Jane is once more at home after her visit in London, andLydia has gone to Brighton after all. How did she ever manage to persuade your father?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, Lydia was so determined upon it that she and mamma gave my father no peace till they had teased him to consent. But I am very sorry. Lydia is too foolish, too ignorant and wilful to be trusted away from home. I only hope that no harm will come of it.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	And is Mr. Wickham still with the regiment?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, he went with it to Brighton.<align=center><b>CHARLOTTE.</b></align>
+
+	I hear that he is thinking of marrying Miss King, since she has just received a legacy of ten thousand pounds. I should be sorry to think that our friend was mercenary.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	A man in distressed circumstances has not time for all those elegant decorums which other people may observe. If Miss King does not object to it, why should we?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>Her</i> not objecting does not justify—him.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Emphatically.]</i> Well, have it as you choose. <i>He</i> shall be mercenary, and <i>she</i> shall be foolish! Mr. Wickham's worst fault,after all, is his power of being agreeable. Thank heaven, we both of us know some men who haven't one agreeable quality. Stupid men are the only ones worth knowing!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Smiling.]</i> Well, well, Eliza! That speech savours a little of—disappointment.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, yes—anything you please!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Changing the subject.]</i> And you say that Jane is not in her usual spirits?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Shortly.]</i> Yes.<align=center><b>CHARLOTTE.</b></align>
+
+	And she is looking poorly?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Still more shortly.]</i> Yes—very!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Did she see much of the Bingleys in London?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Bursting out hotly.]</i> She saw nothing of them. Oh, Charlotte, I have just had all my suspicions verified.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Your suspicions?<align=center><b>ELIZABETH.</b></align>
+
+	Yes, there has been an arrangement in all this. Mr. Bingley has been kept away from Jane by—— <i>[Stops suddenly.]</i>
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Looks up curiously, then speaks quickly.]</i> Don't imagine any such nonsense, Eliza. A young man like Mr. Bingley so easily falls in love with a pretty girl for a few weeks—and, when accident separates them, so easily forgets her, that this sort of inconstancy is very frequent.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	We do not suffer from accident, Charlotte. A young man of independent fortune does not suddenly decide of his own free will to think no more of a girl with whom he was violently in love.<align=center><b>CHARLOTTE.</b></align>
+
+	But were they so violently in love?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes—I never saw a more promising inclination. Why, Mr. Bingley would talk to no one else—would look at no one else. Is not general incivility the very essence of love?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Smiling.]</i> It is usually a good test. But if Jane did not return his affection—— It really did not seem to me that there was anything <i>violent</i> in Jane's attitude. I could never see that she showed any extreme affection for Bingley.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Hotly.]</i> Well, I know that Jane was very much in love with him, and that she showed her affection as much as her nature would allow. If Bingley didn't see it he must have been a simpleton. No—the real trouble was that Jane didn't see him often enough, perhaps, to make her understand his character.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Oh, if Jane were married to Bingley to- morrow, I should think she had as good a chance of happiness as if she were studying him for a twelve-month. It is far better to know as little as possible of the person with whom you are to pass your life.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Demurely.]</i> In some cases that is undoubtedly true.<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Appears at the garden door. He wears a wide-brimmed hat and carries a hoe—also a large basket. He looks in.]</i> Ah! A very charming domestic picture! <i>[Taking a bunch of radishes from the basket, he speaks to</i> CHARLOTTE.] My dear, I have found some fine early radishes. I thought it would be a graceful attention on your part to send some of these to Miss de Bourg. <i>[He sits upon the chair near the doorway.]</i>
+
+<align=center><b>CHARLOTTE.</b></align><align=center><b>I fear the apothecary might object.</b></align>
+
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	True—they might not be suitable, but <i>[Looking at them proudly.]</i> they are very fine radishes. <i>[To</i> ELIZABETH.] Miss Elizabeth, I am very successful in my gardening. I consider the work I do in my garden to be one of my most respectable pleasures. Lady Catherine is always ready to encourage me in it, and my dear Charlotte is ever willing that I should leave her side for the sake of this healthful exercise. <i>[Looking at the radishes again.]</i> It is, indeed, a pity that Miss de Bourg is not well enough to enjoy them. My dear Charlotte has doubtless told you, Miss Elizabeth, of the alliance which is in prospect between Miss de Bourg and Mr. Darcy. This extreme delicacy of constitution would seem to be the only bar to their happiness.<align=center><b>ELIZABETH.</b></align>
+
+	Yes, Charlotte has told me that Miss de Bourg is sickly. She will make Mr. Darcy a very proper wife.
+
+	[CHARLOTTE <i>looks anxiously at</i> MR.
+COLLINS <i>as</i> ELIZABETH <i>says</i>
+	this, but he is gazing out of the door and
+does not seem to notice
+	the remark.]
+
+
+<align=center><b>MR. COLLINS.</b></align><align=center><b>I hope you are pleased with Kent, Miss</b></align>
+<align=center><b>Elizabeth.</b></align>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Very much, Mr. Collins.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	I do not think the kingdom can boast a grander scene than the one now spread before our eyes: <i>[Pointing.]</i> This garden—that park with Rosings in the distance. Do not you think my dear Charlotte is most fortunately placed, Miss Elizabeth?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Most fortunately, Mr. Collins.<align=center><b>MR. COLLINS.</b></align>
+
+	And when you have seen Lady Catherine, you will be more deeply impressed, I am sure. We can hardly expect her to call upon you. This illness of Miss de Bourg would prevent it, and in any case it would be an act of extreme condescension on her part; but I am quite confident that you will receive an invitation to drink tea of a Sunday evening with her, after Mr. Darcy and his cousin are gone, of course. And—we may later have an invitation to dinner—although I would not for the world arouse in you false hopes which may be shattered.
+
+<align=center><b>MARTHA.</b></align>
+
+	<i>[Enters in great excitement.]</i> Oh, Mrs. Collins! Lady Catherine's carriage is turning into the lane and <i>she</i> is in it!<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Rising in great excitement.]</i> Lady Catherine—at this hour! What amazing condescension! <i>[He turns in a helpless manner to</i> CHARLOTTE.] But, my dear, I am quite unprepared. My habiliments—I would not be wanting in respect.—What shall I do?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Hurriedly putting up her work and giving her hat and gloves to the maid.]</i> Go make yourself ready, Mr. Collins. We will do the same. [CHARLOTTE <i>pushes</i> MR. COLLINS <i>gently toward the door.]</i>
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Protesting.]</i> Yes—yes! But this implement——
+	<i>[He holds out the hoe.]</i><align=center><b>CHARLOTTE.</b></align>
+
+	Give it to Martha!
+
+	[MR. COLLINS <i>hastily gives the hoe to the</i>
+<i>maid and then goes out.</i>
+	He instantly returns, however, and again
+appeals in distressed
+	tones to his wife.]
+
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Holding out the basket.]</i> And these radishes, my dear?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Martha, take the radishes from Mr. Collins.<align=center><b>MARTHA.</b></align>
+
+	Yes, ma'am.
+
+	<i>[The maid tries to hold at once—basket,</i>
+<i>hoe, hat, and gloves, as</i>
+	she stands in a corner, open-mouthed.]
+
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Again emerging from the door.]</i> Do not make yourself uneasy about your own apparel, Miss Elizabeth; Lady Catherine is far from requiring that elegance in us which becomes herself and daughter—I——
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Impatiently.]</i> Oh, do go, Mr. Collins! Lady Catherine will be here in an instant!
+	<i>[She shuts the door on</i> MR. COLLINS.]<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Greatly amused at all this excitement.]</i> Are you going to make any change in your dress, Charlotte? Do you wish me to do so?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Well, Eliza, if you wouldn't mind, I should like you to put on your sprigged muslin. In spite of what Mr. Collins says, I know it would please him. I have no time to change. Is my cap straight? Oh, here she is. <i>[To the maid, who stands staring, with her arms full.]</i> Why, Martha! Are you still there? Go! Go! <i>[She bustles the maid out of one door, then runs to the other, calling her husband.]</i> Mr. Collins! Mr. Collins!
+
+	<i>[She then rushes into the garden,</i>
+<i>followed immediately by</i> MR.
+	COLLINS <i>in the same state of excitement.</i>
+ELIZABETH, <i>as she looks</i>
+	after them, is convulsed with laughter.]<align=center><b>ELIZABETH.</b></align>
+
+	So, at last—her high and only mightiness! No tremors, Elizabeth! Now is the time for all your courage. <i>[She runs laughing out of the room.]</i>
+
+	<i>[Sounds of voices are heard, and</i> LADY
+CATHERINE <i>appears escorted</i>
+	up the path by <i>CHARLOTTE and</i>
+<i>COLLINS.]</i>
+
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[As she reaches the door.]</i> You keep too many hens, Mrs. Collins. There is just a certain number which are profitable—beyond that there is waste. [LADY CATHERINE <i>sits on the sofa.]</i> A clergyman's wife should set an example of thrift. You should have asked my advice.<align=center><b>MR. COLLINS.</b></align>
+
+	Mrs. Collins will in the future regulate her poultry-yard according to your directions, Lady Catherine, if you will be so condescending as to give them.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Yes, thank you, Lady Catherine.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Will your Ladyship not take some refreshment?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Oh, yes—let me fetch you a cup of tea?
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	No, no—I wish nothing. <i>[To</i> MR. COLLINS.] But you may go, Mr. Collins, andsee if Jones is walking the horses up and down. I do not trust Jones.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	With great pleasure, your Ladyship. [MR. COLLINS <i>goes out.]</i>
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[To</i> CHARLOTTE.] I thought you had a visitor, Mrs. Collins.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Yes, your Ladyship—I have. It is my friend, Miss Elizabeth Bennet. She is a cousin of Mr. Collins and a neighbour of ours in Hertfordshire.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	I have heard about her. Fitzwilliam says she is a very genteel, pretty kind of girl.<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Pleased.]</i> Indeed she is, Lady Catherine.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Well, where is she?
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	She has gone to make a little change in her dress, before presenting herself to your Ladyship.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Oh! very proper—very proper!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	I am delighted to hear that Miss de Bourg is better, Lady Catherine.<align=center><b>LADY CATHERINE.</b></align>
+
+	Yes, thank you. She is very greatly improved. <i>[After a slight pause, with impatience.]</i> Well, Miss Bennet takes her time!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[Anxiously.]</i> I am sure she will be here in a moment. [ELIZABETH <i>enters.]</i> Oh, here she is. <i>[Presenting</i> ELIZABETH.] Lady Catherine, Miss Elizabeth Bennet. [ELIZABETH <i>curtsies.]</i>
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Without leaving her seat, looks</i> ELIZABETH <i>over from head to foot.]</i> Oh, how do you do, Miss Bennet. You are younger than I thought!<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Smiling.]</i> Indeed?
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	You know my nephew, Mr. Darcy?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, I met him in Hertfordshire.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Humph! And you know Colonel Fitzwilliam?
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I have only met Colonel Fitzwilliam since</b></align>
+<align=center><b>coming here.</b></align>
+
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Humph! Has your governess left you?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Half laughs.]</i> My sisters and I have never had a governess, Madam.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	No governess! I never heard of such a thing! Your mother must have been quite a slave to your education.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Smiling.]</i> I assure you she was not, Lady Catherine.<align=center><b>LADY CATHERINE.</b></align>
+
+	Then who taught you? Without a governess you must have been neglected.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Such of us as wished to learn, never wanted the means, Madam.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Well, if I had known your mother, I should have advised her most strenuously to engage a governess. I should have seen to it myself. <i>[To</i> CHARLOTTE.] Go on with your work, Mrs. Collins. A clergyman's wife should set an example of industry. <i>[Looking at</i> CHARLOTTE'S <i>embroidery with disapproval.]</i> I will send you some more of the parish petticoats to hem, Mrs. Collins. <i>[To</i> ELIZABETH.] Go on with your work, Miss Bennet. Young ladies should never be idle. <i>[Both</i> ELIZABETH <i>and</i> CHARLOTTE <i>go</i><i>on with their embroidery. Looking hard at</i> ELIZABETH.] Pray what is your age, Miss Bennet?
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I am not one and twenty.</b></align>
+
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	You have sisters, have not you?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, Madam.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Are any of them out?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	All, Madam.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	What! All out at once? Very odd! Out before the oldest is married!<align=center><b>ELIZABETH.</b></align>
+
+	Really, Madam, I think it would be very hard on the younger sisters not to have their share of society because the eldest one does not happen to be married. That would hardly be likely to promote sisterly affection, or delicacy of mind.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Upon my word, you give your opinion very decidedly for so young a person! Your sisters may be married before you. You must not be too ambitious. A good many young girls have lost their chances through being too ambitious. <i>[Looking at a large picture on the wall and then pointing to it.]</i> Mrs. Collins, I suppose you have shown Miss Bennet this print of Pemberley—Mr. Darcy's place?<align=center><b>CHARLOTTE.</b></align>
+
+	Yes, Lady Catherine.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Complacently.]</i> Pemberley is one of the finest places in England. My daughter Anne is very fond of it, which is fortunate, since she will probably spend the most of her life there.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	Most fortunate, your Ladyship.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[To</i> ELIZABETH.] You see my nephews here often, Miss Bennet?<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Mischievously.]</i> Yes, <i>very</i> often, Lady Catherine.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Humph! Well, idle young gentlemen often make very foolish use of their time. My daughter, Miss de Bourg, is unfortunately not able to accompany Mr. Darcy in his walks as often as both of them could desire.
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	<i>[Entering.]</i> I think your Ladyship's mind may be quite at rest about the horses. Jones seems to have them well in hand.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Oh, I am glad you have come back, Mr. Collins. I am going to ask you and Mrs.Collins to go and see the new cottages with me. I shall take you in the carriage. <i>[To</i> CHARLOTTE.] You had better put on a plain bonnet, Mrs. Collins.
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	By all means, your Ladyship. <i>[She goes out.]</i>
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Are you quite ready to go, Mr. Collins?
+
+<align=center><b>MR. COLLINS.</b></align>
+
+	Oh—assuredly, your Ladyship—quite!
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[To</i> ELIZABETH.] Miss Bennet, I should advise you to write to your family while we are gone. [CHARLOTTE <i>returns in her bonnet and mantle.</i> LADY CATHERINE<i>looks her over.]</i> Yes, that will do very well!
+
+<align=center><b>CHARLOTTE.</b></align>
+
+	<i>[To</i> ELIZABETH.] We shall not be gone very long, Eliza.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	I am not sure of that, Mrs. Collins, but I have provided an occupation for Miss Bennet during our absence. Good morning, Miss Bennet. I may ask you later for dinner.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Curtsying.]</i> Good morning, Madam. <i>[All go out,</i> MR. COLLINS <i>showing servile attentions to</i> LADY CATHERINE. ELIZABETH <i>watches them from the door.]</i> Really! I might have spared myself some of the mortifications I have felt for the shortcomings of my own family. The contrast is not such a violent one after all.<i>[Looking at the writing desk.]</i> However, Lady Catherine can give good advice. I really ought to write to my poor, dear Jane.
+
+	<i>[She seats herself at the writing</i>
+<i>table—gets out her paper, etc.</i>
+	and begins her letter when the door-bell
+sounds. <i>ELIZABETH starts</i>
+	and is putting away the writing materials,
+when the maid ushers in
+	MR. DARCY, <i>who seems much excited.]</i>
+
+
+<align=center><b>DARCY.</b></align>
+
+	I am here again, Miss Bennet. I saw Mr. and Mrs. Collins drive away with my aunt. I have something which I <i>must</i> say to you. <i>[He walks excitedly up and down for a moment, while</i> ELIZABETH <i>watches him in amazed silence. Then he suddenly goes up to her and begins to speak in an agitated manner.]</i> Miss Bennet—in vain have I struggled! It will not do! My feelings will notbe repressed! You must allow me to tell you how ardently I admire and love you!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Is perfectly astounded. She stares, colours, doubts, and is silent.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Taking her silence for encouragement.]</i> Miss Bennet, I can well understand your own astonishment at this declaration, for I am amazed at myself! My feeling for you has taken possession of me against my will, my reason, and almost against my character!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Starting in indignation.]</i> Sir!<align=center><b>DARCY.</b></align>
+
+	Oh, understand me, I beg of you! For yourself alone my admiration is only too natural. I share it with everyone who has the happiness of knowing you. But—pardon me—for it pains me to offend you—the defects of your nearest relations, the total lack of propriety so frequently betrayed by your family, has so opposed my judgment to my inclination, that it has required the utmost force of passion on my part to put them aside. But, my dear Miss Bennet, your triumph is complete. Your own loveliness stands out the fairer in its contrast to your surroundings, and I now hope that the strength of my love may have its reward in your acceptance of my hand.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Who has gone through all sorts of emotions during this speech, speaks, in a constrained manner as if trying to control</i><i>herself.]</i> Mr. Darcy—in such cases as this, it is, I believe, the established mode to express a sense of obligation for the sentiments avowed, however unequally they may be returned. If I could feel gratitude I would now thank you. But I cannot. I have never desired your good opinion, and <i>you</i> have certainly bestowed it most unwillingly.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Leaning against the mantel-piece, hears her words with no less resentment than surprise. After a little he speaks in a voice of forced calmness.]</i> And that is all the reply which I am to have the honour of expecting? I might perhaps wish to be informed why, with so little endeavour at civility, I am thus rejected. But it is of small importance.<align=center><b>ELIZABETH.</b></align>
+
+	I might as well inquire why, with so evident a design of insulting me, you chose to tell me that you liked me against your will, your reason, and even against your character! Was not this some excuse for incivility, if I was uncivil?
+
+<align=center><b>DARCY.</b></align>
+
+	I very clearly explained that the objections which appealed to my reason applied entirely to your <i>family,</i> and in no respect to yourself.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	I am a part of my family, Mr. Darcy; and allow me to say that, since I have had the opportunity of comparing my relations with your own, the contrast is not so marked as I had been led to suppose. [DARCY <i>starts.]</i> But—aside from all questions of eitherfeeling or family—do you think any consideration would tempt me to accept the man who has been the means of ruining, perhaps forever, the happiness of a most beloved sister, and involving her in misery of the acutest kind? [DARCY <i>looks at her with a smile of incredulity..]</i> Can you deny that you have done this?
+
+<align=center><b>DARCY.</b></align>
+
+	I have no wish of denying that I did everything in my power to separate my friend from your sister. I did not, indeed, anticipate that I should involve either of them in "misery" of any kind. On your sister's side, at least, I was never able to discover any symptoms of peculiar regard for Mr. Bingley. While, for every reason, I must rejoice in my success with my friend; toward him I have been kinder than toward myself.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With disdain.]</i> Your arrogance in calmly deciding the extent of other people's sentiments does not surprise me. It is of a piece with your whole nature! But your interference in my sister's concerns is not all. Long before it had taken place, my opinion of you was decided. Your character was unfolded in the recital which I received months ago from Mr. Wickham. [DARCY <i>starts excitedly.]</i> What can you have to say on this subject? In what imaginary act of friendship can you here defend yourself?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[In a tone of suppressed excitement, in marked contrast to his previous self- assured manner.]</i> You take an eager interest in that gentleman.<align=center><b>ELIZABETH.</b></align>
+
+	Who that knows what his misfortunes have been can help feeling an interest in him?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Contemptuously.]</i> His misfortunes! Yes, his misfortunes have been great indeed!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With energy.]</i> And of your infliction! You have reduced him to his present state of poverty—comparative poverty; you have withheld the advantages which you must know to have been designed for him. You have done all this, and yet you can treat the mention of his misfortunes with contempt and ridicule!<align=center><b>DARCY.</b></align>
+
+	<i>[Walking up and down the room with quick steps.]</i> And this is your opinion of me? This is the estimation in which you hold me! I thank you for explaining it so fully. <i>[Stopping and looking at her.]</i> Perhaps if I were to divulge the truth regarding Mr. Wickham, I might give <i>you</i> as great a surprise as you have given <i>me. [After a slight pause.]</i> I do not care to go into particulars, but in justice to myself, I must tell you that the man whom you consider a martyr is a profligate with the most vicious propensities. A man who should never have entered your home, for his presence there is a constant source of danger.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In indignation.]</i> Mr. Darcy!<align=center><b>DARCY.</b></align>
+
+	<i>[With dignity.]</i> I am ready to give you the full proofs of all I have said, Miss Bennet, whenever you may so desire, although I would gladly forget all the miserable circumstances myself, and no obligation less than the present should induce me to unfold them to any human being.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Coldly.]</i> Your judgment in the matter of my sister's happiness has given me a gauge by which I can measure your fairness to a man who has been so unfortunate as to offend you. My faith in Mr. Wickham is unshaken.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Looking at</i> ELIZABETH <i>in indignation and by a great effort governing himself.]</i> I shall take what you have said, Miss Bennet,as a reflection on my <i>judgment</i> alone; otherwise, my veracity would be at stake, and this, I am sure, you did not intend. Indeed I understand your whole position perfectly. I have erred in the manner of my declaration. Your bitter accusations might have been suppressed, had I concealed my struggles. It is my own fault. I have wounded your pride. I should have flattered you into the belief that I was impelled by inclination, by reason, by reflection, by everything! But disguise of every sort is my abhorrence. Could you expect me to rejoice in the inferiority of your connections?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Angrily.]</i> And do you expect <i>me</i> to rejoice in your proposal that I ally myself to the conceit and impertinence of <i>yours?</i> No, Mr. Darcy! The manner of your declaration has affected me only in one way:—it has spared me the concern which I might otherwise have felt in refusing you, had youbehaved in a more <i>gentlemanlike</i> way. [DARCY <i>starts.]</i> You could not, however, have made me the offer of your hand in any possible way that would have tempted me to accept it. [DARCY <i>looks at her with an expression of mortified amazement.]</i> I had not known you a month, before I felt that you were the last man in the world whom I could ever be prevailed upon to marry.
+
+<align=center><b>DARCY.</b></align>
+
+	You have said quite enough, Madam! I perfectly comprehend your feelings and have now only to be ashamed of what my own have been. Forgive me for having taken up so much of your time, and accept my best wishes for your health and happiness. [DARCY <i>hastily leaves the room.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Sinking into a chair, then getting up and walking excitedly about the room.]</i> To insultmy family! To think I was ready to fall on my knees, in gratitude for his condescension! To calmly dispose of Jane's happiness! <i>[Stopping in her walk and with a half-amused smile.]</i> And yet really to be in love with me in spite of every obstacle. <i>[Throwing herself again into the chair, half laughing, half crying.]</i> Oh, Jane, Jane! I wish you were here!
+
+<align=center><b>MARTHA.</b></align>
+
+	<i>[Enters with a letter.]</i> Here is a letter, Miss. The express has just brought it.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	A letter? For me?
+
+<align=center><b>MAID.</b></align>
+
+	Yes, Miss—[She <i>gives</i> ELIZABETH <i>the letter; curtsies and goes out.]</i><align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking at the letter.]</i> Why, it is from Jane! What can be the matter? <i>[She opens the letter hurriedly and reads.]</i> "Dearest Lizzy—I have bad news for you, and it cannot be delayed. An express came to us last night from Colonel Forster. He told us that Lydia had run away from Brighton with one of his officers:—to own the truth—with Wickham!"
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh! Wickham! <i>[Going on with the letter.]</i> "He first thought they had gone to Scotland, but, oh, Lizzy, it is far worse than that! We now know that Wickham never intended to go there, or to marry Lydia at all!"
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh! <i>[Reading again.]</i> "Colonel Forster has been here to-day. He says Wickham is not aman to be trusted! He has left Brighton terribly in debt, and his record is bad in every way. Oh, Lizzy, our distress is very great! My father is going to London with Colonel Forster instantly to try to discover the fugitives. It is hard to ask you to shorten your visit, but we are in such distress that——" <i>[Darting from her seat.]</i> Oh where—where is the express? I must write. No—I must go. Oh, Lydia and Wickham! I must go at once! I must send someone for a carriage. <i>[She rushes to the garden door calling.]</i> Martha, Martha! The express! <i>[Suddenly she calls again.]</i> Oh, Colonel Fitzwilliam, is that you?
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[Appearing in the garden.]</i> What is the matter, Miss Bennet?<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Wildly.]</i> Oh, Colonel Fitzwilliam—the express—or can you get me a carriage? I have bad news from home. I must return at once and Mr. Collins is away. Will you be so kind? <i>[She falls, half-fainting, upon a chair near the door.]</i>
+
+<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	<i>[With concern.]</i> Certainly, my dear Miss Bennet—of course—but—— <i>[Calling off.]</i> Darcy, don't wait for me. I can't join you now. Miss Bennet is in distress.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Entering.]</i> Miss Bennet? Good God! What is the matter?<align=center><b>COLONEL FITZWILLIAM.</b></align>
+
+	Miss Bennet has just had bad news from home. She wishes to return, and desires a carriage.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[In a decided tone.]</i> Do you go for the carriage, Fitzwilliam. Get one from the stables. [FITZWILLIAM <i>hesitates.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	Go. I will remain with Miss Bennet.
+	[FITZWILLIAM <i>goes out.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[To</i> ELIZABETH <i>very gently.]</i> Shall I call the maid, Miss Bennet? A glass of wine? Shall I get it for you? You are very ill.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Hardly able to speak.]</i> No, I thank you: there is nothing the matter with me. I am quite well. I am only distressed by some dreadful news which I have just received from Longbourn. <i>[She bursts into tears.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Helplessly.]</i> I am sorry, very indeed!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[After a short silence.]</i> I have just had a letter from Jane with such <i>dreadful</i> news! It cannot be concealed from anyone.
+
+<align=center><b>DARCY.</b></align><align=center><b>I am grieved, Miss Bennet. Grieved</b></align>
+<align=center><b>indeed!</b></align>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, Mr. Darcy, you were right. If I had only believed you! You, and others! But I could not believe it. <i>[She sobs.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Greatly moved.]</i> What is it, my dear Miss Bennet? What has happened?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Wildly.]</i> Oh, I cannot tell it, and yet everyone must know! My sister Lydia—has—has eloped—has thrown herself into the power of—of <i>Mr. Wickham!</i> She has no money, nothing that can tempt him to—she is lost forever! <i>[She sobs again.]</i><align=center><b>DARCY.</b></align>
+
+	Good God, Miss Bennet! Your sister and Wickham! Oh, this is <i>my</i> fault. I should have realised this danger—I should have spoken. My own wretched experience with this man should have been told.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Wonderingly.]</i> Your experience!
+
+<align=center><b>DARCY.</b></align>
+
+	Yes—I—you remember. I hinted it to you—to-day. But I should long ago have spoken boldly.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	What do you mean?<align=center><b>DARCY.</b></align>
+
+	Mr. Wickham attempted this same plan with my own sister—two years ago. She was an ignorant, innocent, trusting girl of fifteen. Happily, his villainy was discovered and prevented. But oh, I should have told you! Had his character been known, this could not have happened.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	You tried to tell me, Mr. Darcy. Everybody has tried to warn me. But I could not believe it, and now—it is too late, too late!
+
+<align=center><b>DARCY.</b></align>
+
+	Let us hope not. Is what you have told me certain—absolutely certain?<align=center><b>ELIZABETH.</b></align>
+
+	Oh, yes. They left Brighton together on Sunday night. They are certainly not gone to Scotland.
+
+<align=center><b>DARCY.</b></align>
+
+	And what has been done, or attempted, to recover your sister?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	My father has gone to London. He will beg my uncle Gardiner's assistance. But nothing can be done! I know very well that nothing <i>can</i> be done. How is such a man to be worked on? How are they ever to be discovered? I have not the smallest hope. It is all horrible!<align=center><b>DARCY.</b></align>
+
+	Miss Bennet, I have made a wretched mistake in all this. Would to Heaven that anything could be said or done on my part that might make you reparation, or offer consolation to such distress!
+
+	[ELIZABETH <i>sinks sobbing into a chair</i>
+<i>while</i> DARCY <i>walks up and</i>
+	down in deep thought. In a moment a
+carriage is heard outside—then
+	voices.]
+
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Looking out.]</i> Mr. and Mrs. Collins are returning. What would you wish me to do?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, I do not know! I do not know!<align=center><b>DARCY.</b></align>
+
+	<i>[Returning to</i> ELIZABETH, <i>speaks quickly and in deep concern.]</i> You really wish to return home at once?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Rising from her chair.]</i> Oh, yes, yes—at once. <i>[Reaching her hand to him appealingly.]</i> Take me home, Mr. Darcy! Take me home!
+
+	<i>[At this instant</i> MR. AND MRS. COLLINS
+<i>appear at the garden door,</i>
+	and, transfixed with astonishment, stand
+gazing at <i>DARCY and</i>
+	ELIZABETH.]<align=center><b>ACT IV</b></align>
+
+	<i>The Lawn and Shrubbery at Longbourn.</i>
+MRS. BENNET <i>is seated in a</i>
+	garden chair with pillows at her back. She
+has an umbrella over her
+	head. Near her stands a table on which
+are bottles, dishes, etc.
+	She wears a big cap, and is gowned in a
+widely-flowing, flowered
+	chamber-robe, over which is fastened a
+shawl; across her knees is a
+	lap-robe. Her entire get-up is grotesque
+and laughable. About her
+	hover the housekeeper, <i>HILL and JANE.</i>
+
+
+<align=center><b>JANE.</b></align>
+
+	Dear mamma, do try and take some of this nice gruel. You will be ill if you do not eat something.<align=center><b>HILL.</b></align>
+
+	Yes, do, I beg of you, Madam. Now that you are once more in the air, if you will only take some food you will feel much better.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Fretfully.]</i> How can I feel better? I must be ill. It is all very well for the rest of you, now that this disgrace has been brought upon me—but if I had been able to carry my point—if I could have gone to Brighton with all my family, this would never have happened. But poor dear Lydia had nobody to take care of her. Oh, that villainous Wickham! I am sure there was some great neglect or other somewhere, for Lydia is not the kind of girl to run away with a man. But no one would listen to me. I was overruled, as I always am. Poor Lydia! Poor dear child!<align=center><b>JANE.</b></align>
+
+	<i>[Soothingly.]</i> Oh, mamma, try to be calm.
+
+<align=center><b>HILL.</b></align>
+
+	Yes, Madam, this excitement is so bad for you.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	How can I help being excited? You have no feelings. Here is Mr. Bennet gone away, and I know he will fight that abominable Wickham and be killed. And then what is to become of us all? The Collinses will turn us out before Mr. Bennet is cold in his grave.
+
+<align=center><b>JANE.</b></align>
+
+	Oh, mamma, do not have such terrific ideas.<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Weeping.]</i> If my brother Gardiner is not kind to me, I do not know what we shall do.
+
+<align=center><b>JANE.</b></align>
+
+	Yes, yes. My Uncle Gardiner is very kind. He is doing everything in his power for us. He is helping my father now in London, you know. I hope he will find Lydia, and perhaps he may be able to arrange a marriage after all. You must not give up so, dear mamma.
+
+<align=center><b>HILL.</b></align>
+
+	No indeed, Madam. You must not indeed.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Brightening.]</i> Yes, Jane, that is true. My brother may be able to see that they are married. Write to him at once, Jane. Tellhim to find them out wherever they may be, and if they are not married already, make them marry. Oh, I do think that Wickham is the wickedest young man in the world to so deceive my poor innocent Lydia. But, Jane, go and write my brother and tell him that Lydia need not wait for wedding clothes—don't let her even give directions till she has seen me, for she doesn't know which are the best warehouses. And oh, Jane, tell my brother to keep your father from fighting that hateful Wickham. Tell him what a dreadful state I am in.
+
+<align=center><b>JANE.</b></align>
+
+	Yes, mamma. <i>[She is about to go.]</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Where are you going?<align=center><b>JANE.</b></align>
+
+	Why, to write the letter, mamma.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Fretfully.]</i> Oh, not just this minute. Don't leave me alone. Where is Lizzy?
+
+<align=center><b>JANE.</b></align>
+
+	She has gone down the road to meet the post. She hopes to bring you good news.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Lamenting.]</i> She had better stay here and be of some help. She has only just got home and now she leaves me. But nobody thinks of me. Nobody knows what I suffer. I am frightened out of my wits. I have such tremblings and flutterings all over me—such spasms in my side—and pains in my head, and such beatings at my heart.Oh, I can get no rest by night or by day! <i>[To</i> HILL.] You might try and do something, Hill. Where is my soothing draught?
+
+<align=center><b>HILL.</b></align>
+
+	<i>[Looking.]</i> Here, Madam. No, I must have left it in your room. I will run fetch it. <i>[She goes out quickly.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Who has been looking off toward the driveway during part of this tirade.]</i> Oh, mamma—mamma! Lizzy's running up the drive. She is smiling! She has some good news, I am sure.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Take care, Jane. You are exciting me. Oh, my poor nerves.
+	[ELIZABETH <i>enters, breathless. She has a letter in her hand.]</i><align=center><b>ELIZABETH.</b></align>
+
+	Oh, good news—good news, Jane!—mamma! They are married!
+
+<align=center><b>JANE.</b></align>
+
+	Oh, Lizzy—Lizzy!
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	You are sure, Lizzy? Don't excite me. You are sure?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Half laughing and half crying.]</i> Oh, yes, 'tis certain. My dear Aunt Gardiner has written me all about it. They are really married! Oh, how good my uncle is! <i>[She kisses the letter.]</i><align=center><b>MRS. BENNET.</b></align>
+
+	Oh, Jane—Oh, Lizzy! My dear, dear Lydia! She is really married! I shall see her again! Oh, my good, kind brother! But how did it happen, Lizzy?
+
+<align=center><b>JANE.</b></align>
+
+	Yes, tell us all about it. Let me read it. <i>[She reaches for the letter.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Keeping the letter.]</i> No, I will tell you. Well, my father and my uncle succeeded in finding Lydia. My aunt does not tell me just how it was done.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Triumphantly.]</i> And your father found that they were married after all. I told him——<align=center><b>ELIZABETH.</b></align>
+
+	No, mamma. They were not married, and they had no idea of being—but my father and uncle insisted upon it. They took Lydia away at once to my aunt's house and from there, they were married only yesterday at St. Clement's Church.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	St. Clement's—fine!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	My dear good uncle has arranged to have all Mr. Wickham's debts paid and my father is to settle an allowance on Lydia.
+
+<align=center><b>JANE.</b></align>
+
+	But where are they? What are they going to do?<align=center><b>ELIZABETH.</b></align>
+
+	My father is coming home at once. He may be here at any moment. At first he would not consent to let Lydia and Wickham come to us, but my aunt and uncle urged it—and my father knew how anxious mamma would be—and so <i>they</i> are coming here too.
+
+<align=center><b>JANE.</b></align>
+
+	At once?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, directly, to-day.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, my dear Lydia! How I long to see her, and to see my dear Wickham too. But the clothes, the wedding clothes! I must write to my Sister Gardiner about them directly.	<i>[She tries to get out of the chair.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	Oh, mamma, there is plenty of time for that.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Well, perhaps so. My dear, dear Lydia! How merry we shall all be together! I am so happy! Lydia married. She is Mrs. Wickham. How well it sounds. My dear Jane, I must see about the clothes. We will settle with your father about the money later. Oh, I am in such a flutter! Here comes Hill. [HILL <i>enters with the bottle.]</i> My dear Hill, have you heard the news? Miss Lydia is married and is coming home directly.
+
+<align=center><b>HILL.</b></align>
+
+	Indeed!<align=center><b>MRS. BENNET.</b></align>
+
+	Yes, you shall all have a bowl of punch, to make merry for her wedding, and I am going into the house to write about the clothes. <i>[To</i> JANE, <i>who is going with her.]</i> No, Jane, you stay where you are. I know what I am about. Come, Hill. Think of it—Mrs. Wickham!
+
+	<i>[She goes out leaning on</i> HILL'S <i>arm,</i>
+<i>leaving</i> JANE and ELIZABETH
+	together.]
+
+
+<align=center><b>JANE.</b></align>
+
+	Oh, Lizzy, how relieved and happy we should be. Is not it wonderful? <i>[Anxiously.]</i> Are you sure it is true? Have you told us all?<align=center><b>ELIZABETH.</b></align>
+
+	Yes, Jane, it is true. They are really married. And for this we are to be thankful. In spite of Lydia's folly and Wickham's wretched character, we are to rejoice. How strange it is! Heigh-ho!
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Putting out her hand for the letter which</i> ELIZABETH <i>still carries.]</i> May not I read the letter, Lizzy?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	No, not now, dear. My aunt has some queer notions in her head. Later perhaps. <i>[After a pause.]</i> I am very sorry now that in my agitation I told Mr. Darcy about this wretched affair. Now that it has come out so well, he need never have known anything about it, and it would have saved me a great deal of mortification.<align=center><b>JANE.</b></align>
+
+	But how would you ever have explained things to Charlotte and Mr. Collins without his help? Mr. Darcy made everything so smooth and plausible for your sudden departure.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, that is true.
+
+<align=center><b>JANE.</b></align>
+
+	Really, Lizzy, I think I shall have to take up the cudgels in Mr. Darcy's defence. His kindness to you has quite won my heart, and his amazing proposal was certainly a most flattering compliment. Why can you see no good in Mr. Darcy, Lizzy? You were always so full of excuses for Wickham, though it is true his open and delightful manners deceived us all.<align=center><b>ELIZABETH.</b></align>
+
+	Yes, there certainly was some great mismanagement in the education of those two young men. One has all the goodness and the other all the appearance of it.
+
+<align=center><b>JANE.</b></align>
+
+	I never thought Mr. Darcy so deficient in the appearance of it as you did, and he certainly could hardly have had the friends he has if he did not possess some good qualities. <i>[Shyly.]</i> Lizzy, have you heard that Mr. Bingley is back in Netherfield?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Astonished.]</i> Oh, Jane, no. When did he come? Have you seen him?<align=center><b>JANE.</b></align>
+
+	No; I hardly expect to see him.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Brightly.]</i> Yes, you will, if he has returned. <i>[Suddenly clapping her hands.]</i> Oh, I understand. <i>[Kissing her.]</i> My darling Jane, you are going to be very happy!
+
+<align=center><b>JANE.</b></align>
+
+	Lizzy dear—don't, don't. That is all over now, and besides I don't want to be happy unless you can be, too.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Oh, forty Mr. Bingleys wouldn't make me happy. Till I have your disposition, I never can have happiness. No, no, let me shift for myself. Perhaps if I have very good luck I may meet with another Mr. Collins in time.<align=center><b>HARRIS.</b></align>
+
+	<i>[Entering.]</i> Mr. Bennet has returned, Madam, and is looking for you.
+
+<align=center><b>JANE.</b></align>
+
+	Papa returned!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Where is he, Harris? <i>[Looking off.]</i> There he comes! Papa!
+
+	<i>[They run to meet</i> MR. BENNET, <i>and,</i>
+<i>bringing him in, seat him in</i>
+	a garden chair, one on either side of him.]
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Papa, tell us all about it quickly—quickly.<align=center><b>JANE.</b></align>
+
+	Are they really married, papa?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Yes, that misfortune is well settled on them. They are married fast enough.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And where are they? When will they be here?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	I should say they would be here directly. I didn't care to travel with them, but they are not far behind—only just far enough to keep out of the dust of my post chaise.<align=center><b>ELIZABETH.</b></align>
+
+	Dear papa—how you must have suffered!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Say nothing of that—who should suffer but myself? It has been my own doing, and I ought to feel it.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	You must not be too severe upon yourself.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	You may well warn me against such an evil. No, Lizzy, let me once in my life feel how much I have been to blame. The impression will pass away soon enough.<align=center><b>ELIZABETH.</b></align>
+
+	But, papa, how did you persuade them to marry?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	I didn't persuade them; I haven't the means. It is all your uncle's doing. He has managed to buy Wickham for us.
+
+<align=center><b>JANE.</b></align>
+
+	Oh, dear good uncle!
+
+<align=center><b>MR. BENNET.</b></align>
+
+	<i>[Looks at</i> JANE <i>quizzically.]</i> But there are two things that I want very much to know—one is how much money your uncle has laid down to bring it about, and the other, how I am ever to pay him.<align=center><b>JANE.</b></align>
+
+	But my uncle did not do it all?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	No, papa. My Aunt Gardiner has written me that you are to give Lydia an allowance.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Yes, one hundred a year. Do you think that any man in his proper senses would marry Lydia on so slight a temptation as one hundred a year?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	That is very true, though it had not occurred to me before. Oh, it must be my uncle's doings. Generous man! I am afraid he has distressed himself. A small sum could not do all this.<align=center><b>MR. BENNET.</b></align>
+
+	No, Wickham's a fool if he takes Lydia with a farthing less than ten thousand pounds. I should be sorry to think so ill of him in the very beginning of our relationship.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Ten thousand pounds! Heaven forbid! How is one-half such a sum to be repaid?
+
+<align=center><b>MR. BENNET.</b></align>
+
+	That is what I should like to know.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Well, my uncle's kindness can never be requited. If such goodness as his does not make Lydia miserable, then she will never deserve to be happy.
+	<i>[Laughter and voices are heard outside.]</i><align=center><b>ELIZABETH.</b></align>
+
+	Surely I hear voices. <i>[Looking off.]</i> Why, they have come. See papa—Jane—there are Lydia and Wickham.
+
+<align=center><b>MR. BENNET.</b></align>
+
+	Yes, here they are. I will go to the library. I can receive their congratulations later. You know I am prodigiously fond of Wickham, Lizzy. I defy even Sir William Lucas himself to produce a more valuable son-in-law.
+	<i>[He goes out.]</i>
+
+<align=center><b>JANE.</b></align><align=center><b>I must run and tell mamma.</b></align>
+
+	<i>[She is just starting when</i> WICKHAM <i>and</i>
+LYDIA <i>enter. They are</i>
+	in travelling dress and are followed by
+servants bringing all sorts
+	of bandboxes, wraps and parcels. They
+come in with the utmost
+	unconcern and no shadow of shame.]
+
+
+<align=center><b>LYDIA.</b></align>
+
+	Well, Jane, well, Lizzy, here we are!
+
+<align=center><b>WICKHAM.</b></align>
+
+	<i>[Smiling and unabashed.]</i> My sister, Jane—My sister Elizabeth.
+
+	<i>[He kisses their hands.</i> JANE <i>and</i>
+ELIZABETH <i>are confused and</i>
+	blushing. Neither <i>WICKHAM nor LYDIA</i>
+<i>is</i> in the least	discomposed.]
+
+
+<align=center><b>LYDIA.</b></align>
+
+	<i>[Looking about.]</i> Good gracious! Here I am again! I am sure I had no idea of being married when I went away, though I thought it would be very good fun if I was. Why don't you take the boxes in, Harris? Wickham, have you seen my pink-flowered bandbox? <i>[Looking over the parcels.]</i> No, it isn't here. Oh, my dear Wickham, do go fetch it—you know 'tis the box with the white satin hat you bought me. I wouldn't lose it for the world. Go, go!
+
+<align=center><b>WICKHAM.</b></align>
+
+	Certainly, my dear. <i>[To the girls.]</i> You see how eagerly I embrace my new opportunities!
+	<i>[He runs out, laughing.]</i><align=center><b>LYDIA.</b></align>
+
+	<i>[To</i> ELIZABETH <i>and</i> JANE.] Oh, girls, I am dying to give you an account of my wedding.
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I think there cannot be too little said on</b></align>
+<align=center><b>that subject.</b></align>
+
+
+<align=center><b>LYDIA.</b></align>
+
+	La, you are so strange. But Jane wants to hear, I know. Anyway, I want to tell you. Well, there was such a fuss! My aunt was preaching and talking away to me all the time I was dressing, just as if she was reading a sermon. I didn't hear one word in ten of it all. I was thinking of my dear Wickham. I longed to know whether he would be married in his blue coat. Well, we got to church, and then my uncle gave me a fright after we got there, because he was so late, and he was going to give me away, you know. But then, if he hadn't come, Mr. Darcy might have done as well.<align=center><b>JANE AND ELIZABETH.</b></align>
+
+	Mr. Darcy!
+
+<align=center><b>LYDIA.</b></align>
+
+	Oh, yes, Darcy was there. He came along with Wickham. <i>[Suddenly stopping.]</i> But gracious me! I quite forgot. I ought not to have said a word about it. I promised them as faithfully—what will Wickham say? It was to be such a secret.
+
+<align=center><b>JANE.</b></align>
+
+	If it was to be a secret, Lydia, say not another word on the subject. We shall ask you no questions.
+	[ELIZABETH <i>looks most anxious, but says nothing.]</i><align=center><b>LYDIA.</b></align>
+
+	Thank you—for if you did, I should certainly tell you all, and then Wickham would be angry. <i>[She sees</i> MRS. BENNET, <i>who enters in great excitement from the house.]</i> Oh, there is mamma.
+
+	<i>[They rush into each other's arms.</i>
+WICKHAM <i>returns at about the</i>
+	same time.]
+
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	Oh, my dear, dear Lydia! <i>[To</i> WICKHAM <i>with affectionate warmth.]</i> My dear Wickham!
+	<i>[They also embrace.]</i>
+
+<align=center><b>LYDIA.</b></align>
+
+	Oh, mamma! Aren't you glad to see us? [WICKHAM <i>turns and talks to</i> JANE <i>and</i>ELIZABETH.] Do all the people hereabouts know that I am married? I was afraid they might not, and so I let my hand just rest on the window-frame outside the carriage, so that everybody could see my wedding ring; and then I bowed and smiled like everything.
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	You may be sure, my dear, that everybody will rejoice with us in our good luck. <i>[Sighing.]</i> Your marriage is a great compensation to me after all my disappointment about Jane and Lizzy. I do not blame Jane, for she would have got Mr. Bingley if she could. But Lizzy! Oh, Lydia, it is very hard to think she might now have been Mrs. Collins! But how about your clothes?<align=center><b>LYDIA.</b></align>
+
+	Oh, I have a lot already. You may be sure I would not forget <i>them.</i>
+
+<align=center><b>MRS. BENNET.</b></align>
+
+	<i>[Alarmed.]</i> But you didn't know the best warehouses! Well, never mind, we will see to that later. Now you must all come in and have dinner. You must be famished. Come, girls. Come, my dear Wickham.
+
+	<i>[They all go toward the house. At the door</i>
+LYDIA <i>pushes</i> JANE
+	<i>back.]</i>
+
+
+<align=center><b>LYDIA.</b></align>
+
+	Ah, Jane, I take your place now. I go first because I am a married woman.
+
+	<i>[They all go into the house. After a pause,</i>HARRIS'S <i>voice is</i>
+	heard outside.]
+
+
+<align=center><b>HARRIS.</b></align>
+
+	Will not you come into the house, Madam?
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Entering, followed by</i> HARRIS.] No, I prefer to remain here. Tell Miss Elizabeth Bennet that a lady wishes to see her at once. Remember, I cannot be kept waiting.
+
+<align=center><b>HARRIS.</b></align>
+
+	Yes, Madam. <i>[He bows and goes out.]</i>
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Looks about her with a sniff, then deliberately seats herself in the big garden</i><i>chair with the umbrella over it. She mutters to herself from time to time and taps her foot impatiently.]</i> Insufferable impudence! Conceited little minx! She shall have a piece of my mind.
+	[ELIZABETH <i>comes to her from the house.]</i>
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Without moving.]</i> Miss Bennet, you can be at no loss to understand the reason of my journey hither. Your own heart—your own conscience must tell you why I come.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[In unaffected astonishment.]</i> Indeed, you are mistaken, Madam. I am not at all able to account for the honour of seeing you here.<align=center><b>LADY CATHERINE.</b></align>
+
+	Miss Bennet, you ought to know that I am not to be trifled with. I have just been told that you—that Miss Elizabeth Bennet would in all likelihood be soon married to my nephew, Mr. Darcy. Though I know it to be a scandalous falsehood, I instantly resolved on setting off for this place that I might make my sentiments known to you.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[With astonishment and disdain.]</i> If you believed it impossible to be true, I wonder you took the trouble of coming so far. What could your Ladyship propose by it?
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	At once to insist upon having such a report universally contradicted.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Coolly.]</i> Your coming to Longbourn to see me and my family, will be rather a confirmation of it, if indeed such a report is in existence.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	If! Do you then pretend to be ignorant of it? Do you not know that such a report is spread about?
+
+<align=center><b>ELIZABETH.</b></align><align=center><b>I never heard that it was.</b></align>
+
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	And can you likewise declare that there is no foundation for it?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Your Ladyship may ask questions which I shall not choose to answer.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	This is not to be borne. Miss Bennet, I insist upon being satisfied. Has he—has my nephew made you an offer of marriage?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Your Ladyship has declared it to be impossible.<align=center><b>LADY CATHERINE.</b></align>
+
+	It ought to be so. But your arts and allurements may have made him forget what he owes to himself and to all his family. You may have drawn him in.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	If I have, I shall be the last person to confess it.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Miss Bennet, do you know who I am? I have not been accustomed to such language as this. I am Mr. Darcy's own aunt, and am entitled to know all his dearest concerns.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	But you are not entitled to know <i>mine.</i><align=center><b>LADY CATHERINE.</b></align>
+
+	Let me be rightly understood. This match can never take place. No, never. Mr. Darcy is engaged to my daughter. Now what have you got to say?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Only this—that if it is so, you can have no reason to suppose Mr. Darcy will make an offer to me.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Hesitating.]</i> The engagement between them is of a peculiar kind. While in their cradles, my sister and I planned their union. Do you pay no regard to the wishes of his friends? Do not you see that honour, decorum—nay, interest, forbid you marrying my nephew? Yes <i>interest,</i> Miss Bennet. For you will be slighted and despised by everyone connected with him!<align=center><b>ELIZABETH.</b></align>
+
+	These are heavy misfortunes. But the wife of Mr. Darcy must have such extraordinary sources of happiness that she could have no cause to repine.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[In a rage.]</i> Obstinate, headstrong girl! Tell me once for all—are you engaged to my nephew?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Hesitates, then firmly.]</i> I am not.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Relieved.]</i> And will you promise me never to enter into such an engagement?<align=center><b>ELIZABETH.</b></align><align=center><b>I will make no promise of the kind.</b></align>
+
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Miss Bennet, I am shocked and astonished. I shall not go away until you have given me the assurance I require.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	And I certainly never shall give it. I must beg, therefore, to be importuned no further on the subject.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[In a fury, but trying to speak calmly.]</i> Not so hasty, if you please. I had hoped to spare you this last humiliation—but your insolence forbids it. I am no stranger to the particulars of your sister's infamous elopement. I know all! The young man's marrying her was a patched-up business atthe expense of <i>my nephew.</i> [ELIZABETH <i>starts violently.]</i> Oh, you needn't start, Miss! Nobody knows about the whole affair better than you. But I don't wonder you blush to find yourself discovered. You used your arts well. My nephew must have spent full five or six thousand pounds to save your family from disgrace. I should think that such generosity might appeal a little to your gratitude and your sense of decency.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Amazed.]</i> Oh, Madam,—I——
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	It is quite useless to protest. I have my facts from the best authority. Heaven knows Darcy has reason enough to keep away from Wickham's flirtations and entanglements, but <i>[stopping herself.]</i> that is a family affair. However, <i>you</i> have managed to get him mixed up in them again to the extent of fivethousand pounds. But that is not enough,—you want to make this shameless girl my nephew's <i>sister,</i> and the son of his father's steward his brother. Heaven and Earth! Are the shades of Pemberley to be thus polluted?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Speaking with great effort.]</i> Madam, you have insulted me in every possible manner. I must beg to return to the house. This is beyond endurance.
+
+<align=center><b>LADY CATHERINE.</b></align>
+
+	Selfish girl! You are then resolved to have him?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Lady Catherine, I have nothing further to say.<align=center><b>LADY CATHERINE.</b></align>
+
+	<i>[Rising from her chair.]</i> Very well. I shall now know how to act. Do not imagine your ambition will be gratified. Depend upon it, I shall carry my point. <i>[Going.]</i> I take no leave of you, Miss Bennet. You deserve no such attention. You will see what it is to rouse my displeasure.
+	[LADY CATHERINE <i>goes out.]</i>
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Sinking upon the garden seat, overwhelmed.]</i> Can it be possible? Do we owe all this to Darcy? Oh, it is intolerable! <i>[She puts her hands over her face in an abandonment of grief.]</i>
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Is heard outside calling.]</i> Lizzy! Lizzy! <i>[She enters, and on seeing her sister rushes to her.]</i> Lizzy dear! What is it? Is there anynew trouble?
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Throwing her arms about her sister.]</i> Oh, Jane, Jane! Yes, there is no end of trouble. Lady Catherine has been here.
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Astounded.]</i> Lady Catherine!
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, yes, and—she says—that—oh, Jane——
+
+<align=center><b>JANE.</b></align>
+
+	<i>[Distressed.] Tell</i> me, Lizzy!<align=center><b>ELIZABETH.</b></align>
+
+	She says it was Darcy who paid all the money to Wickham—it was Darcy saved us—and—and she says I persuaded him. <i>I</i> ensnared him, and—and she has insulted me.
+
+<align=center><b>JANE.</b></align>
+
+	My dear, dear Lizzy. There <i>must</i> be some mistake. It was my good uncle who——
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[A little calmer.]</i> No—no, Jane, it must be true. I can put things together now. My aunt's hints in the letter—you know I did not want to show it you. Then what Lydia let fall, and her fear of Wickham's anger.<align=center><b>JANE.</b></align>
+
+	<i>[Soothingly.]</i> Well, dear, even so, Mr. Darcy's <i>motive</i> is clear enough—and that should give you no pain.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	You are mistaken. I know his motive. He feels that he is responsible because he was silent about Wickham's true character. He told me that all this would never have happened, had he done his duty. And now, he will despise us. He will never wish to see us again as long as he lives!
+	<i>[She walks up and down in great excitement.]</i>
+
+<align=center><b>HARRIS.</b></align>
+
+	<i>[Entering; to</i> JANE.] The young gentlemen from Netherfield, Madam. I told them they would find you here.<align=center><b>ELIZABETH.</b></align>
+
+	Oh, Jane, I <i>cannot</i> see them.
+
+	<i>[She tries to run away, but before she can</i>
+<i>escape</i> BINGLEY
+	<i>enters, all smiles, followed by</i> DARCY,
+<i>who looks very much</i>
+	troubled and excited. They are both in
+riding dress; <i>DARCY</i>
+	<i>carries a whip.]</i>
+
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Shaking hands.]</i> Miss Bennet, I am so happy to see you again. Miss Elizabeth, it is good indeed to be back once more at Longbourn.
+	<i>[He takes</i> JANE <i>to a garden seat.]</i><align=center><b>DARCY.</b></align>
+
+	<i>[Embarrassed.]</i> Miss Bennet, believe me, I should not have followed my friend. I only expected to ride with him to the Lodge, but—but I met my aunt coming away from here, and from something she said, I feared,—I imagined she might have offended—distressed you.
+	[ELIZABETH <i>does not reply.]</i>
+
+<align=center><b>BINGLEY.</b></align>
+
+	<i>[Gaily.]</i> Miss Bennet is going to show me the Hermitage. We shall be back directly.
+	[JANE <i>and</i> BINGLEY <i>go out.]</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Looking anxiously at</i> ELIZABETH, <i>who remains silent.]</i> Forgive my intrusion. I will go.
+	<i>[He starts to go away.]</i><align=center><b>ELIZABETH.</b></align>
+
+	<i>[Recovering herself.]</i> No—stay, Mr. Darcy. Excuse my own incivility. Your aunt's visit has excited me. I shall be myself in a moment. [DARCY <i>stands by, miserable. At length she speaks in a calmer tone.]</i> Mr. Darcy, your aunt has told me of our overwhelming obligation to you. You must let me thank you for your unexampled kindness to my poor sister.
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Exploding and banging his whip against his knees.]</i>
+	Damn!—Oh, I beg your pardon, Miss Bennet. I <i>beg</i> your pardon. What right has my aunt to meddle in my affairs? How <i>dare</i> she give you such distress?<align=center><b>ELIZABETH.</b></align>
+
+	It is far better that we know the truth, Mr. Darcy. For my part, I can never express to you our obligation.
+
+<align=center><b>DARCY.</b></align>
+
+	Oh, Miss Bennet—I beg of you! The obligation was entirely my own. I only did what was my decent, plain duty. <i>[Faltering.]</i> You remember—I told you—if I had spoken, this would never have happened.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Yes, I remember. But you exaggerated your responsibility. I—we—of course my father will see you about your loan to us. I would not have Lady Catherine think——<align=center><b>DARCY.</b></align>
+
+	<i>[Furious again.]</i> Oh, I will settle matters with Lady Catherine! Have no fears on that score, Miss Bennet. <i>She</i> shall be set right, I assure you.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	Thank you. And for all your trouble—your kindness—my family can never repay you.
+
+<align=center><b>DARCY.</b></align>
+
+	Your family owes me nothing. If I had any thought beyond my duty, it was a thought of—you. [ELIZABETH <i>turns away.]</i> Oh, pardon me. Perhaps, I ought not to say all this—but I owe you a great deal, Miss Bennet—more than you can know; and I want you to understand me better. I really am not the pretentious prig I must have seemed to you. I wish you could forgive myabominable pride.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Looking at him with a half smile.]</i> I will, on one condition.
+
+<align=center><b>DARCY.</b></align>
+
+	Name it.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	That you forget my unwarrantable prejudice.
+
+<align=center><b>DARCY.</b></align>
+
+	Oh, Miss Bennet! <i>[He goes impetuously forward—then restraining himself, smiles and looks down at her.]</i> I really think, after all, I shall have to be grateful to my aunt. She has done us an enormous service.<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Smiling still more.]</i> Well, Lady Catherine loves to be useful!
+
+	<i>[At the back of the scene</i> BINGLEY <i>and</i>
+JANE, <i>absorbed in each</i>
+	other, pass by, hand in hand. <i>ELIZABETH</i>
+<i>looks</i> at them, then turns
+	to <i>DARCY.]</i>
+
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Archly.]</i> Is <i>that</i> by your permission?
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Ruefully.]</i> Yes, I told you I had been kinder to my friend than to myself.
+	[ELIZABETH, <i>silent, still looks after</i> BINGLEY <i>and</i> JANE.]<align=center><b>DARCY.</b></align>
+
+	<i>[Continues in a discouraged tone.]</i> Well, I deserve it. It is my own fault. My selfish conceit has wounded you past help. Every sentiment of your nature has felt it—seen it.
+
+<align=center><b>ELIZABETH.</b></align>
+
+	<i>[Demurely.]</i> But <i>one</i> sentiment they say is <i>blind.</i>
+
+<align=center><b>DARCY.</b></align>
+
+	<i>[Stunned.]</i> Miss Bennet! [ELIZABETH <i>looks up at him. He rushes toward her.]</i> Dearest, loveliest Elizabeth!
+	<i>[He holds her in his arms.]</i>
+
+<align=center><b>CURTAIN.</b></align>
