@@ -1,0 +1,158 @@
+1	f	166	Alice's Adventures in Wonderland	Lewis Carroll	alices adventures in wonderland lewis carroll alice s
+2	f	195	Through the Looking-Glass	Lewis Carroll	through the looking glass lewis carroll
+3	a	670	Twenty Thousand Leagues under the Sea	Jules Verne	twenty thousand leagues under the sea jules verne
+4	s	620	From the Earth to the Moon	Jules Verne	from the earth to moon jules verne
+5	s	193	The Time Machine	H. G. Wells	the time machine h g wells
+6	f	244	The Wonderful Wizard of Oz	L. Frank Baum	the wonderful wizard of oz l frank baum
+7	f	537	At the Back of the North Wind	George MacDonald	at the back of north wind george macdonald
+8	f	628	The Arabian Nights Entertainments	Andrew Lang	the arabian nights entertainments andrew lang
+9	f	180	Just So Stories	Rudyard Kipling	just so stories rudyard kipling
+10	f	372	Aesop's Fables	Aesop	aesops fables aesop s
+11	a	415	Treasure Island	Robert Louis Stevenson	treasure island robert louis stevenson
+12	a	474	Kidnapped	Robert Louis Stevenson	kidnapped robert louis stevenson
+13	m	152	The strange case of Dr. Jekyll and Mr. Hyde	Robert Louis Stevenson	the strange case of dr jekyll and mr hyde robert louis stevenson
+14	a	641	The Life and Adventures of Robinson Crusoe	Daniel Defoe	the life and adventures of robinson crusoe daniel defoe
+15	a	1366	Moby Dick	Herman Melville	moby dick herman melville
+16	a	423	Around the World in Eighty Days	Jules Verne	around the world in eighty days jules verne
+17	a	1238	The Mysterious Island	Jules Verne	the mysterious island jules verne
+18	s	580	A Journey to the Centre of the Earth	Jules Verne	a journey to the centre of earth jules verne
+19	a	1497	The Three Musketeers	Alexandre Dumas	the three musketeers alexandre dumas
+20	a	2991	The Count of Monte Cristo	Alexandre Dumas	the count of monte cristo alexandre dumas
+21	a	490	King Solomon's Mines	H. Rider Haggard	king solomons mines h rider haggard solomon s
+22	a	859	She	H. Rider Haggard	she h rider haggard
+23	a	187	The Call of the Wild	Jack London	the call of wild jack london
+24	a	433	White Fang	Jack London	white fang jack london
+25	a	644	The Sea-Wolf	Jack London	the sea wolf jack london
+26	a	617	Gulliver's Travels into Several Remote Nations of the World	Jonathan Swift	gullivers travels into several remote nations of the world jonathan swift gulliver s
+27	a	739	The Swiss Family Robinson	Johann David Wyss	the swiss family robinson johann david wyss
+28	a	638	Kim	Rudyard Kipling	kim rudyard kipling
+29	a	326	"Captains Courageous"	Rudyard Kipling	captains courageous rudyard kipling
+30	f	296	The Jungle Book	Rudyard Kipling	the jungle book rudyard kipling
+31	f	381	The Second Jungle Book	Rudyard Kipling	the second jungle book rudyard kipling
+32	a	458	The Lost World	Arthur Conan Doyle	the lost world arthur conan doyle
+33	a	547	Tarzan of the Apes	Edgar Rice Burroughs	tarzan of the apes edgar rice burroughs
+34	s	411	A Princess of Mars	Edgar Rice Burroughs	a princess of mars edgar rice burroughs
+35	s	298	At the Earth's Core	Edgar Rice Burroughs	at the earths core edgar rice burroughs earth s
+36	s	216	The Land That Time Forgot	Edgar Rice Burroughs	the land that time forgot edgar rice burroughs
+37	a	543	The Scarlet Pimpernel	Emmuska Orczy Orczy	the scarlet pimpernel emmuska orczy
+38	a	345	The Prisoner of Zenda	Anthony Hope	the prisoner of zenda anthony hope
+39	a	216	Heart of Darkness	Joseph Conrad	heart of darkness joseph conrad
+40	a	742	Lord Jim	Joseph Conrad	lord jim joseph conrad
+41	a	190	Typhoon	Joseph Conrad	typhoon joseph conrad
+42	a	1218	Ivanhoe	Walter Scott	ivanhoe walter scott
+43	a	626	The Merry Adventures of Robin Hood	Howard Pyle	the merry adventures of robin hood howard pyle
+44	a	440	Howard Pyle's Book of Pirates	Howard Pyle	howard pyles book of pirates pyle s
+45	a	420	Sailing Alone Around the World	Joshua Slocum	sailing alone around the world joshua slocum
+46	a	871	South	Ernest Henry Shackleton	south ernest henry shackleton
+47	a	646	Adventures of Huckleberry Finn	Mark Twain	adventures of huckleberry finn mark twain
+48	a	460	The Adventures of Tom Sawyer, Complete	Mark Twain	the adventures of tom sawyer complete mark twain
+49	s	715	A Connecticut Yankee in King Arthur's Court	Mark Twain	a connecticut yankee in king arthurs court mark twain arthur s
+50	c	466	The Prince and the Pauper	Mark Twain	the prince and pauper mark twain
+51	s	375	The War of the Worlds	H. G. Wells	the war of worlds h g wells
+52	s	310	The Invisible Man	H. G. Wells	the invisible man h g wells
+53	s	270	The Island of Doctor Moreau	H. G. Wells	the island of doctor moreau h g wells
+54	s	435	The First Men in the Moon	H. G. Wells	the first men in moon h g wells
+55	s	509	The Food of the Gods and How It Came to Earth	H. G. Wells	the food of gods and how it came to earth h g wells
+56	s	513	In the Days of the Comet	H. G. Wells	in the days of comet h g wells
+57	s	210	Flatland	Edwin Abbott Abbott	flatland edwin abbott
+58	s	472	Looking Backward, 2000 to 1887	Edward Bellamy	looking backward 2000 to 1887 edward bellamy
+59	s	453	Frankenstein	Mary Wollstonecraft Shelley	frankenstein mary wollstonecraft shelley
+60	s	587	Mars and Its Canals	Percival Lowell	mars and its canals percival lowell
+61	f	264	The Marvelous Land of Oz	L. Frank Baum	the marvelous land of oz l frank baum
+62	f	240	Ozma of Oz	L. Frank Baum	ozma of oz l frank baum
+63	f	254	Dorothy and the Wizard in Oz	L. Frank Baum	dorothy and the wizard in oz l frank baum
+64	f	249	The Road to Oz	L. Frank Baum	the road to oz l frank baum
+65	f	337	The Emerald City of Oz	L. Frank Baum	the emerald city of oz l frank baum
+66	f	299	Peter Pan	J. M. Barrie	peter pan j m barrie
+67	f	315	The Princess and the Goblin	George MacDonald	the princess and goblin george macdonald
+68	f	336	The Princess and Curdie	George MacDonald	the princess and curdie george macdonald
+69	f	422	Phantastes	George MacDonald	phantastes george macdonald
+70	f	90	The Light Princess	George MacDonald	the light princess george macdonald
+71	f	586	Lilith	George MacDonald	lilith george macdonald
+72	f	573	Grimms' Fairy Tales	Jacob Grimm	grimms fairy tales jacob grimm
+73	f	323	Andersen's Fairy Tales	H. C. Andersen	andersens fairy tales h c andersen s
+74	f	774	The Blue Fairy Book	Andrew Lang	the blue fairy book andrew lang
+75	f	739	The Red Fairy Book	Andrew Lang	the red fairy book andrew lang
+76	f	678	The Green Fairy Book	Andrew Lang	the green fairy book andrew lang
+77	f	641	The Yellow Fairy Book	Andrew Lang	the yellow fairy book andrew lang
+78	f	590	The Violet Fairy Book	Andrew Lang	the violet fairy book andrew lang
+79	f	370	English Fairy Tales	Joseph Jacobs	english fairy tales joseph jacobs
+80	f	437	Celtic Fairy Tales	Joseph Jacobs	celtic fairy tales joseph jacobs
+81	f	414	Japanese Fairy Tales	Yei Theodora Ozaki	japanese fairy tales yei theodora ozaki
+82	f	240	Kwaidan	Lafcadio Hearn	kwaidan lafcadio hearn
+83	f	1268	The Well at the World's End	William Morris	the well at worlds end william morris world s
+84	f	286	The Wood Beyond the World	William Morris	the wood beyond world william morris
+85	f	1004	The Worm Ouroboros	Eric Rücker Eddison	the worm ouroboros eric rucker eddison
+86	f	96	The Happy Prince, and Other Tales	Oscar Wilde	the happy prince and other tales oscar wilde
+87	f	190	A House of Pomegranates	Oscar Wilde	a house of pomegranates oscar wilde
+88	f	269	The Adventures of Pinocchio	Carlo Collodi	the adventures of pinocchio carlo collodi
+89	f	404	The Water-Babies	Charles Kingsley	the water babies charles kingsley
+90	f	190	The Rose and the Ring	William Makepeace Thackeray	the rose and ring william makepeace thackeray
+91	f	73	The Legend of Sleepy Hollow	Washington Irving	the legend of sleepy hollow washington irving
+92	f	983	Le Morte d'Arthur	Thomas Malory	le morte darthur thomas malory d arthur
+93	f	682	The Story of King Arthur and His Knights	Howard Pyle	the story of king arthur and his knights howard pyle
+94	c	349	The Wind in the Willows	Kenneth Grahame	the wind in willows kenneth grahame
+95	c	483	The Secret Garden	Frances Hodgson Burnett	the secret garden frances hodgson burnett
+96	c	395	A Little Princess	Frances Hodgson Burnett	a little princess frances hodgson burnett
+97	c	612	Anne of Green Gables	L. M. Montgomery	anne of green gables l m montgomery
+98	c	528	Anne of Avonlea	L. M. Montgomery	anne of avonlea l m montgomery
+99	c	1104	Little Women	Louisa May Alcott	little women louisa may alcott
+100	c	609	Little Men	Louisa May Alcott	little men louisa may alcott
+101	c	530	Heidi	Johanna Spyri	heidi johanna spyri
+102	c	322	Black Beauty	Anna Sewell	black beauty anna sewell
+103	c	317	Five Children and It	E. Nesbit	five children and it e nesbit
+104	c	375	The Railway Children	E. Nesbit	the railway children e nesbit
+105	c	379	The Phoenix and the Carpet	E. Nesbit	the phoenix and carpet e nesbit
+106	c	424	The Enchanted Castle	E. Nesbit	the enchanted castle e nesbit
+107	c	369	Pollyanna	Eleanor H. Porter	pollyanna eleanor h porter
+108	c	8	The Tale of Peter Rabbit	Beatrix Potter	the tale of peter rabbit beatrix potter
+109	c	24	The Velveteen Rabbit	Margery Williams Bianco	the velveteen rabbit margery williams bianco
+110	c	174	The Story of Doctor Dolittle	Hugh Lofting	the story of doctor dolittle hugh lofting
+111	c	465	The Voyages of Doctor Dolittle	Hugh Lofting	the voyages of doctor dolittle hugh lofting
+112	c	927	The Wonderful Adventures of Nils	Selma Lagerlöf	the wonderful adventures of nils selma lagerlof
+113	c	512	Hans Brinker	Mary Mapes Dodge	hans brinker mary mapes dodge
+114	c	465	Rebecca of Sunnybrook Farm	Kate Douglas Smith Wiggin	rebecca of sunnybrook farm kate douglas smith wiggin
+115	m	619	The Adventures of Sherlock Holmes	Arthur Conan Doyle	the adventures of sherlock holmes arthur conan doyle
+116	m	779	The Memoirs of Sherlock Holmes	Arthur Conan Doyle	the memoirs of sherlock holmes arthur conan doyle
+117	m	920	The Return of Sherlock Holmes	Arthur Conan Doyle	the return of sherlock holmes arthur conan doyle
+118	m	494	The Hound of the Baskervilles	Arthur Conan Doyle	the hound of baskervilles arthur conan doyle
+119	m	266	A Study in Scarlet	Arthur Conan Doyle	a study in scarlet arthur conan doyle
+120	m	255	The Sign of the Four	Arthur Conan Doyle	the sign of four arthur conan doyle
+121	m	351	The Valley of Fear	Arthur Conan Doyle	the valley of fear arthur conan doyle
+122	m	1195	The Moonstone	Wilkie Collins	the moonstone wilkie collins
+123	m	1481	The Woman in White	Wilkie Collins	the woman in white wilkie collins
+124	m	468	The Innocence of Father Brown	G. K. Chesterton	the innocence of father brown g k chesterton
+125	m	355	The Man Who Was Thursday	G. K. Chesterton	the man who was thursday g k chesterton
+126	m	361	The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar	Maurice Leblanc	the extraordinary adventures of arsene lupin gentleman burglar maurice leblanc
+127	m	536	The Phantom of the Opera	Gaston Leroux	the phantom of opera gaston leroux
+128	m	477	The Mystery of the Yellow Room	Gaston Leroux	the mystery of yellow room gaston leroux
+129	m	236	The Thirty-Nine Steps	John Buchan	the thirty nine steps john buchan
+130	m	925	Dracula	Bram Stoker	dracula bram stoker
+131	m	182	Carmilla	Joseph Sheridan Le Fanu	carmilla joseph sheridan le fanu
+132	m	737	The Works of Edgar Allan Poe — Volume 1	Edgar Allan Poe	the works of edgar allan poe volume 1
+133	m	774	The Works of Edgar Allan Poe — Volume 2	Edgar Allan Poe	the works of edgar allan poe volume 2
+134	m	464	The King in Yellow	Robert W. Chambers	the king in yellow robert w chambers
+135	m	313	The House on the Borderland	William Hope Hodgson	the house on borderland william hope hodgson
+136	m	1031	The Night Land	William Hope Hodgson	the night land william hope hodgson
+137	m	264	The Turn of the Screw	Henry James	the turn of screw henry james
+138	m	231	The Castle of Otranto	Horace Walpole	the castle of otranto horace walpole
+139	m	469	The Picture of Dorian Gray	Oscar Wilde	the picture of dorian gray oscar wilde
+140	m	119	The Willows	Algernon Blackwood	the willows algernon blackwood
+141	n	798	Pride and Prejudice	Jane Austen	pride and prejudice jane austen
+142	n	965	Emma	Jane Austen	emma jane austen
+143	n	738	Sense and Sensibility	Jane Austen	sense and sensibility jane austen
+144	n	501	Persuasion	Jane Austen	persuasion jane austen
+145	n	471	Northanger Abbey	Jane Austen	northanger abbey jane austen
+146	n	1135	Jane Eyre	Charlotte Brontë	jane eyre charlotte bronte
+147	n	701	Wuthering Heights	Emily Brontë	wuthering heights emily bronte
+148	n	188	A Christmas Carol in Prose	Charles Dickens	a christmas carol in prose charles dickens
+149	n	1109	Great Expectations	Charles Dickens	great expectations charles dickens
+150	n	848	A Tale of Two Cities	Charles Dickens	a tale of two cities charles dickens
+151	n	993	Oliver Twist	Charles Dickens	oliver twist charles dickens
+152	n	2128	David Copperfield	Charles Dickens	david copperfield charles dickens
+153	n	1923	The Pickwick Papers	Charles Dickens	the pickwick papers charles dickens
+154	n	1944	Middlemarch	George Eliot	middlemarch george eliot
+155	n	420	Silas Marner	George Eliot	silas marner george eliot
+156	n	884	Far from the Madding Crowd	Thomas Hardy	far from the madding crowd thomas hardy
+157	n	941	Tess of the d'Urbervilles	Thomas Hardy	tess of the durbervilles thomas hardy d urbervilles
+158	n	527	The Scarlet Letter	Nathaniel Hawthorne	the scarlet letter nathaniel hawthorne
