@@ -1,6 +1,4 @@
-The Water-Babies	Charles Kingsley	5:CHAPTER I|55:CHAPTER II|100:CHAPTER III|151:CHAPTER IV|207:CHAPTER V|252:CHAPTER VI|289:CHAPTER VII|293:I.|338:CHAPTER VIII AND LAST	Transcribed from the 1889 Macmillan and Co. edition by David Price, email ccx074@pglaf.org
-
-<align=center><b>THE WATER BABIES</b></align>
+The Water-Babies	Charles Kingsley	4:CHAPTER I|54:CHAPTER II|99:CHAPTER III|150:CHAPTER IV|206:CHAPTER V|251:CHAPTER VI|288:CHAPTER VII|292:I.|337:CHAPTER VIII AND LAST<align=center><b>THE WATER BABIES</b></align>
 
 	A Fairy Tale for a Land-Baby
 
@@ -19,12 +17,11 @@ The Water-Babies	Charles Kingsley	5:CHAPTER I|55:CHAPTER II|100:CHAPTER III|151:
 	* * * * *
 
 	London
-	MACMILLAN AND CO.	AND NEW YORK
+	MACMILLAN AND CO.
+	AND NEW YORK
 	1889
 
-	<i>All rights reserved</i>
-
-	* * * * *
+	<i>All rights reserved</i>	* * * * *
 
 	<i>Printed by</i> R. & R. CLARK, <i>Edinburgh</i>
 
@@ -38,14 +35,16 @@ The Water-Babies	Charles Kingsley	5:CHAPTER I|55:CHAPTER II|100:CHAPTER III|151:
 <align=center><b>GRENVILLE ARTHUR</b></align>
 
 
-<align=center><b>AND</b></align><align=center><b>TO ALL OTHER GOOD LITTLE BOYS</b></align>
+<align=center><b>AND</b></align>
+
+
+<align=center><b>TO ALL OTHER GOOD LITTLE BOYS</b></align>
 
 	* * * * *
 
 	COME READ ME MY RIDDLE, EACH
 GOOD LITTLE MAN;
-	IF YOU CANNOT READ IT, NO GROWN-
-UP FOLK CAN.
+	IF YOU CANNOT READ IT, NO GROWN-UP FOLK CAN.
 
 	[Picture: Water babies and frogs playing leap-frog]
 
@@ -58,7 +57,10 @@ thoughts
 	“To her fair works did Nature link
 	The human soul that through me ran;
 	And much it grieved my heart to think,
-	What man has made of man.”<align=center><b>WORDSWORTH.</b></align><align=center><b>CHAPTER I</b></align>
+	What man has made of man.”
+
+
+<align=center><b>WORDSWORTH.</b></align><align=center><b>CHAPTER I</b></align>
 
 	“I heard a thousand blended notes,
 	While in a grove I sate reclined;

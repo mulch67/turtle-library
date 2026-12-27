@@ -3600,21 +3600,12 @@ the world was created.
 
 <align=center><b>INDEX.</b></align>
 
-	Page references in the 5-10 range do not
-correspond reliably to actual
-	citations; pages 5 and 6 do not exist at all.
-It is possible that the
-	Preface was rewritten and repaginated
-between 1879 (the original date
-	of the book) and 1901 (the date of the
-printing used as the basis for
-	this e-text).]
-
 	A
 
 	Abel, 265.
 	Academy (London), 252.
-	Achilleus, 167, 168.	Adam, 33.
+	Achilleus, 167, 168.
+	Adam, 33.
 	Adela, 255.
 	Adils, 215, 217.
 	Ae, 71.
@@ -3623,8 +3614,7 @@ printing used as the basis for
 	Æneas, 168, 221-224, 229, 242.
 	Africa and Africans, 36, 38, 225.
 	Ainbet, 255.
-	Ainos, 221.
-	Aldafather, 246.
+	Ainos, 221.	Aldafather, 246.
 	Ale, 89, 168, 215.
 	Alf, 71.
 	Alfather, 65, 69, 72, 77, 80, 81, 92, 94, 98,
@@ -3637,7 +3627,8 @@ printing used as the basis for
 	Alvis, 251.
 	America, 30, 244.
 	Amsvartner, 94.
-	Anchises, 223, 229.	Andhrimner, 104.
+	Anchises, 223, 229.
+	Andhrimner, 104.
 	Andlang, 78.
 	Andvare, 71, 194, 195, 199-201.
 	Andvarenaut, 200.
@@ -3646,8 +3637,7 @@ printing used as the basis for
 	Annan, 45.
 	Annar, 65.
 	Argulos, 41.
-	Ariadne, 29.
-	Ariel, 253.
+	Ariadne, 29.	Ariel, 253.
 	Ark, 33.
 	Arndt, 257, 258.
 	Arvak, 66.
@@ -3660,7 +3650,8 @@ printing used as the basis for
 148, 153, 156-158, 164,
 	168-176, 181, 189, 191, 224, 226, 228, 230,
 237.
-	Asia, 38, 43, 166, 225-229.	Asiamen, 46, 48.
+	Asia, 38, 43, 166, 225-229.
+	Asiamen, 46, 48.
 	Ask, 5, 64, 243, 250.
 	Aslaug, 204.
 	Asmund, 245, 246.
@@ -3669,8 +3660,7 @@ printing used as the basis for
 	Assor, 229.
 	Asynjes, 97-100.
 	Assyrians, 37, 40, 225.
-	Atlas, 226.
-	Atle, 198-202, 251.
+	Atlas, 226.	Atle, 198-202, 251.
 	Atra, 45.
 	Atrid, 81, 245.
 	Aud, 65.
@@ -3683,7 +3673,8 @@ printing used as the basis for
 
 	B
 
-	Baal, 37.	Babylon, 39.
+	Baal, 37.
+	Babylon, 39.
 	Bafur, 70.
 	Balder, 6, 7, 8, 46, 83, 84, 89, 131-136, 148,
 158, 175, 232, 249, 259,
@@ -3692,8 +3683,7 @@ printing used as the basis for
 	Baltic, 223, 231.
 	Banquo, 253.
 	Bar, 61, 64, 250.
-	Bar-Isle, 102.
-	Bauge, 162, 163.
+	Bar-Isle, 102.	Bauge, 162, 163.
 	Bavaria, 256.
 	Bedvig, 45.
 	Beigud, 215.
@@ -3706,7 +3696,8 @@ printing used as the basis for
 	Berling, 261.
 	Bestla, 60, 250.
 	Biflide, 54.
-	Biflinde, 54, 81, 245.	Bifrost, 68, 73, 74, 77, 88, 108, 142.
+	Biflinde, 54, 81, 245.
+	Bifrost, 68, 73, 74, 77, 88, 108, 142.
 	Bifur, 70.
 	Bikke, 202, 203.
 	Bil, 66, 99, 250.
@@ -3715,8 +3706,7 @@ printing used as the basis for
 	Bjaf, 45.
 	Bjalfe, 233.
 	Bjar, 45.
-	Bjarnhedinn, 233.
-	Black Sea, 225, 229.
+	Bjarnhedinn, 233.	Black Sea, 225, 229.
 	Blackwell, W. L., 15, 18.
 	Blain, 70.
 	Blind, Karl, 252-256.
@@ -3729,7 +3719,8 @@ printing used as the basis for
 	Bolverk, 81, 162, 163, 245.
 	Bombur, 70.
 	Bor, 50, 61, 64, 250.
-	Borgundarholm, 240.	Bornholm, 240.
+	Borgundarholm, 240.
+	Bornholm, 240.
 	Bothnia, 240.
 	Brage, 6, 9, 16, 25, 50, 87, 108, 153, 154,
 159, 160, 164, 166, 169,
@@ -3738,8 +3729,7 @@ printing used as the basis for
 	Breidablik, 77, 84, 232, 259.
 	Brimer, 147, 166.
 	Brising, 97, 186, 261, 262.
-	Britain, 230.
-	Brok, 190-192.
+	Britain, 230.	Brok, 190-192.
 	Brynhild, 198-201, 262, 267.
 	Budd, 244.
 	Buddha, 244.

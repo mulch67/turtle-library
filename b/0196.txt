@@ -1,32 +1,4 @@
-The Metamorphoses of Ovid, Books I-VII	Ovid	12:BOOK I.|14:BOOK II.|17:BOOK III.|19:BOOK IV.|21:BOOK V.|22:BOOK VI.|24:BOOK VII.|31:BOOK THE FIRST.|178:BOOK THE SECOND.|288:BOOK THE THIRD.|399:BOOK THE FOURTH.|524:BOOK THE FIFTH.|626:BOOK THE SIXTH.|731:BOOK THE SEVENTH.	In the original text, words and phrases
-supplied by the translator
-	were printed in <i>italics.</i> In this e-text they
-are shown in {braces}.
-	Italics in the notes and commentary are
-shown conventionally with
-	<i>lines,</i> boldface by =marks=.
-
-	Line numbers from the original Latin
-poem were printed as headnotes
-	on each page. For this e-text, only the line
-numbers of each complete
-	“Fable” are given. Line numbers used in
-footnotes are retained from
-	the original text; these, too, refer to the
-Latin poem and are
-	independent of line divisions in the
-translation.
-
-	Parts of this e-text use material from
-another edition of the Riley
-	translation of the <i>Metamorphoses:</i> George
-Bell (London, 1893).
-	Details are given at the end of the text,before the Errata. Each
-	segment of the introductory material is
-individually identified.]
-
-
-<align=center><b>THE METAMORPHOSES OF OVID</b></align>
+The Metamorphoses of Ovid, Books I-VII	Ovid	11:BOOK I.|13:BOOK II.|16:BOOK III.|18:BOOK IV.|20:BOOK V.|21:BOOK VI.|23:BOOK VII.|30:BOOK THE FIRST.|177:BOOK THE SECOND.|287:BOOK THE THIRD.|398:BOOK THE FOURTH.|523:BOOK THE FIFTH.|625:BOOK THE SIXTH.|730:BOOK THE SEVENTH.<align=center><b>THE METAMORPHOSES OF OVID</b></align>
 
 	Vol. I—Books I-VII
 
@@ -42,16 +14,18 @@ individually identified.]
 	Copyright, 1899, By David McKay
 
 	Press Of
-	Sherman & Co., Philadelphia<align=center><b>INTRODUCTION.</b></align>
+	Sherman & Co., Philadelphia
+
+
+<align=center><b>INTRODUCTION.</b></align>
 
 	[From Bell edition.]
-	The Metamorphoses of Ovid are a compendium of the Mythological narratives of ancient Greece and Rome, so ingeniously framed, as to embrace a large amount of information upon almost every subject connected with the learning, traditions, manners, and customs of antiquity, and have afforded a fertile field of investigation to the learned of the civilized world. To present to the public a faithful translation of a work, universally esteemed, not only for its varied information, but as being the masterpiece of one of the greatest Poets of ancient Rome, is the object of the present volume.
-	To render the work, which, from its nature and design, must, of necessity, be replete with matter of obscure meaning, more inviting to the scholar, and more intelligible to those who are unversed in Classical literature, the translation isaccompanied with Notes and Explanations, which, it is believed, will be found to throw considerable light upon the origin and meaning of some of the traditions of heathen Mythology.
-	In the translation, the text of the Delphin edition has been generally adopted; and no deviation has been made from it, except in a few instances, where the reason for such a step is stated in the notes; at the same time, the texts of Burmann and Gierig have throughout been carefully consulted. The several editions vary materially in respect to punctuation; the Translator has consequently used his own discretion in adopting that which seemed to him the most fully to convey in each passage the intended meaning of the writer.
-	The Metamorphoses of Ovid have been frequently translated into the English language. On referring to Mr. Bohn’s excellent Catalogue of the Greek and Latin Classics and their Translations, we find that the whole of the work has been twicetranslated into English Prose, while five translations in Verse are there enumerated. A prose version of the Metamorphoses was published by Joseph Davidson, about the middle of the last century, which professes to be “as near the original as the different idioms of the Latin and English will allow;” and to be “printed for the use of schools, as well as of private gentlemen.” A few moments’ perusal of this work will satisfy the reader that it has not the slightest pretension to be considered a literal translation, while, by its departure from the strict letter of the author, it has gained nothing in elegance of diction. It is accompanied by “critical, historical, geographical, and classical notes in English, from the best Commentators, both ancient and modern, beside a great number of notes, entirely new;” but notwithstanding this announcement, these annotations will be found to be but few in number, and, with some exceptions in the early part of the volume, to throw very little light on theobscurities of the text. A fifth edition of this translation was published so recently as 1822, but without any improvement, beyond the furbishing up of the old-fashioned language of the original preface. A far more literal translation of the Metamorphoses is that by John Clarke, which was first published about the year 1735, and had attained to a seventh edition in 1779. Although this version may be pronounced very nearly to fulfil the promise set forth in its title page, of being “as literal as possible,” still, from the singular inelegance of its style, and the fact of its being couched in the conversational language of the early part of the last century, and being unaccompanied by any attempt at explanation, it may safely be pronounced to be ill adapted to the requirements of the present age. Indeed, it would not, perhaps, be too much to assert, that, although the translator may, in his own words, “have done an acceptable service to such gentlemen as are desirous of regaining orimproving the skill they acquired at school,” he has, in many instances, burlesqued rather than translated his author. Some of the curiosities of his version will be found set forth in the notes; but, for the purpose of the more readily justifying this assertion, a few of them are adduced: the word “nitidus” is always rendered “neat,” whether applied to a fish, a cow, a chariot, a laurel, the steps of a temple, or the art of wrestling. He renders “horridus,” “in a rude pickle;” “virgo” is generally translated “the young lady;” “vir” is “a gentleman;” “senex” and “senior” are indifferently “the old blade,” “the old fellow,” or “the old gentleman;” while “summa arx” is “the very tip-top.” “Misera” is “poor soul;” “exsilio” means “to bounce forth;” “pellex” is “a miss;” “lumina” are “the peepers;” “turbatum fugere” is “to scower off in a mighty bustle;” “confundor” is “to be jumbled;” and “squalidus” is “in a sorry pickle.” “Importuna” is “a plaguy baggage;” “adulterium” is rendered “herpranks;” “ambages” becomes either “a long rabble of words,” “a long-winded detail,” or “a tale of a tub;” “miserabile carmen” is “a dismal ditty;” “increpare hos” is “to rattle these blades;” “penetralia” means “the parlour;” while “accingere,” more literally than elegantly, is translated “buckle to.” “Situs” is “nasty stuff;” “oscula jungere” is “to tip him a kiss;” “pingue ingenium” is a circumlocution for “a blockhead;” “anilia instrumenta” are “his old woman’s accoutrements;” and “repetito munere Bacchi” is conveyed to the sense of the reader as, “they return again to their bottle, and take the other glass.” These are but a specimen of the blemishes which disfigure the most literal of the English translations of the Metamorphoses.
-	In the year 1656, a little volume was published, by J[ohn] B[ulloker,] entitled “Ovid’s Metamorphosis, translated grammatically, and, according to the propriety of our English tongue, so far as grammar and the verse will bear, writtenchiefly for the use of schools, to be used according to the directions in the preface to the painfull schoolmaster, and more fully in the book called, ‘Ludus Literarius, or the Grammar school, chap. 8.’” Notwithstanding a title so pretentious, it contains a translation of no more than the first 567 lines of the first Book, executed in a fanciful and pedantic manner; and its rarity is now the only merit of the volume. A literal interlinear translation of the first Book “on the plan recommended by Mr. Locke,” was published in 1839, which had been already preceded by “a selection from the Metamorphoses of Ovid, adapted to the Hamiltonian system, by a literal and interlineal translation,” published by James Hamilton, the author of the Hamiltonian system. This work contains selections only from the first six books, and consequently embraces but a very small portion of the entire work.
-	For the better elucidation of the different fabulous narratives and allusions,explanations have been added, which are principally derived from the writings of Herodotus, Apollodorus, Pausanias, Dio Cassius, Dionysius of Halicarnassus, Strabo, Hyginus, Nonnus, and others of the historians, philosophers, and mythologists of antiquity. A great number of these illustrations are collected in the elaborate edition of Ovid, published by the Abbé Banier, one of the most learned scholars of the last century; who has, therein, and in his “Explanations of the Fables of Antiquity,” with indefatigable labour and research, culled from the works of ancient authors, all such information as he considered likely to throw any light upon the Mythology and history of Greece and Rome.
-	This course has been adopted, because it was considered that a statement of the opinions of contemporary authors would be the most likely to enable the reader to form his own ideas upon the various subjects presented to his notice. Indeed, except intwo or three instances, space has been found too limited to allow of more than an occasional reference to the opinions of modern scholars. Such being the object of the explanations, the reader will not be surprised at the absence of critical and lengthened discussions on many of those moot points of Mythology and early history which have occupied, with no very positive result, the attention of Niebuhr, Lobeck, Müller, Buttmann, and many other scholars of profound learning.
+	The Metamorphoses of Ovid are a compendium of the Mythological narrativesof ancient Greece and Rome, so ingeniously framed, as to embrace a large amount of information upon almost every subject connected with the learning, traditions, manners, and customs of antiquity, and have afforded a fertile field of investigation to the learned of the civilized world. To present to the public a faithful translation of a work, universally esteemed, not only for its varied information, but as being the masterpiece of one of the greatest Poets of ancient Rome, is the object of the present volume.
+	To render the work, which, from its nature and design, must, of necessity, be replete with matter of obscure meaning, more inviting to the scholar, and more intelligible to those who are unversed in Classical literature, the translation is accompanied with Notes and Explanations, which, it is believed, will be found to throw considerable light upon the origin and meaning of some of the traditions of heathen Mythology.	In the translation, the text of the Delphin edition has been generally adopted; and no deviation has been made from it, except in a few instances, where the reason for such a step is stated in the notes; at the same time, the texts of Burmann and Gierig have throughout been carefully consulted. The several editions vary materially in respect to punctuation; the Translator has consequently used his own discretion in adopting that which seemed to him the most fully to convey in each passage the intended meaning of the writer.
+	The Metamorphoses of Ovid have been frequently translated into the English language. On referring to Mr. Bohn’s excellent Catalogue of the Greek and Latin Classics and their Translations, we find that the whole of the work has been twice translated into English Prose, while five translations in Verse are there enumerated. A prose version of the Metamorphoses was published by Joseph Davidson, about the middle of the last century, which professesto be “as near the original as the different idioms of the Latin and English will allow;” and to be “printed for the use of schools, as well as of private gentlemen.” A few moments’ perusal of this work will satisfy the reader that it has not the slightest pretension to be considered a literal translation, while, by its departure from the strict letter of the author, it has gained nothing in elegance of diction. It is accompanied by “critical, historical, geographical, and classical notes in English, from the best Commentators, both ancient and modern, beside a great number of notes, entirely new;” but notwithstanding this announcement, these annotations will be found to be but few in number, and, with some exceptions in the early part of the volume, to throw very little light on the obscurities of the text. A fifth edition of this translation was published so recently as 1822, but without any improvement, beyond the furbishing up of the old-fashioned language of the original preface. A far moreliteral translation of the Metamorphoses is that by John Clarke, which was first published about the year 1735, and had attained to a seventh edition in 1779. Although this version may be pronounced very nearly to fulfil the promise set forth in its title page, of being “as literal as possible,” still, from the singular inelegance of its style, and the fact of its being couched in the conversational language of the early part of the last century, and being unaccompanied by any attempt at explanation, it may safely be pronounced to be ill adapted to the requirements of the present age. Indeed, it would not, perhaps, be too much to assert, that, although the translator may, in his own words, “have done an acceptable service to such gentlemen as are desirous of regaining or improving the skill they acquired at school,” he has, in many instances, burlesqued rather than translated his author. Some of the curiosities of his version will be found set forth in the notes;but, for the purpose of the more readily justifying this assertion, a few of them are adduced: the word “nitidus” is always rendered “neat,” whether applied to a fish, a cow, a chariot, a laurel, the steps of a temple, or the art of wrestling. He renders “horridus,” “in a rude pickle;” “virgo” is generally translated “the young lady;” “vir” is “a gentleman;” “senex” and “senior” are indifferently “the old blade,” “the old fellow,” or “the old gentleman;” while “summa arx” is “the very tip-top.” “Misera” is “poor soul;” “exsilio” means “to bounce forth;” “pellex” is “a miss;” “lumina” are “the peepers;” “turbatum fugere” is “to scower off in a mighty bustle;” “confundor” is “to be jumbled;” and “squalidus” is “in a sorry pickle.” “Importuna” is “a plaguy baggage;” “adulterium” is rendered “her pranks;” “ambages” becomes either “a long rabble of words,” “a long-winded detail,” or “a tale of a tub;” “miserabile carmen” is “a dismal ditty;” “increpare hos” is “to rattle these blades;” “penetralia” means “theparlour;” while “accingere,” more literally than elegantly, is translated “buckle to.” “Situs” is “nasty stuff;” “oscula jungere” is “to tip him a kiss;” “pingue ingenium” is a circumlocution for “a blockhead;” “anilia instrumenta” are “his old woman’s accoutrements;” and “repetito munere Bacchi” is conveyed to the sense of the reader as, “they return again to their bottle, and take the other glass.” These are but a specimen of the blemishes which disfigure the most literal of the English translations of the Metamorphoses.
+	In the year 1656, a little volume was published, by J[ohn] B[ulloker,] entitled “Ovid’s Metamorphosis, translated grammatically, and, according to the propriety of our English tongue, so far as grammar and the verse will bear, written chiefly for the use of schools, to be used according to the directions in the preface to the painfull schoolmaster, and more fully in the book called, ‘Ludus Literarius, or the Grammar school, chap. 8.’”Notwithstanding a title so pretentious, it contains a translation of no more than the first 567 lines of the first Book, executed in a fanciful and pedantic manner; and its rarity is now the only merit of the volume. A literal interlinear translation of the first Book “on the plan recommended by Mr. Locke,” was published in 1839, which had been already preceded by “a selection from the Metamorphoses of Ovid, adapted to the Hamiltonian system, by a literal and interlineal translation,” published by James Hamilton, the author of the Hamiltonian system. This work contains selections only from the first six books, and consequently embraces but a very small portion of the entire work.
+	For the better elucidation of the different fabulous narratives and allusions, explanations have been added, which are principally derived from the writings of Herodotus, Apollodorus, Pausanias, Dio Cassius, Dionysius of Halicarnassus, Strabo, Hyginus, Nonnus, and others of thehistorians, philosophers, and mythologists of antiquity. A great number of these illustrations are collected in the elaborate edition of Ovid, published by the Abbé Banier, one of the most learned scholars of the last century; who has, therein, and in his “Explanations of the Fables of Antiquity,” with indefatigable labour and research, culled from the works of ancient authors, all such information as he considered likely to throw any light upon the Mythology and history of Greece and Rome.
+	This course has been adopted, because it was considered that a statement of the opinions of contemporary authors would be the most likely to enable the reader to form his own ideas upon the various subjects presented to his notice. Indeed, except in two or three instances, space has been found too limited to allow of more than an occasional reference to the opinions of modern scholars. Such being the object of the explanations, the reader will not besurprised at the absence of critical and lengthened discussions on many of those moot points of Mythology and early history which have occupied, with no very positive result, the attention of Niebuhr, Lobeck, Müller, Buttmann, and many other scholars of profound learning.
 
 	A SYNOPTICAL VIEW
 	of the Principal Transformations
@@ -10885,11 +10859,9 @@ Heilig.
 	* * * *
 	* * * * *
 
-	Ovid’s <i>Metamorphoses,</i> translated by Henry Thomas Riley (1816-1878, B.A. 1840, M.A. 1859), was originally published in 1851 as part of Bohn’s Classical Library. This e- text, covering Books I-VII, uses material from two reprints:
 	George Bell (London, 1893, one volume). This edition is described on its title page as “reprinted from the stereotype plates”. These may have been the original 1851 plates, since the entire <i>Classical Library</i> had been sold by Bohn to Bell & Daldy, later George Bell.
-	David McKay (Philadelphia, 1899, two volumes), with introduction by Edward Brooks. The introductory material from theBell/Bohn edition is absent. This edition was freshly typeset, correcting a few errors in the Bell/Bohn edition but also introducing a number of new errors.
-	The McKay edition was the “base” of the e-text. The scanned, proofread text was computer-checked against the text of the Bell edition, and differences were in turn checked against page images of the printed books. Where appropriate, the text was checked against one or more versions of the Latin original. Most differences are trivial. McKay uses American spelling such as “honor” for “honour”, and compound forms such as “northwest” for “north-west”; punctuation is often changed, though some apparent variations may be due to the quality of printing and reproduction. Non- trivial differences are listed in the Errata, below.
-	Note that the title page of the Bell edition lists the translator as “Henry T. Riley, B.A.”, while the McKay edition has “M.A.” The sequence of dates— original publication1851, Riley M.A. 1859, reprint 1893— supports the idea that the Bell edition is a strict facsimile.
+	David McKay (Philadelphia, 1899, two volumes), with introduction by Edward Brooks. The introductory material from the Bell/Bohn edition is absent. This edition was freshly typeset, correcting a few errors in the Bell/Bohn edition but also introducing a number of new errors.
+	Note that the title page of the Bell edition lists the translator as “Henry T. Riley, B.A.”,while the McKay edition has “M.A.” The sequence of dates— original publication 1851, Riley M.A. 1859, reprint 1893— supports the idea that the Bell edition is a strict facsimile.
 
 	* * * * *
 	* * * *
@@ -10906,9 +10878,8 @@ mean “Book II, Fable XIV,
 “Syn” means Synopsis (prefaced
 	to each Fable).
 
-	<i>Shared errors and irregularities (present in both McKay and Bell editions), with original text in brackets []</i>
-
-	I.XII: the light breeze spread behind herher careless locks
+	<i>Shared errors and irregularities (present in both McKay and Bell editions), with original text in brackets []</i>	I.XII: the light breeze spread behind her
+her careless locks
 	<i>read as “spread her careless locks</i>
 <i>behind her”</i>
 	<i>in McKay, “her her” is printed at a line</i>
@@ -10930,8 +10901,8 @@ both editions
 [Hesychus]
 	III.IV Footnote 62: ... Æneid (l. 620) [l.
 260]
-	IV.I Footnote 3: Alcathoë, Leucippe, and
-Aristippe	<i>text unchanged; may be error for</i>
+	IV.I Footnote 3: Alcathoë, Leucippe, andAristippe
+	<i>text unchanged; may be error for</i>
 <i>“Alcithoë”</i>
 	IV.II Footnote 39: ‘Virgo victa nitore Dei.’
 [uitore]
@@ -10952,9 +10923,7 @@ koäx.’
 	<i>final paragraph of the Explanation of</i>
 <i>Fable VII.III</i>
 	VII.V Footnote 92: The Andrian slave, who
-gives his name [its name]
-
-	<i>Errors or variations introduced by</i><i>McKay, with original text in brackets []. Unless otherwise noted, the Bell version was treated as the correct form. Italics in the translation (here shown in braces {}) are considered non-trivial because they indicate text added by the translator, not present in the Latin original.</i>
+gives his name [its name]	<i>Errors or variations introduced by McKay, with original text in brackets []. Unless otherwise noted, the Bell version was treated as the correct form. Italics in the translation (here shown in braces {}) are considered non-trivial because they indicate text added by the translator, not present in the Latin original.</i>
 
 	I.II Footnote 19: she was supposed to have
 her habitation
@@ -10970,8 +10939,8 @@ imajorum]
 	I.VIII Exp: ... that the sea joined its waters
 	[... the sea joined in its waters]
 	—: the tradition here followed by Ovid
-[that tradition]
-	I.IX: {to endure} these sorrows [to{endure}]
+[that tradition]	I.IX: {to endure} these sorrows [to
+{endure}]
 	I.X Exp: where he built a temple to Jupiter
 [when]
 	I.XII Footnotes 83, 84: Clarke [Clark]
@@ -10993,8 +10962,8 @@ things [believes]
 	I.XVII Footnote 115: He was king of
 Ethiopia [Ethiopa]
 
-	II.I: Ignorant what to do, he is stupefied
-	<i>McKay reads “stupei/fied” at page break</i>	<i>Bell has “stupified” here, “stupefied”</i>
+	II.I: Ignorant what to do, he is stupefied	<i>McKay reads “stupei/fied” at page break</i>
+	<i>Bell has “stupified” here, “stupefied”</i>
 <i>elsewhere</i>
 	II.I Footnote 13: Thessaly [Thessalis]
 	II.I Footnote 18: This was a mountain [A
@@ -11015,9 +10984,8 @@ mountain]
 	<i>this spelling is normal in Bell, but</i>
 <i>McKay uses “seest” elsewhere</i>
 	II.XIV Exp: Palæphatus and Tzetzes
-suggest [suggests]
-
-	III.I Footnote 1: ‘Thebe,’ which signified‘an ox.’ [signifies]
+suggest [suggests]	III.I Footnote 1: ‘Thebe,’ which signified
+‘an ox.’ [signifies]
 	III.II: the victorious enemy of immense
 size [in immense size]
 	III.II Exp: sows the teeth [their]
@@ -11039,8 +11007,8 @@ size [in immense size]
 	<i>participle: “having become”</i>
 	III.VI: with the nearer flame did she burn
 	<i>word “did” illegible</i>
-	III.VII: grief is taking away [has taken]
-	<i>reading “has taken” would require a</i><i>metrically impossible Latin</i>
+	III.VII: grief is taking away [has taken]	<i>reading “has taken” would require a</i>
+<i>metrically impossible Latin</i>
 	“adēmit” for “adimit”
 	III.VIII, Footnote 89: placed in the
 number of the Constellations
@@ -11062,8 +11030,8 @@ Boeotians
 	[Pausanius]
 	IV.I Footnote 8: <i>Thyoneus.</i> [Phyoneus]
 	IV.I: the grass wet with rime [went]
-	—: they determine, in the silent night
-[determined]	—: The arrangement suits them
+	—: they determine, in the silent night[determined]
+	—: The arrangement suits them
 [arrangements]
 	—: the most unhappy cause and
 companion [anhappy]
@@ -11085,8 +11053,8 @@ madness man can do]
 <i>“quidque furor valeat”</i>
 	IV.VII Footnote 57: These were the Furies
 [furies]
-	IV.VII Footnote 63: Tisiphone importuna
-[importune]	IV.VII Exp: by whom he had Helle and
+	IV.VII Footnote 63: Tisiphone importuna[importune]
+	IV.VII Exp: by whom he had Helle and
 Phryxus [Phrysus]
 	IV.VIII Exp: Bochart says [Bochard]
 	<i>last letter of “Bochart” illegible in Bell</i>
@@ -11108,8 +11076,8 @@ before [more common that]
 merits]
 	V.I Footnote 7: <i>Syene.</i> ... (Book i. Ep. 5, l.
 79)
-	<i>text reads “Book i. Ep. i. 79”; in the Bell</i>
-<i>printing the letter</i>	“l” is damaged and could be misread as
+	<i>text reads “Book i. Ep. i. 79”; in the Bell</i><i>printing the letter</i>
+	“l” is damaged and could be misread as
 “i”
 	V.I: thou, both her uncle and her
 betrothed [though, both]
@@ -11131,8 +11099,8 @@ companions,[48] [and companions]
 	V.IV Footnote 61: tunc denique raptam
 Scisset [raptum]
 	<i>Bell also has “tum” for “tunc”; both</i>
-<i>words are valid</i>
-	V.IV Exp: the Isis of the Egyptians [the Isisof Egyptians]
+<i>words are valid</i>	V.IV Exp: the Isis of the Egyptians [the Isis
+of Egyptians]
 	—: the following circumstance:
 [circumstances:]
 	V.V Syn: Ceres proceeds in a fruitless
@@ -11153,9 +11121,8 @@ winged dragon,’ or ‘a ship fastened
 	with iron nails or bolts.’ [signifies ...
 nails and bolts]
 	—: explainer of the mysteries of Eleusis
-[Eleusi]
-
-	VI.I Footnote 3: the purple [purples]	VI.I Exp: unless we should prefer [he]
+[Eleusi]	VI.I Footnote 3: the purple [purples]
+	VI.I Exp: unless we should prefer [he]
 	—: St. Augustine [Augustin]
 	—: calling their attention to agricultural
 pursuits [agricultual]
@@ -11177,8 +11144,8 @@ his shoulder towards his
 ebur ostendisse sinistro”. It
 	is possible to construct a Latin variation
 that would translate as
-	“from his shoulders”, but editorial or
-typographic error is a much	likelier explanation.
+	“from his shoulders”, but editorial ortypographic error is a much
+	likelier explanation.
 	VI.IV Exp: Livy and Quintus Curtius
 [Quintius]
 	—: Marsyas may have been rash enough
@@ -11200,8 +11167,8 @@ excess]
 turning away their eyes]
 	<i>Latin “oculosque reflectunt”</i>
 	VII.III Footnote 62: ... This was not
-Thessalian Tempe
-	<i>“w” in “was” invisible</i>	VII.III Footnote 69: who was said to have
+Thessalian Tempe	<i>“w” in “was” invisible</i>
+	VII.III Footnote 69: who was said to have
 lived there
 	[who was to have]
 	VII.III Exp: the young princess perished
@@ -11342,19 +11309,9 @@ trees for the fires.”
 	VII.VI: shall have changed to the South.”
 	<i>missing close quote</i>	<i>Footnote Numbers</i>
 	<i>Errors in McKay edition</i>
-
-	Bk. I, ll. 516-531 (Fable I.XII)
-	Footnotes on this page were printed as
-66-69 instead of 76-79
-	(e-text note numbers 78-81); other pages
-were not affected.
-	Bk. IV, note 17*.
-	The footnote tag was numbered as a
-second 17; the note itself was
-	numbered the first of two 18.
-
 	<i>Adjustments</i>
-	In the original text— both editions— footnote numbers began from 1 in each Book, and started over when the count passed 99. Almost all Books had duplications in the sequence, usually in the form “17*”. In this e-text, footnotes have been renumbered consecutively within each Book, without duplication; Books I and VII continue past 100.	Interpolations:
+
+	Interpolations:
 	Bk. I: 51*, 67*
 	Bk. II: 4*, 71*
 	Bk. III: 72*, 88*
@@ -11369,9 +11326,9 @@ sequence)
 
 	[II. 550-564] <i>printed as Bk. XV</i>
 	[II. 605-632] <i>printed as Bk. XV</i>
-	[II. 632-651] <i>printed as Bk. XIV</i>
-	[II. 652-675] <i>printed as Bk. XV</i>
+	[II. 632-651] <i>printed as Bk. XIV</i>	[II. 652-675] <i>printed as Bk. XV</i>
 	[II. 676-693] <i>printed as Bk. XV</i>
 	[IV. 233-237] <i>printed as Bk. I</i>
-	[V. 95-123] <i>printed as Bk. IV</i>	[V. 123-151] <i>printed as Bk. IV</i>
+	[V. 95-123] <i>printed as Bk. IV</i>
+	[V. 123-151] <i>printed as Bk. IV</i>
 	[V. 350-373] <i>printed as Bk. IV</i>

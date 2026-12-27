@@ -1,6 +1,4 @@
-On the Origin of Species By Means of Natural Selection	Charles Darwin	5:CHAPTER I. VARIATION UNDER DOMESTICATION.|7:CHAPTER 3. STRUGGLE FOR EXISTENCE.|10:CHAPTER 5. LAWS OF VARIATION.|12:CHAPTER 7. INSTINCT.|14:CHAPTER 9. ON THE IMPERFECTION OF THE GEOLOGICAL RECORD.|16:CHAPTER 11. GEOGRAPHICAL DISTRIBUTION.|19:CHAPTER 14. RECAPITULATION AND CONCLUSION.|31:CHAPTER I. VARIATION UNDER DOMESTICATION.|102:CHAPTER II. VARIATION UNDER NATURE.|132:CHAPTER III. STRUGGLE FOR EXISTENCE.|169:CHAPTER IV. NATURAL SELECTION.|265:CHAPTER V. LAWS OF VARIATION.|339:CHAPTER VI. DIFFICULTIES ON THEORY.|407:CHAPTER VII. INSTINCT.|477:CHAPTER VIII. HYBRIDISM.|540:CHAPTER IX. ON THE IMPERFECTION OF THE GEOLOGICAL RECORD.|601:CHAPTER X. ON THE GEOLOGICAL SUCCESSION OF ORGANIC BEINGS.|665:CHAPTER XI. GEOGRAPHICAL DISTRIBUTION.|735:CHAPTER XII. GEOGRAPHICAL DISTRIBUTION—continued.|788:CHAPTER XIII. MUTUAL AFFINITIES OF ORGANIC BEINGS  MORPHOLOG|878:CHAPTER XIV. RECAPITULATION AND CONCLUSION.	Click on any of the filenumbers below to quickly view each ebook.
-
-	1228 1859, First Edition
+On the Origin of Species By Means of Natural Selection	Charles Darwin	5:CHAPTER I. VARIATION UNDER DOMESTICATION.|7:CHAPTER 3. STRUGGLE FOR EXISTENCE.|10:CHAPTER 5. LAWS OF VARIATION.|12:CHAPTER 7. INSTINCT.|14:CHAPTER 9. ON THE IMPERFECTION OF THE GEOLOGICAL RECORD.|16:CHAPTER 11. GEOGRAPHICAL DISTRIBUTION.|19:CHAPTER 14. RECAPITULATION AND CONCLUSION.|31:CHAPTER I. VARIATION UNDER DOMESTICATION.|102:CHAPTER II. VARIATION UNDER NATURE.|132:CHAPTER III. STRUGGLE FOR EXISTENCE.|169:CHAPTER IV. NATURAL SELECTION.|265:CHAPTER V. LAWS OF VARIATION.|339:CHAPTER VI. DIFFICULTIES ON THEORY.|407:CHAPTER VII. INSTINCT.|477:CHAPTER VIII. HYBRIDISM.|540:CHAPTER IX. ON THE IMPERFECTION OF THE GEOLOGICAL RECORD.|601:CHAPTER X. ON THE GEOLOGICAL SUCCESSION OF ORGANIC BEINGS.|665:CHAPTER XI. GEOGRAPHICAL DISTRIBUTION.|735:CHAPTER XII. GEOGRAPHICAL DISTRIBUTION—continued.|788:CHAPTER XIII. MUTUAL AFFINITIES OF ORGANIC BEINGS  MORPHOLOG|878:CHAPTER XIV. RECAPITULATION AND CONCLUSION.	1228 1859, First Edition
 	22764 1860, Second Edition
 	2009 1872, Sixth Edition, considered the
 definitive edition.
@@ -14,21 +12,25 @@ definitive edition.
 <align=center><b>RACES IN THE STRUGGLE FOR LIFE.</b></align>
 
 	By Charles Darwin, M.A.,
-	Fellow Of The Royal, Geological, Linnæan, Etc., Societies; Author Of ‘Journal Of Researches During H.M.S. Beagle’s Voyage Round The World.’<align=center><b>LONDON: JOHN MURRAY, ALBEMARLE</b></align>
+	Fellow Of The Royal, Geological, Linnæan, Etc., Societies; Author Of ‘Journal Of Researches During H.M.S. Beagle’s Voyage Round The World.’
+
+<align=center><b>LONDON: JOHN MURRAY, ALBEMARLE</b></align>
 <align=center><b>STREET. 1859.</b></align>
 
-	“But with regard to the material world, we can at least go so far as this—we can perceive that events are brought about not by insulated interpositions of Divine power, exerted in each particular case, but by the establishment of general laws.”
+	“But with regard to the material world, we can at least go so far as this—we canperceive that events are brought about not by insulated interpositions of Divine power, exerted in each particular case, but by the establishment of general laws.”
 	W. WHEWELL: <i>Bridgewater Treatise.</i>
 	“To conclude, therefore, let no man out of a weak conceit of sobriety, or an ill- applied moderation, think or maintain, that a man can search too far or be too well studied in the book of God’s word, or in the book of God’s works; divinity or philosophy; but rather let men endeavour an endless progress or proficience in both.”
 	BACON: <i>Advancement of Learning.</i>
 
 	<i>Down, Bromley, Kent,</i>
-	October, <i>1st, 1859.</i><align=center><b>Contents</b></align>
+	October, <i>1st, 1859.</i>
+
+
+<align=center><b>Contents</b></align>
 
 	INTRODUCTION.
 	1. VARIATION UNDER DOMESTICATION.
-	2. VARIATION UNDER NATURE.
-	3. STRUGGLE FOR EXISTENCE.
+	2. VARIATION UNDER NATURE.	3. STRUGGLE FOR EXISTENCE.
 	4. NATURAL SELECTION.
 	5. LAWS OF VARIATION.
 	6. DIFFICULTIES ON THEORY.
