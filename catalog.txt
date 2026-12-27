@@ -86,7 +86,7 @@
 86	f	96	The Happy Prince, and Other Tales	Oscar Wilde	the happy prince and other tales oscar wilde
 87	f	190	A House of Pomegranates	Oscar Wilde	a house of pomegranates oscar wilde
 88	f	269	The Adventures of Pinocchio	Carlo Collodi	the adventures of pinocchio carlo collodi
-89	f	404	The Water-Babies	Charles Kingsley	the water babies charles kingsley
+89	f	403	The Water-Babies	Charles Kingsley	the water babies charles kingsley
 90	f	190	The Rose and the Ring	William Makepeace Thackeray	the rose and ring william makepeace thackeray
 91	f	73	The Legend of Sleepy Hollow	Washington Irving	the legend of sleepy hollow washington irving
 92	f	983	Le Morte d'Arthur	Thomas Malory	le morte darthur thomas malory d arthur
@@ -106,7 +106,7 @@
 106	c	424	The Enchanted Castle	E. Nesbit	the enchanted castle e nesbit
 107	c	369	Pollyanna	Eleanor H. Porter	pollyanna eleanor h porter
 108	c	8	The Tale of Peter Rabbit	Beatrix Potter	the tale of peter rabbit beatrix potter
-109	c	24	The Velveteen Rabbit	Margery Williams Bianco	the velveteen rabbit margery williams bianco
+109	c	23	The Velveteen Rabbit	Margery Williams Bianco	the velveteen rabbit margery williams bianco
 110	c	174	The Story of Doctor Dolittle	Hugh Lofting	the story of doctor dolittle hugh lofting
 111	c	465	The Voyages of Doctor Dolittle	Hugh Lofting	the voyages of doctor dolittle hugh lofting
 112	c	927	The Wonderful Adventures of Nils	Selma Lagerlöf	the wonderful adventures of nils selma lagerlof
@@ -182,7 +182,7 @@
 182	p	1104	Leaves of Grass	Walt Whitman	leaves of grass walt whitman
 183	p	453	Poems by Emily Dickinson, Three Series, Complete	Emily Dickinson	poems by emily dickinson three series complete
 184	p	39	The Rime of the Ancient Mariner	Samuel Taylor Coleridge	the rime of ancient mariner samuel taylor coleridge
-185	p	130	The Rubaiyat of Omar Khayyam	Omar Khayyam	the rubaiyat of omar khayyam
+185	p	129	The Rubaiyat of Omar Khayyam	Omar Khayyam	the rubaiyat of omar khayyam
 186	p	39	The Book of Nonsense	Edward Lear	the book of nonsense edward lear
 187	p	71	Songs of Innocence and of Experience	William Blake	songs of innocence and experience william blake
 188	p	89	Gitanjali	Rabindranath Tagore	gitanjali rabindranath tagore
@@ -193,13 +193,13 @@
 193	w	720	The Odyssey	Homer	the odyssey homer
 194	w	1135	The Iliad	Homer	the iliad homer
 195	w	2076	Bulfinch's Mythology	Thomas Bulfinch	bulfinchs mythology thomas bulfinch s
-196	w	891	The Metamorphoses of Ovid, Books I-VII	Ovid	the metamorphoses of ovid books i vii
+196	w	888	The Metamorphoses of Ovid, Books I-VII	Ovid	the metamorphoses of ovid books i vii
 197	w	496	The Younger Edda	Snorri Sturluson	the younger edda snorri sturluson
 198	w	429	Beowulf	J. Lesslie Hall	beowulf j lesslie hall
 199	w	418	Meditations	Emperor of Rome Marcus Aurelius	meditations emperor of rome marcus aurelius
 200	w	1351	The Republic	Plato	the republic plato
 201	w	70	The Tao Teh King, or the Tao and its Characteristics	Laozi	the tao teh king or and its characteristics laozi
-202	w	341	The Art of War	Sunzi	the art of war sunzi
+202	w	339	The Art of War	Sunzi	the art of war sunzi
 203	w	113	The Book of Tea	Kakuzo Okakura	the book of tea kakuzo okakura
 204	w	994	On the Origin of Species By Means of Natural Selection	Charles Darwin	on the origin of species by means natural selection charles darwin
 205	w	1217	The Voyage of the Beagle	Charles Darwin	the voyage of beagle charles darwin
@@ -208,3 +208,1514 @@
 208	w	312	Astronomy with an Opera-Glass	Garrett Putman Serviss	astronomy with an opera glass garrett putman serviss
 209	w	426	The Life of the Spider	Jean-Henri Fabre	the life of spider jean henri fabre
 210	w	231	The Chemical History of a Candle	Michael Faraday	the chemical history of a candle michael faraday
+212	n	445	The Blue Castle	L. M. Montgomery	the blue castle l m montgomery
+213	m	41	The Yellow Wallpaper	Charlotte Perkins Gilman	the yellow wallpaper charlotte perkins gilman
+214	a	1612	Twenty Years After	Alexandre Dumas	twenty years after alexandre dumas
+215	w	306	The Prince	Niccolò Machiavelli	the prince niccolo machiavelli
+216	n	411	Cranford	Elizabeth Cleghorn Gaskell	cranford elizabeth cleghorn gaskell
+217	n	877	The Expedition of Humphry Clinker	T. Smollett	the expedition of humphry clinker t smollett
+218	n	483	The Enchanted April	Elizabeth Von Arnim	the enchanted april elizabeth von arnim
+219	w	1286	Leviathan	Thomas Hobbes	leviathan thomas hobbes
+220	w	241	Narrative of the Life of Frederick Douglass, an American Slave	Frederick Douglass	narrative of the life frederick douglass an american slave
+221	m	2670	The String of Pearls	James Malcolm Rymer	the string of pearls james malcolm rymer
+222	n	2190	History of Tom Jones, a Foundling	Henry Fielding	history of tom jones a foundling henry fielding
+223	m	1030	The Adventures of Ferdinand Count Fathom — Complete	T. Smollett	the adventures of ferdinand count fathom complete t smollett
+224	a	1148	The Adventures of Roderick Random	T. Smollett	the adventures of roderick random t smollett
+225	w	21	A Modest Proposal	Jonathan Swift	a modest proposal jonathan swift
+226	w	618	The Confessions of St. Augustine	of Hippo Augustine	the confessions of st augustine hippo
+227	p	270	A Doll's House	Henrik Ibsen	a dolls house henrik ibsen doll s
+228	w	333	Second Treatise of Government	John Locke	second treatise of government john locke
+229	w	316	On Liberty	John Stuart Mill	on liberty john stuart mill
+230	w	403	Beyond Good and Evil	Friedrich Wilhelm Nietzsche	beyond good and evil friedrich wilhelm nietzsche
+231	f	76	The Call of Cthulhu	H. P. Lovecraft	the call of cthulhu h p lovecraft
+232	w	803	Thus Spake Zarathustra	Friedrich Wilhelm Nietzsche	thus spake zarathustra friedrich wilhelm nietzsche
+233	m	517	The Problem of Cell 13	Jacques Futrelle	the problem of cell 13 jacques futrelle
+234	m	142	Carmen	Prosper Mérimée	carmen prosper merimee
+236	m	581	Changeling, and Other Stories	Donn Byrne	changeling and other stories donn byrne
+237	w	486	Autobiography of Benjamin Franklin	Benjamin Franklin	autobiography of benjamin franklin
+240	m	15	The Cask of Amontillado	Edgar Allan Poe	the cask of amontillado edgar allan poe
+241	m	379	The Secret of Father Brown	G. K. Chesterton	the secret of father brown g k chesterton
+242	f	275	At the Mountains of Madness	H. P. Lovecraft	at the mountains of madness h p lovecraft
+243	p	972	The Divine Comedy	Dante Alighieri	the divine comedy dante alighieri
+244	m	504	The Case-book of Sherlock Holmes	Arthur Conan Doyle	the case book of sherlock holmes arthur conan doyle
+245	m	603	The Mystery of Edwin Drood	Charles Dickens	the mystery of edwin drood charles dickens
+246	m	860	The Monk	M. G. Lewis	the monk m g lewis
+247	m	423	The Wisdom of Father Brown	G. K. Chesterton	the wisdom of father brown g k chesterton
+248	a	2070	The Countess of Pembroke's Arcadia	Philip Sidney	the countess of pembrokes arcadia philip sidney pembroke s
+249	w	115	Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson	Mary White Rowlandson	narrative of the captivity and restoration mrs mary rowlandson white
+250	n	586	One Woman	Alfred Ollivant	one woman alfred ollivant
+251	a	421	The Blue Lagoon	H. De Vere Stacpoole	the blue lagoon h de vere stacpoole
+252	w	888	Life on the Mississippi	Mark Twain	life on the mississippi mark twain
+253	a	587	Catriona	Robert Louis Stevenson	catriona robert louis stevenson
+254	a	362	Manon Lescaut	abbé Prévost	manon lescaut abbe prevost
+255	p	455	The Bakhtyār Nāma	William Ouseley	the bakhtyar nama william ouseley
+256	w	627	Reminiscences of a Stock Operator	Edwin Lefevre	reminiscences of a stock operator edwin lefevre
+257	w	484	The Interesting Narrative of the Life of Olaudah Equiano, Or Gustavus Vassa, The African	Olaudah Equiano	the interesting narrative of life olaudah equiano or gustavus vassa african
+258	m	130	The Great God Pan	Arthur Machen	the great god pan arthur machen
+260	n	330	Daughters of Nijo	Onoto Watanna	daughters of nijo onoto watanna
+261	m	559	The Secret Agent	Joseph Conrad	the secret agent joseph conrad
+262	w	90	The Enchiridion	Epictetus	the enchiridion epictetus
+263	w	734	The Nicomachean Ethics of Aristotle	Aristotle	the nicomachean ethics of aristotle
+264	w	1331	The Critique of Pure Reason	Immanuel Kant	the critique of pure reason immanuel kant
+265	n	284	The Sorrows of Young Werther	Johann Wolfgang von Goethe	the sorrows of young werther johann wolfgang von goethe
+266	f	1029	The Egyptian Book of the Dead	P. Le Page Renouf	the egyptian book of dead p le page renouf
+267	m	739	Mr. Standfast	John Buchan	mr standfast john buchan
+268	m	436	Tales of Terror and Mystery	Arthur Conan Doyle	tales of terror and mystery arthur conan doyle
+269	w	92	Apology	Plato	apology plato
+270	s	301	Thuvia, Maid of Mars	Edgar Rice Burroughs	thuvia maid of mars edgar rice burroughs
+271	w	95	De Profundis	Oscar Wilde	de profundis oscar wilde
+273	n	2136	Bleak House	Charles Dickens	bleak house charles dickens
+274	n	416	The Awakening, and Selected Short Stories	Kate Chopin	the awakening and selected short stories kate chopin
+275	n	832	A Pair of Blue Eyes	Thomas Hardy	a pair of blue eyes thomas hardy
+276	p	58	Sonnets from the Portuguese	Elizabeth Barrett Browning	sonnets from the portuguese elizabeth barrett browning
+277	n	244	Candide	Voltaire	candide voltaire
+278	m	354	His Last Bow	Arthur Conan Doyle	his last bow arthur conan doyle
+279	n	260	Notes from the Underground	Fyodor Dostoyevsky	notes from the underground fyodor dostoyevsky
+280	w	55	As a Man Thinketh	James Allen	as a man thinketh james allen
+281	n	222	Love and Freindship [sic]	Jane Austen	love and freindship sic jane austen
+282	n	13	The Gift of the Magi	O. Henry	the gift of magi o henry
+283	w	185	Symposium	Plato	symposium plato
+284	w	134	Common Sense	Thomas Paine	common sense thomas paine
+285	p	232	As You Like It	William Shakespeare	as you like it william shakespeare
+286	w	1225	The History of the Peloponnesian War	Thucydides	the history of peloponnesian war thucydides
+287	w	523	Ethics	Benedictus de Spinoza	ethics benedictus de spinoza
+288	p	256	Love's Labour's Lost	William Shakespeare	loves labours lost william shakespeare love s labour
+289	w	583	Essays by Ralph Waldo Emerson	Ralph Waldo Emerson	essays by ralph waldo emerson
+290	n	1109	Uncle Tom's Cabin	Harriet Beecher Stowe	uncle toms cabin harriet beecher stowe tom s
+291	n	414	Camille (La Dame aux Camilias)	Alexandre Dumas	camille la dame aux camilias alexandre dumas
+292	w	470	Thoughts of Marcus Aurelius Antoninus	Emperor of Rome Marcus Aurelius	thoughts of marcus aurelius antoninus emperor rome
+293	w	80	The Communist Manifesto	Karl Marx	the communist manifesto karl marx
+294	m	27	The Monkey's Paw	W. W. Jacobs	the monkeys paw w jacobs monkey s
+295	m	608	The Secret of the Night	Gaston Leroux	the secret of night gaston leroux
+296	m	416	The Zeppelin's Passenger	E. Phillips Oppenheim	the zeppelins passenger e phillips oppenheim zeppelin s
+297	w	446	Up from Slavery	Booker T. Washington	up from slavery booker t washington
+298	m	505	The Yellow Crayon	E. Phillips Oppenheim	the yellow crayon e phillips oppenheim
+299	p	1873	The Canterbury Tales, and Other Poems	Geoffrey Chaucer	the canterbury tales and other poems geoffrey chaucer
+300	w	431	Essays — First Series	Ralph Waldo Emerson	essays first series ralph waldo emerson
+301	w	727	Pascal's Pensées	Blaise Pascal	pascals pensees blaise pascal s
+303	w	97	Nature	Ralph Waldo Emerson	nature ralph waldo emerson
+304	w	1682	The Notebooks of Leonardo Da Vinci — Complete	da Vinci Leonardo	the notebooks of leonardo da vinci complete
+305	p	146	The Ballad of the White Horse	G. K. Chesterton	the ballad of white horse g k chesterton
+306	n	511	A Portrait of the Artist as a Young Man	James Joyce	a portrait of the artist as young man james joyce
+307	n	379	Mrs. Dalloway	Virginia Woolf	mrs dalloway virginia woolf
+308	w	398	An Enquiry Concerning Human Understanding	David Hume	an enquiry concerning human understanding david hume
+309	w	169	Utilitarianism	John Stuart Mill	utilitarianism john stuart mill
+310	w	224	Phaedrus	Plato	phaedrus plato
+311	w	1069	The Anabasis of Alexander	Arrian	the anabasis of alexander arrian
+312	w	253	Phaedo	Plato	phaedo plato
+313	p	171	The Tragical History of Doctor Faustus	Christopher Marlowe	the tragical history of doctor faustus christopher marlowe
+314	p	105	The Poetics of Aristotle	Aristotle	the poetics of aristotle
+315	w	87	The Art of Money Getting	P. T. Barnum	the art of money getting p t barnum
+316	n	657	Ann Veronica	H. G. Wells	ann veronica h g wells
+317	w	432	Anarchism and Other Essays	Emma Goldman	anarchism and other essays emma goldman
+318	p	948	The Aeneid	Virgil	the aeneid virgil
+319	w	182	Fundamental Principles of the Metaphysic of Morals	Immanuel Kant	fundamental principles of the metaphysic morals immanuel kant
+320	p	394	Divine Comedy, Longfellow's Translation, Hell	Dante Alighieri	divine comedy longfellows translation hell dante alighieri longfellow s
+321	w	353	A Selection from the Discourses of Epictetus with the Encheiridion	Epictetus	a selection from the discourses of epictetus with encheiridion
+322	w	87	A Pickle for the Knowing Ones	Timothy Dexter	a pickle for the knowing ones timothy dexter
+323	f	4363	Plutarch	Plutarch	plutarch
+324	a	571	Anabasis	Xenophon	anabasis xenophon
+325	w	870	All in the Day's Work	Ida M. Tarbell	all in the days work ida m tarbell day s
+326	w	446	How We Think	John Dewey	how we think john dewey
+328	w	181	The Analects of Confucius (from the Chinese Classics)	Confucius	the analects of confucius from chinese classics
+329	w	491	Incidents in the Life of a Slave Girl, Written by Herself	Harriet A. Jacobs	incidents in the life of a slave girl written by herself harriet jacobs
+330	w	103	The Philippines a Century Hence	José Rizal	the philippines a century hence jose rizal
+331	n	742	The Reign of Greed	José Rizal	the reign of greed jose rizal
+332	w	316	The Consolation of Philosophy	Boethius	the consolation of philosophy boethius
+333	w	801	My Bondage and My Freedom	Frederick Douglass	my bondage and freedom frederick douglass
+334	a	446	The Part Borne by the Dutch in the Discovery of Australia 1606-1765	J. E. Heeres	the part borne by dutch in discovery of australia 1606 1765 j e heeres
+335	n	997	The Love-Story of Aliette Brunton	Gilbert Frankau	the love story of aliette brunton gilbert frankau
+336	w	629	The Will to Believe, and Other Essays in Popular Philosophy	William James	the will to believe and other essays in popular philosophy william james
+337	w	90	Rizal's Own Story of his Life	José Rizal	rizals own story of his life jose rizal s
+338	w	541	A Vindication of the Rights of Woman	Mary Wollstonecraft	a vindication of the rights woman mary wollstonecraft
+339	w	534	The Story of the Great Fire in St. John, N.B., June 20th, 1877	George Stewart	the story of great fire in st john n b june 20th 1877 george stewart
+340	p	377	Plays	Susan Glaspell	plays susan glaspell
+341	a	294	The Red Badge of Courage	Stephen Crane	the red badge of courage stephen crane
+342	w	1079	Roughing It	Mark Twain	roughing it mark twain
+343	p	833	Spenser's The Faerie Queene, Book I	Edmund Spenser	spensers the faerie queene book i edmund spenser s
+344	n	1055	Jane Seton	James Grant	jane seton james grant
+345	p	628	On the Nature of Things	Titus Lucretius Carus	on the nature of things titus lucretius carus
+346	w	498	How the Other Half Lives	Jacob A. Riis	how the other half lives jacob a riis
+347	a	913	The Last of the Mohicans	James Fenimore Cooper	the last of mohicans james fenimore cooper
+348	p	1168	Don Juan	George Gordon Byron Byron	don juan george gordon byron
+349	f	79	The Vampyre	John William Polidori	the vampyre john william polidori
+350	n	88	Bartleby, the Scrivener	Herman Melville	bartleby the scrivener herman melville
+351	p	7457	The Complete Poetic and Dramatic Works of Robert Browning	Robert Browning	the complete poetic and dramatic works of robert browning
+352	w	133	Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences	René Descartes	discourse on the method of rightly conducting ones reason and seeking truth in sciences rene descartes one s
+353	p	192	Shakespeare's Sonnets	William Shakespeare	shakespeares sonnets william shakespeare s
+354	w	860	Democracy and Education	John Dewey	democracy and education john dewey
+355	w	1391	A Treatise of Human Nature	David Hume	a treatise of human nature david hume
+356	n	1826	Vanity Fair	William Makepeace Thackeray	vanity fair william makepeace thackeray
+357	a	599	The First of the English	Archibald Clavering Gunter	the first of english archibald clavering gunter
+358	n	1266	The Life and Opinions of Tristram Shandy, Gentleman	Laurence Sterne	the life and opinions of tristram shandy gentleman laurence sterne
+360	m	227	Confessions of an English Opium-Eater	Thomas De Quincey	confessions of an english opium eater thomas de quincey
+361	n	447	The Lady with the Dog and Other Stories	Anton Pavlovich Chekhov	the lady with dog and other stories anton pavlovich chekhov
+362	m	376	The Red Seal	Natalie Sumner Lincoln	the red seal natalie sumner lincoln
+363	p	35	The Marriage of Heaven and Hell	William Blake	the marriage of heaven and hell william blake
+364	n	726	Madame Bovary	Gustave Flaubert	madame bovary gustave flaubert
+365	w	206	The Works of Robert G. Ingersoll, Complete Contents	Robert Green Ingersoll	the works of robert g ingersoll complete contents green
+366	w	1044	Autobiography of a Yogi	Paramahansa Yogananda	autobiography of a yogi paramahansa yogananda
+367	n	951	Mansfield Park	Jane Austen	mansfield park jane austen
+368	n	72	The Canterville Ghost	Oscar Wilde	the canterville ghost oscar wilde
+369	w	11	The Declaration of Independence of the United States of America	Thomas Jefferson	the declaration of independence united states america thomas jefferson
+370	c	311	Practical Mechanics for Boys	James Slough Zerbe	practical mechanics for boys james slough zerbe
+371	w	1406	The Wars of the Jews	Flavius Josephus	the wars of jews flavius josephus
+372	w	1150	The Art of Public Speaking	J. Berg Esenwein	the art of public speaking j berg esenwein
+373	w	354	Gorgias	Plato	gorgias plato
+374	w	243	Utopia	Thomas More	utopia thomas more
+375	w	651	Politics	Aristotle	politics aristotle
+376	a	1204	Following the Equator	Mark Twain	following the equator mark twain
+377	w	518	Revelations of Divine Love	of Norwich Julian	revelations of divine love norwich julian
+378	w	467	Critical and Historical Essays	Edward MacDowell	critical and historical essays edward macdowell
+379	w	1246	The Federalist Papers	Alexander Hamilton	the federalist papers alexander hamilton
+380	n	636	Hard Times	Charles Dickens	hard times charles dickens
+381	p	19	Struwwelpeter	Heinrich Hoffmann	struwwelpeter heinrich hoffmann
+383	w	1593	The Republic of Plato	Plato	the republic of plato
+384	p	512	Childe Harold's Pilgrimage	George Gordon Byron Byron	childe harolds pilgrimage george gordon byron harold s
+386	w	138	The Game of Life and How to Play It	Florence Scovel Shinn	the game of life and how to play it florence scovel shinn
+387	s	549	The Iron Heel	Jack London	the iron heel jack london
+388	w	220	The Principles of Scientific Management	Frederick Winslow Taylor	the principles of scientific management frederick winslow taylor
+389	m	1814	The Mysteries of Udolpho	Ann Ward Radcliffe	the mysteries of udolpho ann ward radcliffe
+390	w	531	Twelve Years a Slave	Solomon Northup	twelve years a slave solomon northup
+391	w	298	Chess Fundamentals	José Raúl Capablanca	chess fundamentals jose raul capablanca
+392	a	1262	The Pirate	Walter Scott	the pirate walter scott
+393	w	1329	The Interpretation of Dreams	Sigmund Freud	the interpretation of dreams sigmund freud
+394	w	226	The Kybalion	Three Initiates	the kybalion three initiates
+395	w	563	My Life and Work	Henry Ford	my life and work henry ford
+396	w	317	Pragmatism	William James	pragmatism william james
+397	w	150	The Science of Getting Rich	W. D. Wattles	the science of getting rich w d wattles
+398	n	327	The Four Million	O. Henry	the four million o henry
+399	s	503	The Gods of Mars	Edgar Rice Burroughs	the gods of mars edgar rice burroughs
+401	n	1088	North and South	Elizabeth Cleghorn Gaskell	north and south elizabeth cleghorn gaskell
+402	f	45	The Fall of the House of Usher	Edgar Allan Poe	the fall of house usher edgar allan poe
+403	f	55	Rip Van Winkle	Washington Irving	rip van winkle washington irving
+404	a	1202	The Innocents Abroad	Mark Twain	the innocents abroad mark twain
+405	s	342	The Warlord of Mars	Edgar Rice Burroughs	the warlord of mars edgar rice burroughs
+407	f	1913	Myths of the Cherokee	James Mooney	myths of the cherokee james mooney
+408	f	2108	Fairy Tales of Hans Christian Andersen	H. C. Andersen	fairy tales of hans christian andersen h c
+409	w	1153	Southern Literature From 1579-1895	Louise Manly	southern literature from 1579 1895 louise manly
+410	f	1524	Household Tales by Brothers Grimm	Jacob Grimm	household tales by brothers grimm jacob
+411	p	193	The Song Celestial	Edwin Arnold	the song celestial edwin arnold
+412	w	228	The Essays of Arthur Schopenhauer	Arthur Schopenhauer	the essays of arthur schopenhauer
+413	n	1828	The Decameron of Giovanni Boccaccio	Giovanni Boccaccio	the decameron of giovanni boccaccio
+414	s	107	The Dunwich horror	H. P. Lovecraft	the dunwich horror h p lovecraft
+415	w	1313	The Varieties of Religious Experience	William James	the varieties of religious experience william james
+416	m	25	An Occurrence at Owl Creek Bridge	Ambrose Bierce	an occurrence at owl creek bridge ambrose bierce
+417	p	654	The Lady of the Lake	Walter Scott	the lady of lake walter scott
+418	w	1326	The Origin of Species by Means of Natural Selection	Charles Darwin	the origin of species by means natural selection charles darwin
+419	n	1274	Quo Vadis	Henryk Sienkiewicz	quo vadis henryk sienkiewicz
+420	w	84	How to Live on 24 Hours a Day	Arnold Bennett	how to live on 24 hours a day arnold bennett
+421	n	985	Only a Girl's Love	Charles Garvice	only a girls love charles garvice girl s
+423	n	1121	The Social Cancer	José Rizal	the social cancer jose rizal
+424	w	1048	The Waterloo Roll Call	Charles Dalton	the waterloo roll call charles dalton
+425	w	279	The Jewish State	Theodor Herzl	the jewish state theodor herzl
+426	n	519	The Hero of the People	Alexandre Dumas	the hero of people alexandre dumas
+427	w	1383	The History of Rome, Books 01 to 08	Livy	the history of rome books 01 to 08 livy
+428	p	86	Dhammapada, a Collection of Verses	F. Max Müller	dhammapada a collection of verses f max muller
+429	a	478	The Treasure of Pearls	Gustave Aimard	the treasure of pearls gustave aimard
+430	w	53	On the Duty of Civil Disobedience	Henry David Thoreau	on the duty of civil disobedience henry david thoreau
+431	w	56	Euthyphro	Plato	euthyphro plato
+432	f	448	Baron Trump's Marvellous Underground Journey	Ingersoll Lockwood	baron trumps marvellous underground journey ingersoll lockwood trump s
+433	n	1108	Swann's Way	Marcel Proust	swanns way marcel proust swann s
+434	n	332	The Pilgrim's Progress from This World to That Which Is to Come	John Bunyan	the pilgrims progress from this world to that which is come john bunyan pilgrim s
+435	n	1215	That Which Hath Wings	Richard Dehan	that which hath wings richard dehan
+436	s	529	The Chessmen of Mars	Edgar Rice Burroughs	the chessmen of mars edgar rice burroughs
+437	w	428	The Imitation of Christ	à Kempis Thomas	the imitation of christ a kempis thomas
+438	w	1288	A Treatise Upon the Law of Copyright in the United Kingdom and the Dominions of the Crown,	Evan James MacGillivray	a treatise upon the law of copyright in united kingdom and dominions crown evan james macgillivray
+439	w	1287	Boswell's Life of Johnson	James Boswell	boswells life of johnson james boswell s
+440	n	610	Sketches New and Old	Mark Twain	sketches new and old mark twain
+441	w	1396	Emile	Jean-Jacques Rousseau	emile jean jacques rousseau
+442	w	871	Selected Works of Voltairine de Cleyre	Voltairine De Cleyre	selected works of voltairine de cleyre
+443	p	41	Riders to the Sea	J. M. Synge	riders to the sea j m synge
+445	w	392	Talks To Teachers On Psychology	William James	talks to teachers on psychology william james
+447	n	364	The Garden Party, and Other Stories	Katherine Mansfield	the garden party and other stories katherine mansfield
+448	p	1161	Poems and Songs of Robert Burns	Robert Burns	poems and songs of robert burns
+450	p	56	The Grand Inquisitor	Fyodor Dostoyevsky	the grand inquisitor fyodor dostoyevsky
+451	a	1026	One of the Six Hundred	James Grant	one of the six hundred james grant
+452	n	130	At the Sign of the Cat and Racket	Honoré de Balzac	at the sign of cat and racket honore de balzac
+453	s	233	The Lost Continent	Edgar Rice Burroughs	the lost continent edgar rice burroughs
+454	n	869	Linnet	Grant Allen	linnet grant allen
+455	w	1886	Science in the Kitchen	E. E. Kellogg	science in the kitchen e kellogg
+456	w	240	Reflections	François duc de La Rochefoucauld	reflections francois duc de la rochefoucauld
+457	p	901	Biographia Literaria	Samuel Taylor Coleridge	biographia literaria samuel taylor coleridge
+458	n	949	Under the Red Dragon	James Grant	under the red dragon james grant
+459	w	583	Opticks	Isaac Newton	opticks isaac newton
+460	w	1048	Amusements in Mathematics	Henry Ernest Dudeney	amusements in mathematics henry ernest dudeney
+461	n	998	The Gilded Age	Mark Twain	the gilded age mark twain
+462	n	1597	The possessed	Fyodor Dostoyevsky	the possessed fyodor dostoyevsky
+463	n	547	Cameron of Lochiel	Philippe Aubert de Gaspé	cameron of lochiel philippe aubert de gaspe
+464	w	845	Kant's Critique of Judgement	Immanuel Kant	kants critique of judgement immanuel kant s
+465	a	1011	Forest Days	G. P. R. James	forest days g p r james
+466	w	785	Napoleon's Letters to Josephine, 1796-1812	Emperor of the French Napoleon I	napoleons letters to josephine 1796 1812 emperor of the french napoleon i s
+467	w	1351	The Influence of Sea Power Upon History, 1660-1783	A. T. Mahan	the influence of sea power upon history 1660 1783 a t mahan
+468	p	442	Plays by Anton Chekhov, Second Series	Anton Pavlovich Chekhov	plays by anton chekhov second series pavlovich
+469	w	259	The Subjection of Women	John Stuart Mill	the subjection of women john stuart mill
+470	m	952	Mosses from an Old Manse	Nathaniel Hawthorne	mosses from an old manse nathaniel hawthorne
+471	w	1329	Roman Stoicism	Edward Vernon Arnold	roman stoicism edward vernon arnold
+472	p	436	Hedda Gabler	Henrik Ibsen	hedda gabler henrik ibsen
+473	p	118	The sea-gull	Anton Pavlovich Chekhov	the sea gull anton pavlovich chekhov
+474	w	550	The Skirts of the Great City	N. D'Anvers	the skirts of great city n danvers d anvers
+475	f	331	Herland	Charlotte Perkins Gilman	herland charlotte perkins gilman
+477	s	664	Off on a Comet! a Journey Through Planetary Space	Jules Verne	off on a comet journey through planetary space jules verne
+478	w	1525	History of Lace	Bury Palliser	history of lace bury palliser
+479	m	487	The Two Magics	Henry James	the two magics henry james
+481	p	393	Plays of Sophocles	Sophocles	plays of sophocles
+482	p	1111	Hymns for Christian Devotion	John G. Adams	hymns for christian devotion john g adams
+483	n	2018	Nicholas Nickleby	Charles Dickens	nicholas nickleby charles dickens
+484	m	15	The Masque of the Red Death	Edgar Allan Poe	the masque of red death edgar allan poe
+485	s	423	The Air Pirate	Guy Thorne	the air pirate guy thorne
+486	w	232	Human, All Too Human	Friedrich Wilhelm Nietzsche	human all too friedrich wilhelm nietzsche
+487	w	758	On The Principles of Political Economy, and Taxation	David Ricardo	on the principles of political economy and taxation david ricardo
+488	f	2344	The Golden Bough	James George Frazer	the golden bough james george frazer
+489	p	191	Lyrical Ballads, With a Few Other Poems (1798)	William Wordsworth	lyrical ballads with a few other poems 1798 william wordsworth
+491	w	869	Discourses on the First Decade of Titus Livius	Niccolò Machiavelli	discourses on the first decade of titus livius niccolo machiavelli
+492	w	1015	The Parables of Our Lord	William Arnot	the parables of our lord william arnot
+493	f	1005	Italian Popular Tales	Thomas Frederick Crane	italian popular tales thomas frederick crane
+495	s	214	Out of Time's Abyss	Edgar Rice Burroughs	out of times abyss edgar rice burroughs time s
+496	n	64	Southern Horrors	Ida B. Wells-Barnett	southern horrors ida b wells barnett
+497	w	25	Franklin's Way to Wealth	Benjamin Franklin	franklins way to wealth benjamin franklin s
+499	f	116	The Wendigo	Algernon Blackwood	the wendigo algernon blackwood
+500	f	1011	Russian Fairy Tales	William Ralston Shedden Ralston	russian fairy tales william ralston shedden
+501	w	330	A Little English Gallery	Louise Imogen Guiney	a little english gallery louise imogen guiney
+502	p	284	Men and Women	Robert Browning	men and women robert browning
+503	p	388	Keats	John Keats	keats john
+504	w	560	Novum organum	Francis Bacon	novum organum francis bacon
+505	w	664	The Theory of the Leisure Class	Thorstein Veblen	the theory of leisure class thorstein veblen
+506	p	232	The Story of Beowulf, Translated from Anglo-Saxon into Modern English Prose	Ernest J. B. Kirtlan	the story of beowulf translated from anglo saxon into modern english prose ernest j b kirtlan
+507	w	298	Thoughts on Art and Life	da Vinci Leonardo	thoughts on art and life da vinci leonardo
+508	f	1408	Argonauts of the Western Pacific	Bronislaw Malinowski	argonauts of the western pacific bronislaw malinowski
+510	m	181	A Christmas Carol	Charles Dickens	a christmas carol charles dickens
+511	w	293	Palmistry for All	Cheiro	palmistry for all cheiro
+513	w	665	Letters of Pliny	the Younger Pliny	letters of pliny the younger
+514	n	120	What Men Live By, and Other Tales	Leo Tolstoy	what men live by and other tales leo tolstoy
+515	w	246	The Meditations of the Emperor Marcus Aurelius Antoninus	Emperor of Rome Marcus Aurelius	the meditations of emperor marcus aurelius antoninus rome
+516	p	113	A Child's Garden of Verses	Robert Louis Stevenson	a childs garden of verses robert louis stevenson child s
+517	s	443	The Hour of the Dragon	Robert E. Howard	the hour of dragon robert e howard
+518	w	388	The Critique of Practical Reason	Immanuel Kant	the critique of practical reason immanuel kant
+519	w	1115	Cicero's Tusculan Disputations	Marcus Tullius Cicero	ciceros tusculan disputations marcus tullius cicero s
+520	f	988	The Magic of Jewels and Charms	George Frederick Kunz	the magic of jewels and charms george frederick kunz
+522	n	1235	The Mill on the Floss	George Eliot	the mill on floss george eliot
+523	w	309	The Essays or Counsels, Civil and Moral	Francis Bacon	the essays or counsels civil and moral francis bacon
+524	f	301	Peter and Wendy	J. M. Barrie	peter and wendy j m barrie
+525	w	583	Considerations on Representative Government	John Stuart Mill	considerations on representative government john stuart mill
+526	c	478	Anne of the Island	L. M. Montgomery	anne of the island l m montgomery
+527	m	266	Ghost Stories of an Antiquary	M. R. James	ghost stories of an antiquary m r james
+528	w	1486	Expositions of Holy Scripture	Alexander Maclaren	expositions of holy scripture alexander maclaren
+529	w	340	Essays — Second Series	Ralph Waldo Emerson	essays second series ralph waldo emerson
+530	a	3624	The Journals of Lewis and Clark, 1804-1806	Meriwether Lewis	the journals of lewis and clark 1804 1806 meriwether
+531	p	1206	The Book of the Courtier	Baldassarre Castiglione	the book of courtier baldassarre castiglione
+532	s	187	The People of the Black Circle	Robert E. Howard	the people of black circle robert e howard
+533	f	318	Gulliver's Travels into Several Remote Regions of the World	Jonathan Swift	gullivers travels into several remote regions of the world jonathan swift gulliver s
+534	n	1199	Villette	Charlotte Brontë	villette charlotte bronte
+535	p	70	Stray Birds	Rabindranath Tagore	stray birds rabindranath tagore
+536	w	335	Bookbinding, and the Care of Books	Douglas Cockerell	bookbinding and the care of books douglas cockerell
+537	p	220	Beowulf	Francis Barton Gummere	beowulf francis barton gummere
+538	w	987	A General Introduction to Psychoanalysis	Sigmund Freud	a general introduction to psychoanalysis sigmund freud
+539	f	1311	The Fairy Mythology	Thomas Keightley	the fairy mythology thomas keightley
+540	n	403	Beasts and Super-Beasts	Saki	beasts and super saki
+541	w	260	The Illustrated Key to the Tarot	Arthur Edward Waite	the illustrated key to tarot arthur edward waite
+542	s	74	Shadows in the Moonlight	Robert E. Howard	shadows in the moonlight robert e howard
+543	p	238	Much Ado about Nothing	William Shakespeare	much ado about nothing william shakespeare
+544	w	172	Daemonologie.	King of England James I	daemonologie king of england james i
+545	w	1687	Principles of Political Economy	John Stuart Mill	principles of political economy john stuart mill
+546	w	211	Bushido, the Soul of Japan	Inazo Nitobe	bushido the soul of japan inazo nitobe
+547	n	250	The Red Record	Ida B. Wells-Barnett	the red record ida b wells barnett
+548	s	74	Shadows in Zamboula	Robert E. Howard	shadows in zamboula robert e howard
+550	a	805	The Frontier in American History	Frederick Jackson Turner	the frontier in american history frederick jackson turner
+551	w	303	The Germany and the Agricola of Tacitus	Cornelius Tacitus	the germany and agricola of tacitus cornelius
+552	w	181	The Athenian Constitution	Aristotle	the athenian constitution aristotle
+553	w	138	Meno	Plato	meno plato
+554	n	788	The House of Mirth	Edith Wharton	the house of mirth edith wharton
+555	w	399	Theaetetus	Plato	theaetetus plato
+556	w	360	The crowd	Gustave Le Bon	the crowd gustave le bon
+557	n	924	Henrietta Temple	Benjamin Disraeli	henrietta temple benjamin disraeli
+558	w	863	Self Help	Samuel Smiles	self help samuel smiles
+559	w	363	Society as I Have Found It	Ward McAllister	society as i have found it ward mcallister
+560	a	591	A Journal of the First Voyage of Vasco Da Gama 1497-1499	Alvaro Velho	a journal of the first voyage vasco da gama 1497 1499 alvaro velho
+561	p	360	Poems, with The Ballad of Reading Gaol	Oscar Wilde	poems with the ballad of reading gaol oscar wilde
+562	f	607	The Mabinogion	Charlotte Schreiber	the mabinogion charlotte schreiber
+563	w	501	The Advancement of Learning	Francis Bacon	the advancement of learning francis bacon
+564	n	636	Wanderfoot (The Dream Ship)	Cynthia Stockley	wanderfoot the dream ship cynthia stockley
+565	w	363	The Canterbury Puzzles, and Other Curious Problems	Henry Ernest Dudeney	the canterbury puzzles and other curious problems henry ernest dudeney
+566	w	869	Apologia Pro Vita Sua	John Henry Newman	apologia pro vita sua john henry newman
+567	n	2015	Our Mutual Friend	Charles Dickens	our mutual friend charles dickens
+568	f	2225	Heimskringla	Snorri Sturluson	heimskringla snorri sturluson
+569	p	1108	Kalevala	Elias Lönnrot	kalevala elias lonnrot
+570	p	3598	The Works of Edgar Allan Poe, The Raven Edition	Edgar Allan Poe	the works of edgar allan poe raven edition
+572	n	1026	Tancred	Benjamin Disraeli	tancred benjamin disraeli
+573	f	522	The House of the Wolfings	William Morris	the house of wolfings william morris
+574	c	643	Adventures of a Young Naturalist	Lucien Biart	adventures of a young naturalist lucien biart
+575	p	4252	The Poems of Felicia Hemans	Mrs. Hemans	the poems of felicia hemans mrs
+576	n	513	Children of the Tenements	Jacob A. Riis	children of the tenements jacob a riis
+577	w	1110	Origin of Cultivated Plants	Alphonse de Candolle	origin of cultivated plants alphonse de candolle
+578	f	203	Undine	Friedrich Heinrich Karl La Motte-Fouqué	undine friedrich heinrich karl la motte fouque
+580	w	452	Essays of Schopenhauer	Arthur Schopenhauer	essays of schopenhauer arthur
+581	n	343	The Mantle, and Other Stories	Nikolai Vasilevich Gogol	the mantle and other stories nikolai vasilevich gogol
+582	w	137	Thought-Forms	Annie Besant	thought forms annie besant
+583	w	227	Dialogues Concerning Natural Religion	David Hume	dialogues concerning natural religion david hume
+584	w	528	What Is Art?	Leo Tolstoy	what is art leo tolstoy
+585	m	870	The Girl Philippa	Robert W. Chambers	the girl philippa robert w chambers
+587	p	792	The Odyssey of Homer	Homer	the odyssey of homer
+588	w	552	Human Nature and Conduct	John Dewey	human nature and conduct john dewey
+589	m	561	The Green Mummy	Fergus Hume	the green mummy fergus hume
+590	w	281	Notes on Nursing	Florence Nightingale	notes on nursing florence nightingale
+591	w	457	Devotions Upon Emergent Occasions	John Donne	devotions upon emergent occasions john donne
+592	w	176	Scenes in the Life of Harriet Tubman	Sarah H. Bradford	scenes in the life of harriet tubman sarah h bradford
+594	w	242	Laughter	Henri Bergson	laughter henri bergson
+595	p	137	Lady Windermere's Fan	Oscar Wilde	lady windermeres fan oscar wilde windermere s
+597	c	881	Twice-told tales	Nathaniel Hawthorne	twice told tales nathaniel hawthorne
+598	w	81	Camp Cookery. How to Live in Camp	Maria Parloa	camp cookery how to live in maria parloa
+599	w	160	A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind	Jean-Jacques Rousseau	a discourse upon the origin and foundation of inequality among mankind jean jacques rousseau
+600	w	906	Creative Evolution	Henri Bergson	creative evolution henri bergson
+601	w	307	Kant's Prolegomena to Any Future Metaphysics	Immanuel Kant	kants prolegomena to any future metaphysics immanuel kant s
+602	p	234	Julius Caesar	William Shakespeare	julius caesar william shakespeare
+603	f	1163	The Book of the Sword	Richard Francis Burton	the book of sword richard francis burton
+604	w	1086	Impressions of South Africa	James Bryce Bryce	impressions of south africa james bryce
+605	w	345	Tremendous Trifles	G. K. Chesterton	tremendous trifles g k chesterton
+606	w	764	The Common Law	Oliver Wendell Holmes	the common law oliver wendell holmes
+607	w	340	An Essay on the Principle of Population	T. R. Malthus	an essay on the principle of population t r malthus
+608	c	493	How it Works	Archibald Williams	how it works archibald williams
+609	n	857	The Man Who Did the Right Thing	Harry Johnston	the man who did right thing harry johnston
+611	w	454	The Economic Consequences of the Peace	John Maynard Keynes	the economic consequences of peace john maynard keynes
+612	p	342	Spoon River Anthology	Edgar Lee Masters	spoon river anthology edgar lee masters
+613	n	135	Daisy Miller	Henry James	daisy miller henry james
+614	w	768	Bacon's Essays, and Wisdom of the Ancients	Francis Bacon	bacons essays and wisdom of the ancients francis bacon s
+615	p	579	The Aeneid of Virgil	Virgil	the aeneid of virgil
+616	w	315	An Enquiry Concerning the Principles of Morals	David Hume	an enquiry concerning the principles of morals david hume
+617	w	237	Random Reminiscences of Men and Events	John D. Rockefeller	random reminiscences of men and events john d rockefeller
+618	w	1152	The Campaign of 1776 Around New York and Brooklyn	Henry Phelps Johnston	the campaign of 1776 around new york and brooklyn henry phelps johnston
+619	f	3343	The Wandering Jew — Complete	Eugène Sue	the wandering jew complete eugene sue
+620	n	1321	The Old Curiosity Shop	Charles Dickens	the old curiosity shop charles dickens
+621	w	460	L. Annaeus Seneca on Benefits	Lucius Annaeus Seneca	l annaeus seneca on benefits lucius
+622	n	964	One Hundred Merrie And Delightsome Stories	Robert B. Douglas	one hundred merrie and delightsome stories robert b douglas
+623	w	694	Goethe's Theory of Colours	Johann Wolfgang von Goethe	goethes theory of colours johann wolfgang von goethe s
+624	n	422	The Open Boat and Other Stories	Stephen Crane	the open boat and other stories stephen crane
+625	w	894	Louisa May Alcott	Louisa May Alcott	louisa may alcott
+626	w	261	In Praise of Folly	Desiderius Erasmus	in praise of folly desiderius erasmus
+627	a	1090	The Exploring Expedition to the Rocky Mountains, Oregon and California	John Charles Frémont	the exploring expedition to rocky mountains oregon and california john charles fremont
+628	m	918	Lady Audley's Secret	M. E. Braddon	lady audleys secret m e braddon audley s
+629	w	1368	Laws	Plato	laws plato
+630	f	296	Grimm's Fairy Stories	Jacob Grimm	grimms fairy stories jacob grimm s
+631	p	501	The Complete Poetical Works of Edgar Allan Poe	Edgar Allan Poe	the complete poetical works of edgar allan poe
+632	w	1097	Bradford's History of 'Plimoth Plantation'	William Bradford	bradfords history of plimoth plantation william bradford s
+633	c	278	Electricity for Boys	James Slough Zerbe	electricity for boys james slough zerbe
+634	w	204	The Comic English Grammar	Percival Leigh	the comic english grammar percival leigh
+635	p	3366	The Complete Poetical Works of Percy Bysshe Shelley — Complete	Percy Bysshe Shelley	the complete poetical works of percy bysshe shelley
+636	f	209	American Indian Stories	Zitkala-Sa	american indian stories zitkala sa
+637	n	464	The Wife, and Other Stories	Anton Pavlovich Chekhov	the wife and other stories anton pavlovich chekhov
+638	w	556	Timaeus	Plato	timaeus plato
+639	n	646	The House of the Seven Gables	Nathaniel Hawthorne	the house of seven gables nathaniel hawthorne
+641	n	496	Erewhon	Samuel Butler	erewhon samuel butler
+642	w	762	Autobiography of Andrew Carnegie	Andrew Carnegie	autobiography of andrew carnegie
+643	c	55	McGuffey's First Eclectic Reader, Revised Edition	William Holmes McGuffey	mcguffeys first eclectic reader revised edition william holmes mcguffey s
+644	p	211	An Enemy of the People	Henrik Ibsen	an enemy of the people henrik ibsen
+645	p	1131	The poetic Edda	Henry Adams Bellows	the poetic edda henry adams bellows
+646	n	354	The Trimmed Lamp, and Other Stories of the Four Million	O. Henry	the trimmed lamp and other stories of four million o henry
+647	p	55	The Epic of Gilgamish	Stephen Langdon	the epic of gilgamish stephen langdon
+648	w	1320	The Foundations of Science	Henri Poincaré	the foundations of science henri poincare
+649	n	1034	The Tenant of Wildfell Hall	Anne Brontë	the tenant of wildfell hall anne bronte
+650	p	438	The Rape of the Lock, and Other Poems	Alexander Pope	the rape of lock and other poems alexander pope
+651	w	189	A Brief Account of the Destruction of the Indies	Bartolomé de las Casas	a brief account of the destruction indies bartolome de las casas
+652	w	361	Orthodoxy	G. K. Chesterton	orthodoxy g k chesterton
+653	w	452	Autobiography	John Stuart Mill	autobiography john stuart mill
+654	n	970	A Tramp Abroad	Mark Twain	a tramp abroad mark twain
+655	p	96	A Shropshire Lad	A. E. Housman	a shropshire lad e housman
+656	w	493	The Institutes of Justinian	John Baron Moyle	the institutes of justinian john baron moyle
+657	p	141	Salomé	Oscar Wilde	salome oscar wilde
+658	p	275	The Song of Hiawatha	Henry Wadsworth Longfellow	the song of hiawatha henry wadsworth longfellow
+659	a	490	My Ántonia	Willa Cather	my antonia willa cather
+660	p	485	The Alchemist	Ben Jonson	the alchemist ben jonson
+661	p	407	Browning's Shorter Poems	Robert Browning	brownings shorter poems robert browning s
+662	w	864	The History of Yiddish Literature in the Nineteenth Century	Leo Wiener	the history of yiddish literature in nineteenth century leo wiener
+663	p	965	The Metamorphoses of Ovid, Books VIII-XV	Ovid	the metamorphoses of ovid books viii xv
+664	w	852	A Treatise on Domestic Economy	Catharine Esther Beecher	a treatise on domestic economy catharine esther beecher
+665	p	1099	Shakespearean Tragedy	A. C. Bradley	shakespearean tragedy a c bradley
+667	p	541	Poems	Ralph Waldo Emerson	poems ralph waldo emerson
+668	w	170	The Upanishads	Swami Paramananda	the upanishads swami paramananda
+669	w	204	An Account of Egypt	Herodotus	an account of egypt herodotus
+670	p	844	The Early Poems of Alfred Lord Tennyson	Alfred Tennyson Tennyson	the early poems of alfred lord tennyson
+671	f	720	Myths and Legends of China	E. T. C. Werner	myths and legends of china e t c werner
+672	f	4164	Varney the Vampyre	Thomas Peckett Prest	varney the vampyre thomas peckett prest
+674	n	330	The Tragedy of Pudd'nhead Wilson	Mark Twain	the tragedy of puddnhead wilson mark twain pudd nhead
+675	w	1096	Alcohol	Martha Meir Allen	alcohol martha meir allen
+676	p	259	An Old Babylonian Version of the Gilgamesh Epic	Morris Jastrow	an old babylonian version of the gilgamesh epic morris jastrow
+677	w	477	The Seven Lamps of Architecture	John Ruskin	the seven lamps of architecture john ruskin
+678	w	71	Walking	Henry David Thoreau	walking henry david thoreau
+679	c	584	The Pilgrim's Progress by John Bunyan Every Child Can Read	John Bunyan	the pilgrims progress by john bunyan every child can read pilgrim s
+680	p	234	The Angel in the House	Coventry Patmore	the angel in house coventry patmore
+681	c	9	The Tale of Benjamin Bunny	Beatrix Potter	the tale of benjamin bunny beatrix potter
+682	w	1071	Latin for Beginners	Benjamin L. D'Ooge	latin for beginners benjamin l dooge d ooge
+683	s	986	The Country of the Blind, and Other Stories	H. G. Wells	the country of blind and other stories h g wells
+684	p	3047	The Complete Poetical Works of Henry Wadsworth Longfellow	Henry Wadsworth Longfellow	the complete poetical works of henry wadsworth longfellow
+685	n	1225	Pamela, or Virtue Rewarded	Samuel Richardson	pamela or virtue rewarded samuel richardson
+686	p	217	The Merchant of Venice	William Shakespeare	the merchant of venice william shakespeare
+688	f	1686	Demonology and Devil-lore	Moncure Daniel Conway	demonology and devil lore moncure daniel conway
+689	f	30	Beauty and the Beast	Jeanne-Marie Leprince de Beaumont	beauty and the beast jeanne marie leprince de beaumont
+690	s	1055	The Last Man	Mary Wollstonecraft Shelley	the last man mary wollstonecraft shelley
+691	p	105	Uncle Vanya	Anton Pavlovich Chekhov	uncle vanya anton pavlovich chekhov
+692	w	1294	Theodore Roosevelt	Theodore Roosevelt	theodore roosevelt
+693	w	611	Human Foods and Their Nutritive Value	Harry Snyder	human foods and their nutritive value harry snyder
+694	w	170	Treatises on Friendship and Old Age	Marcus Tullius Cicero	treatises on friendship and old age marcus tullius cicero
+695	p	118	Tender Buttons	Gertrude Stein	tender buttons gertrude stein
+696	w	847	Minor Dialogues, Together With the Dialogue on Clemency	Lucius Annaeus Seneca	minor dialogues together with the dialogue on clemency lucius annaeus seneca
+698	n	2041	Little Dorrit	Charles Dickens	little dorrit charles dickens
+699	n	166	The History of Mary Prince, a West Indian Slave	Mary Prince	the history of mary prince a west indian slave
+700	w	431	The Elements of Drawing, in Three Letters to Beginners	John Ruskin	the elements of drawing in three letters to beginners john ruskin
+701	w	900	Micrographia	Robert Hooke	micrographia robert hooke
+702	f	88	New Atlantis	Francis Bacon	new atlantis francis bacon
+703	w	641	Seneca's Morals of a Happy Life, Benefits, Anger and Clemency	Lucius Annaeus Seneca	senecas morals of a happy life benefits anger and clemency lucius annaeus seneca s
+704	w	1038	Plutarch's Morals	Plutarch	plutarchs morals plutarch s
+705	w	101	The Indolence of the Filipino	José Rizal	the indolence of filipino jose rizal
+706	p	702	Poems	Victor Hugo	poems victor hugo
+707	w	743	The Condition of the Working-Class in England in 1844	Friedrich Engels	the condition of working class in england 1844 friedrich engels
+709	w	1654	The Roman Assemblies from Their Origin to the End of the Republic	George Willis Botsford	the roman assemblies from their origin to end of republic george willis botsford
+710	f	791	Hero-Myths & Legends of the British Race	M. I. Ebbutt	hero myths legends of the british race m i ebbutt
+711	w	1600	The Boston Cooking-school Cook Book	Fannie Merritt Farmer	the boston cooking school cook book fannie merritt farmer
+712	m	3751	Celebrated Crimes (Complete)	Alexandre Dumas	celebrated crimes complete alexandre dumas
+713	w	371	What's Wrong with the World	G. K. Chesterton	whats wrong with the world g k chesterton what s
+714	n	812	The English spy	C. M. Westmacott	the english spy c m westmacott
+715	n	1208	The Red and the Black	Stendhal	the red and black stendhal
+716	n	493	Short Stories	Fyodor Dostoyevsky	short stories fyodor dostoyevsky
+717	w	1337	The Rise of the Mediaeval Church	Alexander Clarence Flick	the rise of mediaeval church alexander clarence flick
+718	c	9	The Tale of Jemima Puddle-Duck	Beatrix Potter	the tale of jemima puddle duck beatrix potter
+719	a	954	Two Years Before the Mast	Richard Henry Dana	two years before the mast richard henry dana
+720	w	1284	The Koran (Al-Qur'an)	J. M. Rodwell	the koran al quran j m rodwell qur an
+721	n	830	The Voyage Out	Virginia Woolf	the voyage out virginia woolf
+723	p	335	The Vision of Hell.	Dante Alighieri	the vision of hell dante alighieri
+724	p	179	A Defence of Poetry and Other Essays	Percy Bysshe Shelley	a defence of poetry and other essays percy bysshe shelley
+725	f	1621	Modern Greek Folklore and Ancient Greek Religion	J. C. Lawson	modern greek folklore and ancient religion j c lawson
+726	f	323	Dracula's Guest	Bram Stoker	draculas guest bram stoker dracula s
+727	n	841	Martin Eden	Jack London	martin eden jack london
+728	s	503	A Journey into the Interior of the Earth	Jules Verne	a journey into the interior of earth jules verne
+729	p	426	Man and Superman	Bernard Shaw	man and superman bernard shaw
+730	f	809	The Sketch-Book of Geoffrey Crayon	Washington Irving	the sketch book of geoffrey crayon washington irving
+731	w	1220	The Roman Festivals of the Period of the Republic	W. Warde Fowler	the roman festivals of period republic w warde fowler
+732	w	222	A Treatise Concerning the Principles of Human Knowledge	George Berkeley	a treatise concerning the principles of human knowledge george berkeley
+733	w	1233	The Memoirs of Admiral Lord Beresford	Charles William De la Poer Beresford Beresford	the memoirs of admiral lord beresford charles william de la poer
+734	w	717	The Theory of Moral Sentiments	Adam Smith	the theory of moral sentiments adam smith
+735	w	1153	Vegetable Teratology	Maxwell T. Masters	vegetable teratology maxwell t masters
+736	c	570	A Little Girl of Long Ago	Amanda M. Douglas	a little girl of long ago amanda m douglas
+737	w	47	The Love Letters of Henry VIII to Anne Boleyn	King of England Henry VIII	the love letters of henry viii to anne boleyn king england
+738	f	150	The Romance of Tristan and Iseult	Joseph Bédier	the romance of tristan and iseult joseph bedier
+739	w	40	Ion	Plato	ion plato
+740	p	195	The Way of the World	William Congreve	the way of world william congreve
+741	w	1028	In the Forbidden Land	Arnold Henry Savage Landor	in the forbidden land arnold henry savage landor
+742	p	317	King Lear	William Shakespeare	king lear william shakespeare
+743	w	508	On Heroes, Hero-Worship, and the Heroic in History	Thomas Carlyle	on heroes hero worship and the heroic in history thomas carlyle
+744	w	706	Letters of Anton Chekhov to His Family and Friends	Anton Pavlovich Chekhov	letters of anton chekhov to his family and friends pavlovich
+745	w	654	Some Principles of Maritime Strategy	Julian Stafford Corbett	some principles of maritime strategy julian stafford corbett
+746	w	527	A History of the Philippines	David P. Barrows	a history of the philippines david p barrows
+747	p	291	The Book of Ballads	Theodore Martin	the book of ballads theodore martin
+748	n	633	Lucy Maud Montgomery Short Stories, 1909 to 1922	L. M. Montgomery	lucy maud montgomery short stories 1909 to 1922 l m
+750	w	1446	The Survey of London	John Stow	the survey of london john stow
+751	n	720	A Journal of the Plague Year	Daniel Defoe	a journal of the plague year daniel defoe
+752	w	862	A Short History of the World	H. G. Wells	a short history of the world h g wells
+753	c	11	The Tale of Squirrel Nutkin	Beatrix Potter	the tale of squirrel nutkin beatrix potter
+754	n	906	Jude the Obscure	Thomas Hardy	jude the obscure thomas hardy
+755	n	740	This Side of Paradise	F. Scott Fitzgerald	this side of paradise f scott fitzgerald
+757	p	163	The New Life (La Vita Nuova)	Dante Alighieri	the new life la vita nuova dante alighieri
+758	w	681	The Expression of the Emotions in Man and Animals	Charles Darwin	the expression of emotions in man and animals charles darwin
+760	f	6	The Story of the Three Little Pigs	L. Leslie Brooke	the story of three little pigs l leslie brooke
+761	n	162	The Life of Lazarillo de Tormes	Anonymous	the life of lazarillo de tormes anonymous
+762	p	614	The Elder Eddas of Saemund Sigfusson	Sæmundur fróði	the elder eddas of saemund sigfusson saemundur froi
+763	w	1400	The Evolution of Man	Ernst Haeckel	the evolution of man ernst haeckel
+764	f	845	The Ancient Irish Epic Tale Táin Bó Cúalnge	Joseph Dunn	the ancient irish epic tale tain bo cualnge joseph dunn
+765	n	114	Monday or Tuesday	Virginia Woolf	monday or tuesday virginia woolf
+766	w	925	Letters of John Keats to His Family and Friends	John Keats	letters of john keats to his family and friends
+767	w	975	Memoirs of the Court of Marie Antoinette, Queen of France, Complete	Mme. Campan	memoirs of the court marie antoinette queen france complete mme campan
+768	f	1624	Cornish Characters and Strange Events	S. Baring-Gould	cornish characters and strange events s baring gould
+769	w	567	The Anglo-Saxon Chronicle	J. Ingram	the anglo saxon chronicle j ingram
+770	w	342	Thoughts of Marcus Aurelius	Emperor of Rome Marcus Aurelius	thoughts of marcus aurelius emperor rome
+771	w	885	The Accomplisht Cook	Robert May	the accomplisht cook robert may
+772	w	169	Protagoras	Plato	protagoras plato
+774	a	475	Oh, You Tex!	William MacLeod Raine	oh you tex william macleod raine
+776	w	1396	Ancient States and Empires	John Lord	ancient states and empires john lord
+777	w	309	Your Mind and How to Use It	William Walker Atkinson	your mind and how to use it william walker atkinson
+779	f	539	The Legends of King Arthur and His Knights	James Knowles	the legends of king arthur and his knights james knowles
+780	p	316	Othello	William Shakespeare	othello william shakespeare
+781	p	658	Poems	Christina Georgina Rossetti	poems christina georgina rossetti
+782	c	775	Scouting for Boys	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell	scouting for boys robert stephenson smyth baden powell of gilwell
+783	w	450	The Memorabilia	Xenophon	the memorabilia xenophon
+784	n	813	The Beautiful and Damned	F. Scott Fitzgerald	the beautiful and damned f scott fitzgerald
+785	w	472	Lombard Street	Walter Bagehot	lombard street walter bagehot
+786	n	242	The Mysterious Stranger, and Other Stories	Mark Twain	the mysterious stranger and other stories mark twain
+787	w	920	History of the Philippine Islands	Antonio de Morga	history of the philippine islands antonio de morga
+788	w	1174	The History of Magic	Éliphas Lévi	the history of magic eliphas levi
+789	w	962	The Art of War	Antoine Henri Jomini	the art of war antoine henri jomini
+790	n	1008	Sons and Lovers	D. H. Lawrence	sons and lovers d h lawrence
+791	p	76	An Essay on Criticism	Alexander Pope	an essay on criticism alexander pope
+792	p	10	The Raven	Edgar Allan Poe	the raven edgar allan poe
+793	n	519	Fathers and Sons	Ivan Sergeevich Turgenev	fathers and sons ivan sergeevich turgenev
+794	p	207	An Ideal Husband	Oscar Wilde	an ideal husband oscar wilde
+795	w	377	Heretics	G. K. Chesterton	heretics g k chesterton
+796	w	766	Experiences of a Dug-out, 1914-1918	C. E. Callwell	experiences of a dug out 1914 1918 c e callwell
+797	w	304	Garden Cities of To-Morrow	Ebenezer Howard	garden cities of to morrow ebenezer howard
+798	w	816	The Faith of Our Fathers	James Gibbons	the faith of our fathers james gibbons
+799	p	286	Nonsense Books	Edward Lear	nonsense books edward lear
+800	w	507	The Wonders of the Invisible World	Cotton Mather	the wonders of invisible world cotton mather
+801	w	374	My First Summer in the Sierra	John Muir	my first summer in the sierra john muir
+802	w	304	Apology, Crito, and Phaedo of Socrates	Plato	apology crito and phaedo of socrates plato
+803	w	320	Hopes and Fears for Art	William Morris	hopes and fears for art william morris
+804	w	413	Lineage, Life and Labors of José Rizal, Philippine Patriot	Austin Craig	lineage life and labors of jose rizal philippine patriot austin craig
+805	n	414	Winesburg, Ohio	Sherwood Anderson	winesburg ohio sherwood anderson
+806	a	332	O Pioneers!	Willa Cather	o pioneers willa cather
+807	f	550	Grimm's Fairy Tales	Jacob Grimm	grimms fairy tales jacob grimm s
+808	w	231	Maxims and Reflections	Johann Wolfgang von Goethe	maxims and reflections johann wolfgang von goethe
+809	w	570	Modern Women and What Is Said of Them	E. Lynn Linton	modern women and what is said of them e lynn linton
+810	w	297	Line and Form (1900)	Walter Crane	line and form 1900 walter crane
+811	n	1227	Adam Bede	George Eliot	adam bede george eliot
+812	n	366	The Gambler	Fyodor Dostoyevsky	the gambler fyodor dostoyevsky
+813	n	23	The Red Room	H. G. Wells	the red room h g wells
+814	c	645	At Aboukir and Acre	G. A. Henty	at aboukir and acre g a henty
+815	p	29	Cautionary Tales for Children	Hilaire Belloc	cautionary tales for children hilaire belloc
+817	w	960	The Idea of a University Defined and Illustrated	John Henry Newman	the idea of a university defined and illustrated john henry newman
+818	w	444	Leibniz's New Essays Concerning the Human Understanding	John Dewey	leibnizs new essays concerning the human understanding john dewey leibniz s
+820	m	664	The Riddle of the Sands	Erskine Childers	the riddle of sands erskine childers
+821	w	732	Elements of Chemistry,	Antoine Laurent Lavoisier	elements of chemistry antoine laurent lavoisier
+822	w	1018	Psychology	William James	psychology william james
+823	w	724	Pagan and Christian Rome	Rodolfo Amedeo Lanciani	pagan and christian rome rodolfo amedeo lanciani
+824	w	1480	St. Paul's Epistles to the Colossians and Philemon	J. B. Lightfoot	st pauls epistles to the colossians and philemon j b lightfoot paul s
+825	n	2165	Dombey and Son	Charles Dickens	dombey and son charles dickens
+826	w	566	Mark Twain's Speeches	Mark Twain	mark twains speeches twain s
+827	p	134	Poems on Various Subjects, Religious and Moral	Phillis Wheatley	poems on various subjects religious and moral phillis wheatley
+828	w	1333	Plymouth Memories of an Octogenarian	William T. Davis	plymouth memories of an octogenarian william t davis
+829	n	1000	Sister Carrie	Theodore Dreiser	sister carrie theodore dreiser
+830	w	38	Crito	Plato	crito plato
+831	w	219	Treatise on Light	Christiaan Huygens	treatise on light christiaan huygens
+832	w	179	The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms.	Friedrich Wilhelm Nietzsche	the case of wagner nietzsche contra and selected aphorisms friedrich wilhelm
+833	p	359	Beautiful Stories from Shakespeare	E. Nesbit	beautiful stories from shakespeare e nesbit
+834	w	407	Charles Carleton Coffin	William Elliot Griffis	charles carleton coffin william elliot griffis
+835	p	415	Goblin Market, The Prince's Progress, and Other Poems	Christina Georgina Rossetti	goblin market the princes progress and other poems christina georgina rossetti prince s
+836	n	36	Eve's Diary, Complete	Mark Twain	eves diary complete mark twain eve s
+837	n	1102	Hung Lou Meng, Or, the Dream of the Red Chamber, a Chinese Novel, Book I	Xueqin Cao	hung lou meng or the dream of red chamber a chinese novel book i xueqin cao
+838	p	248	The Jew of Malta	Christopher Marlowe	the jew of malta christopher marlowe
+839	p	54	The Hunting of the Snark	Lewis Carroll	the hunting of snark lewis carroll
+840	n	496	The Letters of Jane Austen	Jane Austen	the letters of jane austen
+841	c	6	The Tale of Tom Kitten	Beatrix Potter	the tale of tom kitten beatrix potter
+842	w	643	Policing the Plains	R. G. MacBeth	policing the plains r g macbeth
+843	p	709	Idylls of the King	Alfred Tennyson Tennyson	idylls of the king alfred tennyson
+844	f	605	Humorous Ghost Stories	Dorothy Scarborough	humorous ghost stories dorothy scarborough
+845	m	391	In Jeopardy	Van Tassel Sutphen	in jeopardy van tassel sutphen
+846	f	777	Anecdotes of Dogs	Edward Jesse	anecdotes of dogs edward jesse
+847	n	776	In Connection with the De Willoughby Claim	Frances Hodgson Burnett	in connection with the de willoughby claim frances hodgson burnett
+848	c	491	Anne's House of Dreams	L. M. Montgomery	annes house of dreams l m montgomery anne s
+849	f	1556	Malay Magic	Walter William Skeat	malay magic walter william skeat
+850	w	1152	Sketches of Successful New Hampshire Men	Various	sketches of successful new hampshire men various
+851	n	730	The Mayor of Casterbridge	Thomas Hardy	the mayor of casterbridge thomas hardy
+852	n	515	The San Rosario Ranch	Maud Howe Elliott	the san rosario ranch maud howe elliott
+853	c	364	The Children of Wilton Chase	L. T. Meade	the children of wilton chase l t meade
+855	n	454	Infatuation	Lloyd Osbourne	infatuation lloyd osbourne
+856	w	242	The Apostolic Tradition of Hippolytus	Antipope Hippolytus	the apostolic tradition of hippolytus antipope
+857	w	1330	Views of Nature	Alexander von Humboldt	views of nature alexander von humboldt
+858	f	198	Fifty Famous Stories Retold	James Baldwin	fifty famous stories retold james baldwin
+859	m	398	The Empty House and Other Ghost Stories	Algernon Blackwood	the empty house and other ghost stories algernon blackwood
+860	p	470	Volpone	Ben Jonson	volpone ben jonson
+861	w	466	Esoteric Christianity, or The Lesser Mysteries	Annie Besant	esoteric christianity or the lesser mysteries annie besant
+862	w	864	Aesthetical Essays of Friedrich Schiller	Friedrich Schiller	aesthetical essays of friedrich schiller
+863	f	77	The Book of the Dead	E. A. Wallis Budge	the book of dead e a wallis budge
+864	m	126	Three Ghost Stories	Charles Dickens	three ghost stories charles dickens
+865	w	691	Woman in the Nineteenth Century	Margaret Fuller	woman in the nineteenth century margaret fuller
+866	f	443	Hypnerotomachia	Francesco Colonna	hypnerotomachia francesco colonna
+867	w	1247	Personal Memoirs of P. H. Sheridan, General, United States Army — Complete	Philip Henry Sheridan	personal memoirs of p h sheridan general united states army complete philip henry
+868	w	1190	Andersonville	John McElroy	andersonville john mcelroy
+869	w	1573	Pushing to the Front	Orison Swett Marden	pushing to the front orison swett marden
+870	f	429	The Story of the Volsungs (Volsunga Saga)	Eiríkr Magnússon	the story of volsungs volsunga saga eirikr magnusson
+871	f	349	The Napoleon of Notting Hill	G. K. Chesterton	the napoleon of notting hill g k chesterton
+872	w	398	The Conduct of Life	Ralph Waldo Emerson	the conduct of life ralph waldo emerson
+874	w	161	Dr. Montessori's Own Handbook	Maria Montessori	dr montessoris own handbook maria montessori s
+875	w	235	Against Apion	Flavius Josephus	against apion flavius josephus
+876	f	568	King Arthur and the Knights of the Round Table	Thomas Malory	king arthur and the knights of round table thomas malory
+877	w	924	Table Talk	William Hazlitt	table talk william hazlitt
+878	p	343	Intentions	Oscar Wilde	intentions oscar wilde
+879	w	638	The Complete Golfer	Harry Vardon	the complete golfer harry vardon
+880	a	1351	Captain Cook's Journal During His First Voyage Round the World	James Cook	captain cooks journal during his first voyage round the world james cook s
+881	a	99	The Secret Sharer	Joseph Conrad	the secret sharer joseph conrad
+882	w	464	A Treatise on Painting	da Vinci Leonardo	a treatise on painting da vinci leonardo
+883	w	646	A Wanderer in Venice	E. V. Lucas	a wanderer in venice e v lucas
+884	p	840	Tales and Novels of J. de La Fontaine — Complete	Jean de La Fontaine	tales and novels of j de la fontaine complete jean
+885	f	328	Hans Andersen's Fairy Tales. First Series	H. C. Andersen	hans andersens fairy tales first series h c andersen s
+886	w	1550	Influences of Geographic Environment	Ellen Churchill Semple	influences of geographic environment ellen churchill semple
+887	n	280	Mathilda	Mary Wollstonecraft Shelley	mathilda mary wollstonecraft shelley
+888	w	772	"The Kingdom of God Is Within You"	Leo Tolstoy	the kingdom of god is within you leo tolstoy
+890	p	228	Ars Amatoria	Ovid	ars amatoria ovid
+891	s	232	Tales of Fantasy and Fact	Brander Matthews	tales of fantasy and fact brander matthews
+892	n	109	The Beast in the Jungle	Henry James	the beast in jungle henry james
+893	w	338	Dream Psychology	Sigmund Freud	dream psychology sigmund freud
+894	w	1400	English Literature	William J. Long	english literature william j long
+895	p	390	An Essay on Man	Alexander Pope	an essay on man alexander pope
+896	w	568	Wealth of the World's Waste Places and Oceania	Jewett C. Gilson	wealth of the worlds waste places and oceania jewett c gilson world s
+897	p	1419	The Odysseys of Homer, Together with the Shorter Poems	Homer	the odysseys of homer together with shorter poems
+898	w	587	What Is Man? and Other Essays	Mark Twain	what is man and other essays mark twain
+899	w	392	Totem and Taboo	Sigmund Freud	totem and taboo sigmund freud
+901	w	1074	Memoirs of the Duchesse de Dino (Afterwards Duchesse de Talleyrand Et de Sagan), 1836-1840	Dorothée Dino	memoirs of the duchesse de dino afterwards talleyrand et sagan 1836 1840 dorothee
+902	w	621	Ancient law	Henry Sumner Maine	ancient law henry sumner maine
+903	w	443	The Wedding Ring	T. De Witt Talmage	the wedding ring t de witt talmage
+904	n	385	Bliss, and Other Stories	Katherine Mansfield	bliss and other stories katherine mansfield
+905	s	104	Jewels of Gwahlur	Robert E. Howard	jewels of gwahlur robert e howard
+906	f	662	The Symbolism of Freemasonry	Albert Gallatin Mackey	the symbolism of freemasonry albert gallatin mackey
+907	c	489	A Little Girl in Old New York	Amanda M. Douglas	a little girl in old new york amanda m douglas
+909	a	518	'Firebrand' Trevison	Charles Alden Seltzer	firebrand trevison charles alden seltzer
+910	n	871	Under the Witches' Moon	Nathan Gallizier	under the witches moon nathan gallizier
+911	w	672	The Book of the National Parks	Robert Sterling Yard	the book of national parks robert sterling yard
+912	w	736	Preventable Diseases	Woods Hutchinson	preventable diseases woods hutchinson
+913	n	16	The Lady, or the Tiger?	Frank R. Stockton	the lady or tiger frank r stockton
+914	n	1360	Shirley	Charlotte Brontë	shirley charlotte bronte
+915	w	1592	Superstition and Force	Henry Charles Lea	superstition and force henry charles lea
+916	n	610	Father Goriot	Honoré de Balzac	father goriot honore de balzac
+917	w	1053	The Inventions, Researches and Writings of Nikola Tesla	Thomas Commerford Martin	the inventions researches and writings of nikola tesla thomas commerford martin
+918	p	264	Endymion	John Keats	endymion john keats
+919	n	635	The Hill of Venus	Nathan Gallizier	the hill of venus nathan gallizier
+920	w	213	The Golden Sayings of Epictetus, with the Hymn of Cleanthes	Epictetus	the golden sayings of epictetus with hymn cleanthes
+921	s	114	Lucian's True History	of Samosata Lucian	lucians true history of samosata lucian s
+923	f	100	Alice's Adventures Under Ground	Lewis Carroll	alices adventures under ground lewis carroll alice s
+925	n	370	Embarrassments	Henry James	embarrassments henry james
+926	c	265	Wood Folk at School	William J. Long	wood folk at school william j long
+927	w	1293	The History of Rome, Books 09 to 26	Livy	the history of rome books 09 to 26 livy
+928	f	248	The Book of Dragons	E. Nesbit	the book of dragons e nesbit
+929	w	184	Composition	Arthur W. Dow	composition arthur w dow
+930	p	326	The Divine Comedy by Dante, Illustrated, Purgatory, Complete	Dante Alighieri	the divine comedy by dante illustrated purgatory complete alighieri
+931	p	163	Ghosts	Henrik Ibsen	ghosts henrik ibsen
+932	n	884	The Return of the Native	Thomas Hardy	the return of native thomas hardy
+933	a	488	The Eagle's Heart	Hamlin Garland	the eagles heart hamlin garland eagle s
+934	w	147	The School and Society	John Dewey	the school and society john dewey
+935	w	1125	The Life of St. Teresa of Jesus, of the Order of Our Lady of Carmel	of Avila Teresa	the life of st teresa jesus order our lady carmel avila
+936	w	1175	The Black Hawk War Including a Review of Black Hawk's Life	Frank Everett Stevens	the black hawk war including a review of hawks life frank everett stevens s
+938	w	215	The Officer's Manual	Emperor of the French Napoleon I	the officers manual emperor of french napoleon i officer s
+939	w	681	The Promised Land	Mary Antin	the promised land mary antin
+940	w	750	History of Education	Levi Seeley	history of education levi seeley
+942	a	1124	The Man in the Iron Mask	Alexandre Dumas	the man in iron mask alexandre dumas
+943	p	153	She Stoops to Conquer	Oliver Goldsmith	she stoops to conquer oliver goldsmith
+944	a	1065	Complete Short Works of George Meredith	George Meredith	complete short works of george meredith
+945	w	1161	The Preaching of Islam	Thomas Walker Arnold	the preaching of islam thomas walker arnold
+946	c	455	Adventures in Many Lands	Various	adventures in many lands various
+947	n	336	Stories from Tagore	Rabindranath Tagore	stories from tagore rabindranath
+948	f	308	Rinkitink in Oz	L. Frank Baum	rinkitink in oz l frank baum
+949	c	384	Hester's Counterpart	Jean K. Baird	hesters counterpart jean k baird hester s
+950	w	842	Mycenæ	Heinrich Schliemann	mycenae heinrich schliemann
+951	c	591	An Old-Fashioned Girl	Louisa May Alcott	an old fashioned girl louisa may alcott
+952	w	643	Recollections of Abraham Lincoln, 1847-1865	Ward Hill Lamon	recollections of abraham lincoln 1847 1865 ward hill lamon
+953	n	261	Rasselas, Prince of Abyssinia	Samuel Johnson	rasselas prince of abyssinia samuel johnson
+954	c	439	Footprints in the Forest	Edward Sylvester Ellis	footprints in the forest edward sylvester ellis
+955	n	589	The Honour of Savelli	S. Levett Yeats	the honour of savelli s levett yeats
+956	n	2761	The Forsyte saga - Complete	John Galsworthy	the forsyte saga complete john galsworthy
+957	c	644	A Little Girl in Old Philadelphia	Amanda M. Douglas	a little girl in old philadelphia amanda m douglas
+958	n	270	Daddy-Long-Legs	Jean Webster	daddy long legs jean webster
+959	n	199	My Contemporaries In Fiction	David Christie Murray	my contemporaries in fiction david christie murray
+960	n	900	Herman Melville, Mariner and Mystic	Raymond M. Weaver	herman melville mariner and mystic raymond m weaver
+961	w	770	Hellenica	Xenophon	hellenica xenophon
+962	w	575	Gathering Jewels	James Knowles	gathering jewels james knowles
+963	n	919	Paul Patoff	F. Marion Crawford	paul patoff f marion crawford
+964	f	822	The Curious Lore of Precious Stones	George Frederick Kunz	the curious lore of precious stones george frederick kunz
+965	c	369	The Story of Young Abraham Lincoln	Wayne Whipple	the story of young abraham lincoln wayne whipple
+966	w	1102	The Bloudy Tenent of Persecution for Cause of Conscience Discussed and Mr. Cotton's Letter Examined and Answered	Roger Williams	the bloudy tenent of persecution for cause conscience discussed and mr cottons letter examined answered roger williams cotton s
+967	w	83	The Soul of Man under Socialism	Oscar Wilde	the soul of man under socialism oscar wilde
+969	n	481	The Red Lily — Complete	Anatole France	the red lily complete anatole france
+970	n	1665	The History of Sir Richard Calmady	Lucas Malet	the history of sir richard calmady lucas malet
+971	f	213	Stories from Hans Andersen	H. C. Andersen	stories from hans andersen h c
+972	p	780	Thomas Davis, Selections from his Prose and Poetry	Thomas Davis	thomas davis selections from his prose and poetry
+973	p	386	Marmion	Walter Scott	marmion walter scott
+974	n	161	Lady Susan	Jane Austen	lady susan jane austen
+975	a	562	Edmond Dantès	Edmund Flagg	edmond dantes edmund flagg
+976	w	293	Letters of Abelard and Heloise	Peter Abelard	letters of abelard and heloise peter
+977	n	281	Maria	Mary Wollstonecraft	maria mary wollstonecraft
+978	m	22	The Damned Thing	Ambrose Bierce	the damned thing ambrose bierce
+979	c	9	The Tale of the Flopsy Bunnies	Beatrix Potter	the tale of flopsy bunnies beatrix potter
+980	w	1117	English Eccentrics and Eccentricities	John Timbs	english eccentrics and eccentricities john timbs
+981	w	263	Colleges in America	John Marshall Barker	colleges in america john marshall barker
+982	n	343	Making People Happy	Thompson Buchanan	making people happy thompson buchanan
+983	n	659	Cyropaedia	Xenophon	cyropaedia xenophon
+984	w	296	Detailed Minutiæ of Soldier Life in the Army of Northern Virginia, 1861-1865	Carlton McCarthy	detailed minutiae of soldier life in the army northern virginia 1861 1865 carlton mccarthy
+985	p	510	Faust	Johann Wolfgang von Goethe	faust johann wolfgang von goethe
+986	p	838	The Fables of La Fontaine	Jean de La Fontaine	the fables of la fontaine jean de
+987	w	1514	Complete Prose Works	Walt Whitman	complete prose works walt whitman
+988	w	1011	Commentaries on the Laws of England, Book the First	William Blackstone	commentaries on the laws of england book first william blackstone
+989	w	104	Manifesto of the Communist Party	Karl Marx	manifesto of the communist party karl marx
+990	c	816	The Story of Mankind	Hendrik Willem Van Loon	the story of mankind hendrik willem van loon
+991	a	425	The Narrative of Arthur Gordon Pym of Nantucket	Edgar Allan Poe	the narrative of arthur gordon pym nantucket edgar allan poe
+992	f	437	River Legends	Edward Hugessen Knatchbull-Hugessen Brabourne	river legends edward hugessen knatchbull brabourne
+993	w	939	The Logic of Hegel	Georg Wilhelm Friedrich Hegel	the logic of hegel georg wilhelm friedrich
+995	p	442	Pamphlets and Parodies on Political Subjects	William Hone	pamphlets and parodies on political subjects william hone
+996	f	459	News from Nowhere	William Morris	news from nowhere william morris
+997	w	164	Nationalism	Rabindranath Tagore	nationalism rabindranath tagore
+998	c	345	Little Lord Fauntleroy	Frances Hodgson Burnett	little lord fauntleroy frances hodgson burnett
+999	f	698	Myths of the Norsemen	H. A. Guerber	myths of the norsemen h a guerber
+1000	n	850	Aurelian	William Ware	aurelian william ware
+1001	w	1547	A Popular History of Astronomy During the Nineteenth Century	Agnes M. Clerke	a popular history of astronomy during the nineteenth century agnes m clerke
+1002	f	595	Pele and Hiiaka	Nathaniel Bright Emerson	pele and hiiaka nathaniel bright emerson
+1003	a	633	Riders of the Purple Sage	Zane Grey	riders of the purple sage zane grey
+1004	p	213	Arms and the Man	Bernard Shaw	arms and the man bernard shaw
+1005	w	358	All Things Considered	G. K. Chesterton	all things considered g k chesterton
+1006	n	378	The Cook's Wedding and Other Stories	Anton Pavlovich Chekhov	the cooks wedding and other stories anton pavlovich chekhov cook s
+1007	p	122	Poems by Emily Dickinson, Series One	Emily Dickinson	poems by emily dickinson series one
+1008	p	45	Fifteen Sonnets of Petrarch	Francesco Petrarca	fifteen sonnets of petrarch francesco petrarca
+1009	w	1076	The Education of Henry Adams	Henry Adams	the education of henry adams
+1010	w	93	Little Wars	H. G. Wells	little wars h g wells
+1011	w	421	The Verbalist	Alfred Ayres	the verbalist alfred ayres
+1012	p	49	Lamia	John Keats	lamia john keats
+1013	n	737	The House of the Dead	Fyodor Dostoyevsky	the house of dead fyodor dostoyevsky
+1014	w	486	The Common Reader	Virginia Woolf	the common reader virginia woolf
+1015	w	1632	Magna Carta	William Sharp McKechnie	magna carta william sharp mckechnie
+1016	n	521	Sartor Resartus	Thomas Carlyle	sartor resartus thomas carlyle
+1017	w	383	The Romantic Composers	Daniel Gregory Mason	the romantic composers daniel gregory mason
+1018	w	509	Commentary on the Epistle to the Galatians	Martin Luther	commentary on the epistle to galatians martin luther
+1019	n	1597	Wives and Daughters	Elizabeth Cleghorn Gaskell	wives and daughters elizabeth cleghorn gaskell
+1020	n	1560	The Dop Doctor	Richard Dehan	the dop doctor richard dehan
+1021	f	582	Pharos, The Egyptian	Guy Boothby	pharos the egyptian guy boothby
+1022	n	276	Tales of Two Countries	Alexander Lange Kielland	tales of two countries alexander lange kielland
+1023	p	233	Tamburlaine the Great — Part 1	Christopher Marlowe	tamburlaine the great part 1 christopher marlowe
+1024	w	538	Incidents of the War	Alfred Burnett	incidents of the war alfred burnett
+1025	w	231	Scenes in the Hawaiian Islands and California	Mary E. Anderson	scenes in the hawaiian islands and california mary e anderson
+1026	m	446	The Confessions of Arsène Lupin	Maurice Leblanc	the confessions of arsene lupin maurice leblanc
+1028	a	753	Famous Sea Fights, from Salamis to Tsu-Shima	A. Hilliard Atteridge	famous sea fights from salamis to tsu shima a hilliard atteridge
+1029	w	453	Manhood of Humanity.	Alfred Korzybski	manhood of humanity alfred korzybski
+1030	n	559	Addie's Husband	Mrs. Gordon Smythies	addies husband mrs gordon smythies addie s
+1031	n	384	The Schoolmistress, and Other Stories	Anton Pavlovich Chekhov	the schoolmistress and other stories anton pavlovich chekhov
+1032	p	239	The Spanish Tragedie	Thomas Kyd	the spanish tragedie thomas kyd
+1033	w	1143	Æsthetic as Science of Expression and General Linguistic	Benedetto Croce	sthetic as science of expression and general linguistic benedetto croce
+1034	w	78	The Pencil of Nature	William Henry Fox Talbot	the pencil of nature william henry fox talbot
+1035	c	453	Frank Merriwell's Pursuit	Burt L. Standish	frank merriwells pursuit burt l standish merriwell s
+1036	w	489	The Conquest of Bread	Petr Alekseevich Kropotkin	the conquest of bread petr alekseevich kropotkin
+1037	w	562	Gentle Measures in the Management and Training of the Young	Jacob Abbott	gentle measures in the management and training of young jacob abbott
+1038	w	687	History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery	L. W. King	history of egypt chaldea syria babylonia and assyria in the light recent discovery l w king
+1039	p	394	La Chanson de Roland	Léonce Rabillon	la chanson de roland leonce rabillon
+1040	a	745	The Car of Destiny	C. N. Williamson	the car of destiny c n williamson
+1041	f	538	Household Stories by the Brothers Grimm	Jacob Grimm	household stories by the brothers grimm jacob
+1042	n	1562	Lorna Doone	R. D. Blackmore	lorna doone r d blackmore
+1043	p	235	Poems of Gerard Manley Hopkins	Gerard Manley Hopkins	poems of gerard manley hopkins
+1044	w	532	A History of Art for Beginners and Students	Clara Erskine Clement Waters	a history of art for beginners and students clara erskine clement waters
+1045	p	200	The Inspector-General	Nikolai Vasilevich Gogol	the inspector general nikolai vasilevich gogol
+1046	n	526	A Spoil of Office	Hamlin Garland	a spoil of office hamlin garland
+1047	w	374	Wonderful Adventures of Mrs. Seacole in Many Lands	Mary Seacole	wonderful adventures of mrs seacole in many lands mary
+1048	w	105	Areopagitica	John Milton	areopagitica john milton
+1049	m	269	The Phantom 'Rickshaw, and Other Ghost Stories	Rudyard Kipling	the phantom rickshaw and other ghost stories rudyard kipling
+1050	p	1412	The Iliad of Homer	Homer	the iliad of homer
+1051	w	208	A Color Notation	A. H. Munsell	a color notation h munsell
+1052	w	135	The Autobiography of Charles Darwin	Charles Darwin	the autobiography of charles darwin
+1053	w	188	The Form of Perfect Living and Other Prose Treatises	Richard Rolle	the form of perfect living and other prose treatises richard rolle
+1055	n	728	Standish of Standish	Jane G. Austin	standish of jane g austin
+1056	p	520	Troilus and Criseyde	Geoffrey Chaucer	troilus and criseyde geoffrey chaucer
+1057	n	1149	Women in Love	D. H. Lawrence	women in love d h lawrence
+1058	f	375	Can Such Things Be?	Ambrose Bierce	can such things be ambrose bierce
+1059	w	266	Home Taxidermy for Pleasure and Profit	Albert Burton Farnham	home taxidermy for pleasure and profit albert burton farnham
+1060	w	2	Lincoln's Gettysburg Address	Abraham Lincoln	lincolns gettysburg address abraham lincoln s
+1061	a	715	Captain Blood	Rafael Sabatini	captain blood rafael sabatini
+1062	c	33	McGuffey's Eclectic Primer, Revised Edition	William Holmes McGuffey	mcguffeys eclectic primer revised edition william holmes mcguffey s
+1063	n	572	An Autobiography of Anthony Trollope	Anthony Trollope	an autobiography of anthony trollope
+1064	n	594	Good Old Anna	Marie Belloc Lowndes	good old anna marie belloc lowndes
+1065	p	729	Aurora Leigh	Elizabeth Barrett Browning	aurora leigh elizabeth barrett browning
+1066	p	109	The gardener	Rabindranath Tagore	the gardener rabindranath tagore
+1067	n	911	The Song of the Lark	Willa Cather	the song of lark willa cather
+1068	a	727	The Son of Monte-Cristo	Jules Lermina	the son of monte cristo jules lermina
+1069	n	596	A London Life, and Other Tales	Henry James	a london life and other tales henry james
+1070	m	403	The Kreutzer Sonata and Other Stories	Leo Tolstoy	the kreutzer sonata and other stories leo tolstoy
+1071	w	557	The Art of Perfumery, and Methods of Obtaining the Odors of Plants	G. W. Septimus Piesse	the art of perfumery and methods obtaining odors plants g w septimus piesse
+1072	n	882	Olive	Dinah Maria Mulock Craik	olive dinah maria mulock craik
+1073	w	728	The Hero of the Filipinos	Charles Edward Russell	the hero of filipinos charles edward russell
+1074	n	358	The Queen of Spades, and Other Stories	Aleksandr Sergeevich Pushkin	the queen of spades and other stories aleksandr sergeevich pushkin
+1075	w	1256	The Origin of Tyranny	P. N. Ure	the origin of tyranny p n ure
+1076	w	574	The English Constitution	Walter Bagehot	the english constitution walter bagehot
+1077	n	44	How to Tell a Story, and Other Essays	Mark Twain	how to tell a story and other essays mark twain
+1078	f	405	Hans Andersen's Fairy Tales. Second Series	H. C. Andersen	hans andersens fairy tales second series h c andersen s
+1079	s	61	A Martian Odyssey	Stanley G. Weinbaum	a martian odyssey stanley g weinbaum
+1080	p	5082	The Works of William Cowper	William Cowper	the works of william cowper
+1081	f	21	The Tailor of Gloucester	Beatrix Potter	the tailor of gloucester beatrix potter
+1082	p	221	A Defence of Poesie and Poems	Philip Sidney	a defence of poesie and poems philip sidney
+1083	w	211	How to Sing [Meine Gesangskunst]	Lilli Lehmann	how to sing meine gesangskunst lilli lehmann
+1084	p	749	Homer's Odyssey	Denton Jaques Snider	homers odyssey denton jaques snider homer s
+1085	w	1345	The Letters of Cassiodorus	Senator Cassiodorus	the letters of cassiodorus senator
+1086	f	422	Folk-Tales of Bengal	Lal Behari Day	folk tales of bengal lal behari day
+1087	w	85	The Magna Carta	Anonymous	the magna carta anonymous
+1088	n	517	Lucy Maud Montgomery Short Stories, 1907 to 1908	L. M. Montgomery	lucy maud montgomery short stories 1907 to 1908 l m
+1089	n	280	Wild Animals at Home	Ernest Thompson Seton	wild animals at home ernest thompson seton
+1090	w	72	Knots, Splices and Rope Work	A. Hyatt Verrill	knots splices and rope work a hyatt verrill
+1091	c	536	Five Little Peppers at School	Margaret Sidney	five little peppers at school margaret sidney
+1092	w	625	American Notes	Charles Dickens	american notes charles dickens
+1093	n	1024	Night and Day	Virginia Woolf	night and day virginia woolf
+1094	w	182	The Sidereal Messenger of Galileo Galilei	Galileo Galilei	the sidereal messenger of galileo galilei
+1095	f	962	Gods and Fighting Men	Lady Gregory	gods and fighting men lady gregory
+1096	w	210	Six Metaphysical Meditations	René Descartes	six metaphysical meditations rene descartes
+1097	w	68	The Practice of the Presence of God the Best Rule of a Holy Life	of the Resurrection Lawrence	the practice of presence god best rule a holy life resurrection lawrence
+1098	s	67	The Shunned House	H. P. Lovecraft	the shunned house h p lovecraft
+1099	n	552	The Scourge of God	John Bloundelle-Burton	the scourge of god john bloundelle burton
+1101	w	593	My Own Story	Emmeline Pankhurst	my own story emmeline pankhurst
+1102	w	729	Tragic Sense Of Life	Miguel de Unamuno	tragic sense of life miguel de unamuno
+1103	w	1622	The Great Controversy Between Christ and Satan	Ellen G. White	the great controversy between christ and satan ellen g white
+1104	n	979	Mary Barton	Elizabeth Cleghorn Gaskell	mary barton elizabeth cleghorn gaskell
+1105	n	810	The American	Henry James	the american henry james
+1106	w	421	Milton	Walter Alexander Raleigh	milton walter alexander raleigh
+1107	w	578	The Horsewoman	Alice M. Hayes	the horsewoman alice m hayes
+1108	n	1886	Daniel Deronda	George Eliot	daniel deronda george eliot
+1109	w	1107	The Invasion of India by Alexander the Great as Described by Arrian, Q. Curtius, Diodoros, Plutarch and Justin	John Watson McCrindle	the invasion of india by alexander great as described arrian q curtius diodoros plutarch and justin john watson mccrindle
+1110	p	3295	The Complete Works of Robert Burns	Robert Burns	the complete works of robert burns
+1111	w	641	The Foundations of the Origin of Species	Charles Darwin	the foundations of origin species charles darwin
+1112	m	277	Friday, the Thirteenth	Thomas William Lawson	friday the thirteenth thomas william lawson
+1113	n	346	The Chronicles of Clovis	Saki	the chronicles of clovis saki
+1115	f	479	The Story of the Greeks	H. A. Guerber	the story of greeks h a guerber
+1116	s	444	Tales of Space and Time	H. G. Wells	tales of space and time h g wells
+1117	f	284	Pinocchio	Carlo Collodi	pinocchio carlo collodi
+1118	n	789	The Trail of the Hawk	Sinclair Lewis	the trail of hawk sinclair lewis
+1119	w	1658	Psychopathia sexualis	R. von Krafft-Ebing	psychopathia sexualis r von krafft ebing
+1120	c	400	Breaking Away	Oliver Optic	breaking away oliver optic
+1121	f	969	Popular Tales from the Norse	Peter Christen Asbjørnsen	popular tales from the norse peter christen asbjrnsen
+1122	m	312	A Master of Mysteries	L. T. Meade	a master of mysteries l t meade
+1123	w	827	The Life of Friedrich Schiller	Thomas Carlyle	the life of friedrich schiller thomas carlyle
+1124	m	1148	Paul Clifford — Complete	Edward Bulwer Lytton Lytton	paul clifford complete edward bulwer lytton
+1125	w	1033	An Advanced English Grammar with Exercises	George Lyman Kittredge	an advanced english grammar with exercises george lyman kittredge
+1126	w	333	The Doings of the Fifteenth Infantry Brigade	Edward Gleichen	the doings of fifteenth infantry brigade edward gleichen
+1127	w	732	Hegel's Philosophy of Mind	Georg Wilhelm Friedrich Hegel	hegels philosophy of mind georg wilhelm friedrich hegel s
+1128	a	238	Lost Face	Jack London	lost face jack london
+1129	w	401	Philosophy of Osteopathy	A. T. Still	philosophy of osteopathy a t still
+1130	w	1093	Early Greek philosophy	John Burnet	early greek philosophy john burnet
+1131	n	111	A Doctor of the Old School — Complete	Ian Maclaren	a doctor of the old school complete ian maclaren
+1132	n	478	Mrs. Spring Fragrance	Sui Sin Far	mrs spring fragrance sui sin far
+1133	c	374	Elizabeth Hobart at Exeter Hall	Jean K. Baird	elizabeth hobart at exeter hall jean k baird
+1134	a	703	Typee	Herman Melville	typee herman melville
+1135	f	319	A Wonder Book for Girls & Boys	Nathaniel Hawthorne	a wonder book for girls boys nathaniel hawthorne
+1136	m	367	Godfrey Morgan	Jules Verne	godfrey morgan jules verne
+1137	n	1004	Evelina, Or, the History of a Young Lady's Entrance into the World	Fanny Burney	evelina or the history of a young ladys entrance into world fanny burney lady s
+1138	a	645	The Viper of Milan	Marjorie Bowen	the viper of milan marjorie bowen
+1139	c	403	Last Words	Juliana Horatia Ewing	last words juliana horatia ewing
+1140	f	512	Superstitions of the Highlands & Islands of Scotland	John Gregorson Campbell	superstitions of the highlands islands scotland john gregorson campbell
+1141	c	6	The Tale of Mr. Jeremy Fisher	Beatrix Potter	the tale of mr jeremy fisher beatrix potter
+1142	p	220	Lays of Ancient Rome	Thomas Babington Macaulay Macaulay	lays of ancient rome thomas babington macaulay
+1143	c	618	Rilla of Ingleside	L. M. Montgomery	rilla of ingleside l m montgomery
+1144	n	331	Gadsby	Ernest Vincent Wright	gadsby ernest vincent wright
+1145	s	395	A Honeymoon in Space	George Chetwynd Griffith	a honeymoon in space george chetwynd griffith
+1146	c	332	Teddy	Anna Chapin Ray	teddy anna chapin ray
+1147	n	593	Tales of the Jazz Age	F. Scott Fitzgerald	tales of the jazz age f scott fitzgerald
+1148	f	114	The Tales of Mother Goose	Charles Perrault	the tales of mother goose charles perrault
+1149	n	433	A Young Man in a Hurry, and Other Short Stories	Robert W. Chambers	a young man in hurry and other short stories robert w chambers
+1150	p	1708	The Classic Myths in English Literature and in Art (2nd Ed.) (1911)	Charles Mills Gayley	the classic myths in english literature and art 2nd ed 1911 charles mills gayley
+1151	n	487	Fathers and Children	Ivan Sergeevich Turgenev	fathers and children ivan sergeevich turgenev
+1152	n	249	Lord Arthur Savile's Crime	Oscar Wilde	lord arthur saviles crime oscar wilde savile s
+1153	f	1988	A Prose English Translation of Harivamsha	Manmatha Nath Dutt	a prose english translation of harivamsha manmatha nath dutt
+1154	f	1008	British Goblins	Wirt Sikes	british goblins wirt sikes
+1155	n	502	The Piazza Tales	Herman Melville	the piazza tales herman melville
+1156	n	326	The Moving Finger	Mary Gaunt	the moving finger mary gaunt
+1157	n	419	A Nobleman's Nest	Ivan Sergeevich Turgenev	a noblemans nest ivan sergeevich turgenev nobleman s
+1158	n	454	The Duel and Other Stories	Anton Pavlovich Chekhov	the duel and other stories anton pavlovich chekhov
+1159	p	256	Measure for Measure	William Shakespeare	measure for william shakespeare
+1160	n	347	Jacob's Room	Virginia Woolf	jacobs room virginia woolf jacob s
+1161	n	837	Babbitt	Sinclair Lewis	babbitt sinclair lewis
+1162	n	386	The Vicar of Wakefield	Oliver Goldsmith	the vicar of wakefield oliver goldsmith
+1163	a	462	The Wreck of the Titan	Morgan Robertson	the wreck of titan morgan robertson
+1164	a	437	'Drag' Harlan	Charles Alden Seltzer	drag harlan charles alden seltzer
+1165	n	2116	The Way We Live Now	Anthony Trollope	the way we live now anthony trollope
+1166	p	154	A Woman of No Importance	Oscar Wilde	a woman of no importance oscar wilde
+1167	m	399	The La Chance Mine Mystery	Susan Morrow Jones	the la chance mine mystery susan morrow jones
+1168	n	575	A Collection of Stories, Reviews and Essays	Willa Cather	a collection of stories reviews and essays willa cather
+1169	c	598	Cuore (Heart)	Edmondo De Amicis	cuore heart edmondo de amicis
+1170	f	423	Hans Andersen's Fairy Tales	H. C. Andersen	hans andersens fairy tales h c andersen s
+1171	f	883	Seneca Myths and Folk Tales	Arthur C. Parker	seneca myths and folk tales arthur c parker
+1172	p	331	Antony and Cleopatra	William Shakespeare	antony and cleopatra william shakespeare
+1173	n	470	Kate Coventry	G. J. Whyte-Melville	kate coventry g j whyte melville
+1174	p	185	Poems by Emily Dickinson, Series Two	Emily Dickinson	poems by emily dickinson series two
+1175	p	1255	The Poetical Works of John Milton	John Milton	the poetical works of john milton
+1176	f	2201	Le Morte Darthur	Thomas Malory	le morte darthur thomas malory
+1177	n	369	Oblomov	Ivan Aleksandrovich Goncharov	oblomov ivan aleksandrovich goncharov
+1178	c	317	Ragged Dick, Or, Street Life in New York with the Boot-Blacks	Horatio Alger	ragged dick or street life in new york with the boot blacks horatio alger
+1179	p	769	The Complete Poems of Paul Laurence Dunbar	Paul Laurence Dunbar	the complete poems of paul laurence dunbar
+1180	c	454	The Madcap of the School	Angela Brazil	the madcap of school angela brazil
+1181	n	1359	Waverley	Walter Scott	waverley walter scott
+1182	f	56	Critias	Plato	critias plato
+1183	n	355	The Outcry	Henry James	the outcry henry james
+1184	f	300	The Conjure Woman	Charles W. Chesnutt	the conjure woman charles w chesnutt
+1185	n	692	The Dictator	Justin McCarthy	the dictator justin mccarthy
+1186	m	444	The Expressman and the Detective	Allan Pinkerton	the expressman and detective allan pinkerton
+1187	n	334	Ladies-In-Waiting	Kate Douglas Smith Wiggin	ladies in waiting kate douglas smith wiggin
+1188	f	732	Hidden Symbolism of Alchemy and the Occult Arts	Herbert Silberer	hidden symbolism of alchemy and the occult arts herbert silberer
+1189	n	318	Poor Folk	Fyodor Dostoyevsky	poor folk fyodor dostoyevsky
+1190	a	2041	Martin Chuzzlewit	Charles Dickens	martin chuzzlewit charles dickens
+1191	c	555	The Orbis Pictus	Johann Amos Comenius	the orbis pictus johann amos comenius
+1192	n	74	1900	Ingersoll Lockwood	1900 ingersoll lockwood
+1193	c	12	The Tale of Mrs. Tiggy-Winkle	Beatrix Potter	the tale of mrs tiggy winkle beatrix potter
+1194	a	564	Monte-Cristo's Daughter	Edmund Flagg	monte cristos daughter edmund flagg cristo s
+1195	f	566	The Son of Tarzan	Edgar Rice Burroughs	the son of tarzan edgar rice burroughs
+1196	a	1028	Nostromo	Joseph Conrad	nostromo joseph conrad
+1197	n	426	In Our Town	William Allen White	in our town william allen white
+1198	n	893	Desperate Remedies	Thomas Hardy	desperate remedies thomas hardy
+1199	n	1353	The Man Who Laughs	Victor Hugo	the man who laughs victor hugo
+1200	s	256	The Door in the Wall, and Other Stories	H. G. Wells	the door in wall and other stories h g wells
+1201	m	443	The Grand Babylon Hôtel	Arnold Bennett	the grand babylon hotel arnold bennett
+1202	f	543	The Return of Tarzan	Edgar Rice Burroughs	the return of tarzan edgar rice burroughs
+1203	c	381	The Young Bridge-Tender	Edward Stratemeyer	the young bridge tender edward stratemeyer
+1204	m	1549	Barnaby Rudge	Charles Dickens	barnaby rudge charles dickens
+1205	p	2855	Orlando Furioso	Lodovico Ariosto	orlando furioso lodovico ariosto
+1206	n	1131	Main Street	Sinclair Lewis	main street sinclair lewis
+1207	n	401	Washington Square	Henry James	washington square henry james
+1208	p	143	The Birds	Aristophanes	the birds aristophanes
+1209	a	730	Ten Thousand Miles with a Dog Sled	Hudson Stuck	ten thousand miles with a dog sled hudson stuck
+1210	p	69	The Crescent Moon	Rabindranath Tagore	the crescent moon rabindranath tagore
+1211	n	408	Agnes Grey	Anne Brontë	agnes grey anne bronte
+1212	a	249	Labrador Days	Wilfred Thomason Grenfell	labrador days wilfred thomason grenfell
+1213	p	109	Aristotle on the Art of Poetry	Aristotle	aristotle on the art of poetry
+1214	f	492	The House of Souls	Arthur Machen	the house of souls arthur machen
+1215	s	121	The Scarlet Plague	Jack London	the scarlet plague jack london
+1216	a	951	Up the Orinoco and Down the Magdalena	J. A. Zahm	up the orinoco and down magdalena j a zahm
+1217	p	751	The Story of My Life	Ellen Terry	the story of my life ellen terry
+1218	f	139	Ancient Chinese Account of the Grand Canyon, or Course of the Colorado	Alexander McAllan	ancient chinese account of the grand canyon or course colorado alexander mcallan
+1219	f	266	Folk Stories from Southern Nigeria, West Africa	Elphinstone Dayrell	folk stories from southern nigeria west africa elphinstone dayrell
+1220	f	603	Gypsy Sorcery and Fortune Telling	Charles Godfrey Leland	gypsy sorcery and fortune telling charles godfrey leland
+1221	f	233	East of the Sun and West of the Moon	Peter Christen Asbjørnsen	east of the sun and west moon peter christen asbjrnsen
+1222	a	801	The Virginian	Owen Wister	the virginian owen wister
+1223	p	306	The Blue Bird	Maurice Maeterlinck	the blue bird maurice maeterlinck
+1224	f	771	Fables of La Fontaine — a New Edition, with Notes	Jean de La Fontaine	fables of la fontaine a new edition with notes jean de
+1225	a	496	Peak and Prairie	Anna Fuller	peak and prairie anna fuller
+1226	a	1199	Rob Roy — Complete	Walter Scott	rob roy complete walter scott
+1227	f	737	Nights With Uncle Remus	Joel Chandler Harris	nights with uncle remus joel chandler harris
+1228	a	540	Tonio, Son of the Sierras	Charles King	tonio son of the sierras charles king
+1229	c	716	A Girl of the Limberlost	Gene Stratton-Porter	a girl of the limberlost gene stratton porter
+1230	a	638	The Landloper	Holman Day	the landloper holman day
+1231	c	872	The Dash for Khartoum	G. A. Henty	the dash for khartoum g a henty
+1232	p	165	Songs of Kabir	- Kabir	songs of kabir
+1233	c	158	McGuffey's Second Eclectic Reader	William Holmes McGuffey	mcguffeys second eclectic reader william holmes mcguffey s
+1234	p	216	The School for Scandal	Richard Brinsley Sheridan	the school for scandal richard brinsley sheridan
+1235	p	355	The Task, and Other Poems	William Cowper	the task and other poems william cowper
+1236	f	772	Myths of China and Japan	Donald A. Mackenzie	myths of china and japan donald a mackenzie
+1237	f	471	The Wind Bloweth	Donn Byrne	the wind bloweth donn byrne
+1238	c	244	The Adventures of Maya the Bee	Waldemar Bonsels	the adventures of maya bee waldemar bonsels
+1239	f	235	The Book of Nature Myths	Florence Holbrook	the book of nature myths florence holbrook
+1240	c	495	Rainbow Valley	L. M. Montgomery	rainbow valley l m montgomery
+1241	f	29	Aladdin and the Magic Lamp	Unknown	aladdin and the magic lamp unknown
+1242	c	366	Dorothy's Travels	Evelyn Raymond	dorothys travels evelyn raymond dorothy s
+1243	f	805	Tales of Old Japan	Algernon Bertram Freeman-Mitford Redesdale	tales of old japan algernon bertram freeman mitford redesdale
+1244	n	744	The Convert	Elizabeth Robins	the convert elizabeth robins
+1245	m	458	The Daffodil Mystery	Edgar Wallace	the daffodil mystery edgar wallace
+1246	c	147	The Game of Logic	Lewis Carroll	the game of logic lewis carroll
+1247	a	611	Famous Privateersmen and Adventurers of the Sea	Charles H. L. Johnston	famous privateersmen and adventurers of the sea charles h l johnston
+1248	n	523	Master of the Vineyard	Myrtle Reed	master of the vineyard myrtle reed
+1249	c	267	Fernley House	Laura Elizabeth Howe Richards	fernley house laura elizabeth howe richards
+1250	c	698	Emily of New Moon	L. M. Montgomery	emily of new moon l m montgomery
+1251	p	683	Pan Tadeusz	Adam Mickiewicz	pan tadeusz adam mickiewicz
+1252	n	344	Summer	Edith Wharton	summer edith wharton
+1253	n	1123	The Rainbow	D. H. Lawrence	the rainbow d h lawrence
+1254	a	563	The Sign of the Spider	Bertram Mitford	the sign of spider bertram mitford
+1255	c	273	McGuffey's Third Eclectic Reader	William Holmes McGuffey	mcguffeys third eclectic reader william holmes mcguffey s
+1256	n	699	McTeague	Frank Norris	mcteague frank norris
+1257	m	509	A Bid for Fortune	Guy Boothby	a bid for fortune guy boothby
+1258	n	976	The Ambassadors	Henry James	the ambassadors henry james
+1259	c	612	Tom Brown's School Days	Thomas Hughes	tom browns school days thomas hughes brown s
+1260	n	247	Charlotte Temple	Mrs. Rowson	charlotte temple mrs rowson
+1261	c	2651	Children's Literature	Charles Madison Curry	childrens literature charles madison curry children s
+1262	m	624	That Girl Montana	Marah Ellis Ryan	that girl montana marah ellis ryan
+1263	n	924	Tales of a Traveller	Washington Irving	tales of a traveller washington irving
+1264	n	648	A Hungarian Nabob	Mór Jókai	a hungarian nabob mor jokai
+1265	f	1023	Myths and Legends of Our Own Land — Complete	Charles M. Skinner	myths and legends of our own land complete charles m skinner
+1266	n	480	Flint	Maud Wilder Goodwin	flint maud wilder goodwin
+1267	n	1577	Sketches by Boz, Illustrative of Every-Day Life and Every-Day People	Charles Dickens	sketches by boz illustrative of every day life and people charles dickens
+1268	s	444	Edison's Conquest of Mars	Garrett Putman Serviss	edisons conquest of mars garrett putman serviss edison s
+1269	n	537	Aladdin & Co.	Herbert Quick	aladdin co herbert quick
+1270	c	395	American Boy's Life of Theodore Roosevelt	Edward Stratemeyer	american boys life of theodore roosevelt edward stratemeyer boy s
+1271	p	580	The Works of Horace	Horace	the works of horace
+1272	n	546	The Torrents of Spring	Ivan Sergeevich Turgenev	the torrents of spring ivan sergeevich turgenev
+1273	n	284	Susan Clegg and a Man in the House	Anne Warner	susan clegg and a man in the house anne warner
+1274	n	87	Life in the Iron-Mills	Rebecca Harding Davis	life in the iron mills rebecca harding davis
+1275	a	292	Far Past the Frontier	James A. Braden	far past the frontier james a braden
+1276	c	703	A Little Girl in Old Boston	Amanda M. Douglas	a little girl in old boston amanda m douglas
+1277	n	120	Master and Man	Leo Tolstoy	master and man leo tolstoy
+1278	c	595	The Story-book of Science	Jean-Henri Fabre	the story book of science jean henri fabre
+1279	f	631	The Evolution of the Dragon	Grafton Elliot Smith	the evolution of dragon grafton elliot smith
+1280	n	429	Half a Hero	Anthony Hope	half a hero anthony hope
+1281	n	761	Before the Dawn	Joseph A. Altsheler	before the dawn joseph a altsheler
+1282	p	391	Divine Comedy, Longfellow's Translation, Purgatory	Dante Alighieri	divine comedy longfellows translation purgatory dante alighieri longfellow s
+1283	c	460	McGuffey's Fourth Eclectic Reader	William Holmes McGuffey	mcguffeys fourth eclectic reader william holmes mcguffey s
+1284	a	1303	Journal of Researches into the Natural History and Geology of the Countries Visited During the Voyage Round the World of H.M.S. Beagle Under the Command of Captain Fitz Roy, R.N.	Charles Darwin	journal of researches into the natural history and geology countries visited during voyage round world h m s beagle under command captain fitz roy r n charles darwin
+1285	f	442	Jungle Tales of Tarzan	Edgar Rice Burroughs	jungle tales of tarzan edgar rice burroughs
+1286	c	409	The Coming Wave	Oliver Optic	the coming wave oliver optic
+1287	n	733	Barry Lyndon	William Makepeace Thackeray	barry lyndon william makepeace thackeray
+1288	n	313	Wild Animals I Have Known	Ernest Thompson Seton	wild animals i have known ernest thompson seton
+1289	p	328	The Amores	Ovid	the amores ovid
+1290	a	82	The Man Who Would Be King	Rudyard Kipling	the man who would be king rudyard kipling
+1291	n	439	Lucy Maud Montgomery Short Stories, 1902 to 1903	L. M. Montgomery	lucy maud montgomery short stories 1902 to 1903 l m
+1292	f	450	Stories from the Pentamerone	Giambattista Basile	stories from the pentamerone giambattista basile
+1293	f	346	The Book of Were-Wolves	S. Baring-Gould	the book of were wolves s baring gould
+1294	s	621	Five Weeks in a Balloon	Jules Verne	five weeks in a balloon jules verne
+1295	f	364	Legends of the Gods	E. A. Wallis Budge	legends of the gods e a wallis budge
+1296	n	650	Robert Orange	John Oliver Hobbes	robert orange john oliver hobbes
+1297	n	227	Stavrogin's Confession and The Plan of The Life of a Great Sinner	Fyodor Dostoyevsky	stavrogins confession and the plan of life a great sinner fyodor dostoyevsky stavrogin s
+1298	p	324	The Woman Who Dared	Epes Sargent	the woman who dared epes sargent
+1299	c	537	Frank Merriwell Down South	Burt L. Standish	frank merriwell down south burt l standish
+1300	p	827	The Seven Plays in English Verse	Sophocles	the seven plays in english verse sophocles
+1301	m	112	The Upper Berth	F. Marion Crawford	the upper berth f marion crawford
+1302	a	512	Two on the Trail	Hulbert Footner	two on the trail hulbert footner
+1303	f	1297	Mythology Among the Hebrews and Its Historical Development	Ignác Goldziher	mythology among the hebrews and its historical development ignac goldziher
+1304	n	414	The Man Next Door	Emerson Hough	the man next door emerson hough
+1305	m	283	The Big Bow Mystery	Israel Zangwill	the big bow mystery israel zangwill
+1306	s	194	Red Nails	Robert E. Howard	red nails robert e howard
+1307	n	1028	The Sorrows of Satan	Marie Corelli	the sorrows of satan marie corelli
+1308	a	877	The White Company	Arthur Conan Doyle	the white company arthur conan doyle
+1309	p	405	Poems	W. B. Yeats	poems w b yeats
+1310	n	1477	The Beth Book	Sarah Grand	the beth book sarah grand
+1311	c	597	A Child's History of the World	V. M. Hillyer	a childs history of the world v m hillyer child s
+1312	p	112	Chatterbox Stories of Natural History	Anonymous	chatterbox stories of natural history anonymous
+1313	c	151	Little Folks' Handy Book	Lina Beard	little folks handy book lina beard
+1314	m	514	Wieland	Charles Brockden Brown	wieland charles brockden brown
+1315	p	205	Rubáiyát of Omar Khayyám, and Salámán and Absál	Omar Khayyam	rubaiyat of omar khayyam and salaman absal
+1316	n	326	Children of the Desert	Louis Dodge	children of the desert louis dodge
+1317	n	1248	Ben-Hur	Lew Wallace	ben hur lew wallace
+1318	p	193	The Georgics	Virgil	the georgics virgil
+1319	f	477	Vikram and the Vampire	Richard Francis Burton	vikram and the vampire richard francis burton
+1320	n	544	Joan of Arc of the North Woods	Holman Day	joan of arc the north woods holman day
+1321	f	311	Tales of Folk and Fairies	Katharine Pyle	tales of folk and fairies katharine pyle
+1322	p	431	Faust — Part 1	Johann Wolfgang von Goethe	faust part 1 johann wolfgang von goethe
+1323	f	335	The Green Mouse	Robert W. Chambers	the green mouse robert w chambers
+1324	c	506	The Stories Polly Pepper Told to the Five Little Peppers in the Little Brown House	Margaret Sidney	the stories polly pepper told to five little peppers in brown house margaret sidney
+1325	f	783	Rings for the Finger	George Frederick Kunz	rings for the finger george frederick kunz
+1326	n	392	The Toys of Peace, and Other Papers	Saki	the toys of peace and other papers saki
+1327	f	498	Anticipations of the Reaction of Mechanical and Scientific Progress Upon Human Life and Thought	H. G. Wells	anticipations of the reaction mechanical and scientific progress upon human life thought h g wells
+1328	f	439	Irish Fairy Tales	James Stephens	irish fairy tales james stephens
+1329	f	279	Folk-Lore and Legends	Anonymous	folk lore and legends anonymous
+1330	a	538	Free Air	Sinclair Lewis	free air sinclair lewis
+1331	f	41	Beauty and the Beast	Anonymous	beauty and the beast anonymous
+1332	n	26	A Dog's Tale	Mark Twain	a dogs tale mark twain dog s
+1333	c	582	Jo's Boys	Louisa May Alcott	jos boys louisa may alcott jo s
+1334	a	437	The Range Boss	Charles Alden Seltzer	the range boss charles alden seltzer
+1335	p	388	The Song of Roland	C. K. Scott-Moncrieff	the song of roland c k scott moncrieff
+1336	f	1020	Myths of Babylonia and Assyria	Donald A. Mackenzie	myths of babylonia and assyria donald a mackenzie
+1337	c	381	Marjorie Dean, College Sophomore	Josephine Chase	marjorie dean college sophomore josephine chase
+1338	n	435	Plain Tales from the Hills	Rudyard Kipling	plain tales from the hills rudyard kipling
+1339	p	173	Life Is a Dream	Pedro Calderón de la Barca	life is a dream pedro calderon de la barca
+1340	n	615	Her Mother's Secret	Emma Dorothy Eliza Nevitte Southworth	her mothers secret emma dorothy eliza nevitte southworth mother s
+1341	f	65	The Nursery "Alice"	Lewis Carroll	the nursery alice lewis carroll
+1342	s	325	The Coming Race	Edward Bulwer Lytton Lytton	the coming race edward bulwer lytton
+1343	a	528	Love-at-arms	Rafael Sabatini	love at arms rafael sabatini
+1344	p	1247	The Bruce	John Barbour	the bruce john barbour
+1345	n	438	An Old Man's Love	Anthony Trollope	an old mans love anthony trollope man s
+1346	p	39	The Raven, and The Philosophy of Composition	Edgar Allan Poe	the raven and philosophy of composition edgar allan poe
+1347	n	513	A Romance of Billy-Goat Hill	Alice Caldwell Hegan Rice	a romance of billy goat hill alice caldwell hegan rice
+1348	m	448	Theresa Raquin	Émile Zola	theresa raquin emile zola
+1349	p	198	India's Love Lyrics	Laurence Hope	indias love lyrics laurence hope india s
+1350	n	611	The Confidence-Man	Herman Melville	the confidence man herman melville
+1351	a	502	In Direst Peril	David Christie Murray	in direst peril david christie murray
+1352	p	181	Dramatic Reader for Lower Grades	Florence Holbrook	dramatic reader for lower grades florence holbrook
+1353	c	311	The Story of the Treasure Seekers	E. Nesbit	the story of treasure seekers e nesbit
+1354	c	397	Chester Rand	Horatio Alger	chester rand horatio alger
+1355	c	174	Little Grandfather	Sophie May	little grandfather sophie may
+1356	c	473	The Children's Book of London	G. E. Mitton	the childrens book of london g e mitton children s
+1357	p	416	Every Man in His Humor	Ben Jonson	every man in his humor ben jonson
+1358	n	439	The Good Soldier	Ford Madox Ford	the good soldier ford madox
+1359	n	341	Memoir of Jane Austen	James Edward Austen-Leigh	memoir of jane austen james edward leigh
+1360	c	322	Boy Scouts in the North Sea	G. Harvey Ralphson	boy scouts in the north sea g harvey ralphson
+1361	a	817	A Victor of Salamis	William Stearns Davis	a victor of salamis william stearns davis
+1362	n	1087	Germinal	Émile Zola	germinal emile zola
+1363	p	135	Paradise Regained	John Milton	paradise regained john milton
+1364	c	321	Cab and Caboose	Kirk Munroe	cab and caboose kirk munroe
+1365	f	569	The Magic of the Horse-shoe, with Other Folk-lore Notes	Robert Means Lawrence	the magic of horse shoe with other folk lore notes robert means lawrence
+1366	n	490	In His Steps	Charles M. Sheldon	in his steps charles m sheldon
+1367	f	477	English Fairy Tales	Flora Annie Webster Steel	english fairy tales flora annie webster steel
+1368	n	1192	Barchester Towers	Anthony Trollope	barchester towers anthony trollope
+1369	p	985	The Iliads of Homer	Homer	the iliads of homer
+1370	n	405	The Real Thing and Other Tales	Henry James	the real thing and other tales henry james
+1371	m	349	The Man Who Knew Too Much	G. K. Chesterton	the man who knew too much g k chesterton
+1372	c	361	Hannibal	Jacob Abbott	hannibal jacob abbott
+1373	n	269	Dwellers in Arcady	Albert Bigelow Paine	dwellers in arcady albert bigelow paine
+1374	c	386	Tom, The Bootblack	Horatio Alger	tom the bootblack horatio alger
+1375	a	880	The Luck of Roaring Camp and Other Tales	Bret Harte	the luck of roaring camp and other tales bret harte
+1376	a	1238	The Deerslayer	James Fenimore Cooper	the deerslayer james fenimore cooper
+1377	n	307	Letters from a Self-Made Merchant to His Son	George Horace Lorimer	letters from a self made merchant to his son george horace lorimer
+1378	c	428	The Cricket	Marjorie Benton Cooke	the cricket marjorie benton cooke
+1379	c	250	Klondike Nuggets, and How Two Boys Secured Them	Edward Sylvester Ellis	klondike nuggets and how two boys secured them edward sylvester ellis
+1380	n	534	The House with the Green Shutters	George Douglas Brown	the house with green shutters george douglas brown
+1381	a	199	Tom Sawyer Abroad	Mark Twain	tom sawyer abroad mark twain
+1382	a	1637	The Long Roll	Mary Johnston	the long roll mary johnston
+1383	f	1164	The Legends and Myths of Hawaii	David Kalakaua	the legends and myths of hawaii david kalakaua
+1384	f	602	The Myth of Hiawatha, and Other Oral Legends, Mythologic and Allegoric, of the North American Indians	Henry Rowe Schoolcraft	the myth of hiawatha and other oral legends mythologic allegoric north american indians henry rowe schoolcraft
+1385	p	272	The Photoplay	Hugo Münsterberg	the photoplay hugo munsterberg
+1386	f	492	The Talking Horse, and Other Tales	F. Anstey	the talking horse and other tales f anstey
+1387	c	8	The Tale of Two Bad Mice	Beatrix Potter	the tale of two bad mice beatrix potter
+1388	n	453	St. Cuthbert's	Robert E. Knowles	st cuthberts robert e knowles cuthbert s
+1389	n	362	The Place of Honeymoons	Harold MacGrath	the place of honeymoons harold macgrath
+1390	c	317	The Ocean Wireless Boys and the Naval Code	John Henry Goldfrap	the ocean wireless boys and naval code john henry goldfrap
+1391	n	261	Castle Rackrent	Maria Edgeworth	castle rackrent maria edgeworth
+1392	c	734	Daisy	Susan Warner	daisy susan warner
+1393	f	757	The Alhambra	Washington Irving	the alhambra washington irving
+1394	f	104	The Shadow Over Innsmouth	H. P. Lovecraft	the shadow over innsmouth h p lovecraft
+1395	n	523	Moods	Louisa May Alcott	moods louisa may alcott
+1396	n	605	Two on a Tower	Thomas Hardy	two on a tower thomas hardy
+1397	f	125	Sir Gawain and the Green Knight	Jessie L. Weston	sir gawain and the green knight jessie l weston
+1398	c	262	Jessie Carlton	Daniel Wise	jessie carlton daniel wise
+1399	p	32	The Baby's Opera	Walter Crane	the babys opera walter crane baby s
+1400	s	292	The Crack of Doom	Robert Cromie	the crack of doom robert cromie
+1401	c	322	Dorothy's Triumph	Evelyn Raymond	dorothys triumph evelyn raymond dorothy s
+1402	m	574	Greenmantle	John Buchan	greenmantle john buchan
+1403	f	372	Puck of Pook's Hill	Rudyard Kipling	puck of pooks hill rudyard kipling pook s
+1404	p	135	Phaedra	Jean Racine	phaedra jean racine
+1405	n	981	Toilers of the Sea	Victor Hugo	toilers of the sea victor hugo
+1406	n	295	The Autobiography of an Ex-Colored Man	James Weldon Johnson	the autobiography of an ex colored man james weldon johnson
+1407	f	120	The Singing Mouse Stories	Emerson Hough	the singing mouse stories emerson hough
+1408	s	399	The World Set Free	H. G. Wells	the world set free h g wells
+1409	n	589	The $30,000 Bequest, and Other Stories	Mark Twain	the 30 000 bequest and other stories mark twain
+1410	c	10	The Tale of Mrs. Tittlemouse	Beatrix Potter	the tale of mrs tittlemouse beatrix potter
+1411	f	304	Korean Folk Tales	Pang Im	korean folk tales pang im
+1412	f	547	The Pink Fairy Book	Andrew Lang	the pink fairy book andrew lang
+1413	p	177	The Playboy of the Western World	J. M. Synge	the playboy of western world j m synge
+1414	n	268	The Innocents	Sinclair Lewis	the innocents sinclair lewis
+1415	c	579	The Coral Island	R. M. Ballantyne	the coral island r m ballantyne
+1416	n	248	The Country of the Pointed Firs	Sarah Orne Jewett	the country of pointed firs sarah orne jewett
+1417	f	378	Tanglewood Tales	Nathaniel Hawthorne	tanglewood tales nathaniel hawthorne
+1418	n	599	Roads of Destiny	O. Henry	roads of destiny o henry
+1419	p	23	The Pied Piper of Hamelin	Robert Browning	the pied piper of hamelin robert browning
+1420	m	349	Manalive	G. K. Chesterton	manalive g k chesterton
+1421	p	206	Flower Fables	Louisa May Alcott	flower fables louisa may alcott
+1422	c	464	The Youngest Girl in the Fifth	Angela Brazil	the youngest girl in fifth angela brazil
+1423	n	1516	The Ragged Trousered Philanthropists	Robert Tressell	the ragged trousered philanthropists robert tressell
+1424	c	164	The Boy Patriot	Edward Sylvester Ellis	the boy patriot edward sylvester ellis
+1425	p	606	Woman on Her Own, False Gods and The Red Robe	Eugène Brieux	woman on her own false gods and the red robe eugene brieux
+1426	c	478	Nobody's Girl	Hector Malot	nobodys girl hector malot nobody s
+1427	c	477	The Golden Road	L. M. Montgomery	the golden road l m montgomery
+1428	s	357	The Stolen Bacillus and Other Incidents	H. G. Wells	the stolen bacillus and other incidents h g wells
+1429	n	893	Despair's Last Journey	David Christie Murray	despairs last journey david christie murray despair s
+1430	n	479	Whirligigs	O. Henry	whirligigs o henry
+1431	f	409	Tarzan and the Jewels of Opar	Edgar Rice Burroughs	tarzan and the jewels of opar edgar rice burroughs
+1432	n	1771	Robert Elsmere	Humphry Ward	robert elsmere humphry ward
+1433	f	71	Vice in its Proper Shape	Anonymous	vice in its proper shape anonymous
+1434	f	292	Laboulaye's Fairy Book	Édouard Laboulaye	laboulayes fairy book edouard laboulaye s
+1435	p	326	The Robbers	Friedrich Schiller	the robbers friedrich schiller
+1436	n	323	Sketches by Seymour — Complete	Robert Seymour	sketches by seymour complete robert
+1437	f	509	The Arabian Nights Entertainments	Anonymous	the arabian nights entertainments anonymous
+1438	p	125	Poems 1817	John Keats	poems 1817 john keats
+1439	n	262	The Diary of a Nobody	George Grossmith	the diary of a nobody george grossmith
+1440	n	1313	Flower, Fruit, and Thorn Pieces	Jean Paul	flower fruit and thorn pieces jean paul
+1441	p	128	Nonsense Songs	Edward Lear	nonsense songs edward lear
+1442	p	313	The Divine Comedy by Dante, Illustrated, Paradise, Complete	Dante Alighieri	the divine comedy by dante illustrated paradise complete alighieri
+1443	a	536	Alroy	Benjamin Disraeli	alroy benjamin disraeli
+1444	n	54	The Heptameron of Margaret, Queen of Navarre	Queen Marguerite	the heptameron of margaret queen navarre marguerite
+1445	n	683	The Loyalist	James Francis Barrett	the loyalist james francis barrett
+1446	a	1106	Roughing It in the Bush	Susanna Moodie	roughing it in the bush susanna moodie
+1447	p	35	Apocolocyntosis	Lucius Annaeus Seneca	apocolocyntosis lucius annaeus seneca
+1448	p	95	The Wind Among the Reeds	W. B. Yeats	the wind among reeds w b yeats
+1449	a	243	The Rainy Day Railroad War	Holman Day	the rainy day railroad war holman
+1450	m	710	The Beetle	Richard Marsh	the beetle richard marsh
+1451	c	374	Lucy Maud Montgomery Short Stories, 1896 to 1901	L. M. Montgomery	lucy maud montgomery short stories 1896 to 1901 l m
+1452	f	819	Spare Hours	John Brown	spare hours john brown
+1453	f	1222	Wagner, the Wehr-Wolf	George W. M. Reynolds	wagner the wehr wolf george w m reynolds
+1454	s	73	The Colour Out of Space	H. P. Lovecraft	the colour out of space h p lovecraft
+1455	n	747	The Candidate	Joseph A. Altsheler	the candidate joseph a altsheler
+1456	c	343	Uncle Sam's Boys in the Ranks	H. Irving Hancock	uncle sams boys in the ranks h irving hancock sam s
+1457	n	104	The Lifted Veil	George Eliot	the lifted veil george eliot
+1458	c	351	Uncle Sam's Boys as Lieutenants	H. Irving Hancock	uncle sams boys as lieutenants h irving hancock sam s
+1459	f	89	Stories of Robin Hood	Bertha E. Bush	stories of robin hood bertha e bush
+1460	f	43	The Fairy Books of Andrew Lang	Andrew Lang	the fairy books of andrew lang
+1461	p	1371	Divine Comedy, Cary's Translation, Complete	Dante Alighieri	divine comedy carys translation complete dante alighieri cary s
+1462	a	353	The Grain Ship	Morgan Robertson	the grain ship morgan robertson
+1463	a	74	Youth, a Narrative	Joseph Conrad	youth a narrative joseph conrad
+1464	c	249	The Carpenter's Daughter	Susan Warner	the carpenters daughter susan warner carpenter s
+1465	a	1103	This Country of Ours	H. E. Marshall	this country of ours h e marshall
+1466	n	1179	The Financier	Theodore Dreiser	the financier theodore dreiser
+1467	p	879	Imaginary Conversations and Poems	Walter Savage Landor	imaginary conversations and poems walter savage landor
+1468	n	699	Cruel as the Grave	Emma Dorothy Eliza Nevitte Southworth	cruel as the grave emma dorothy eliza nevitte southworth
+1469	n	367	The Madigans	Miriam Michelson	the madigans miriam michelson
+1470	n	389	The Watchers of the Trails	Charles G. D. Roberts	the watchers of trails charles g d roberts
+1471	n	508	A Black Adonis	Linn Boyd Porter	a black adonis linn boyd porter
+1472	m	272	The Club of Queer Trades	G. K. Chesterton	the club of queer trades g k chesterton
+1473	n	368	The Fifth Queen Crowned	Ford Madox Ford	the fifth queen crowned ford madox
+1474	c	346	Uncle Sam's Boys as Sergeants	H. Irving Hancock	uncle sams boys as sergeants h irving hancock sam s
+1475	f	279	The Heroes	Charles Kingsley	the heroes charles kingsley
+1476	n	443	The Darling and Other Stories	Anton Pavlovich Chekhov	the darling and other stories anton pavlovich chekhov
+1477	n	761	The Rise of Silas Lapham	William Dean Howells	the rise of silas lapham william dean howells
+1478	n	259	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray	vc a chronicle of castle barfield and the crimea david christie murray
+1479	p	102	The Hairy Ape	Eugene O'Neill	the hairy ape eugene oneill o neill
+1480	f	391	Sindbad the Sailor, & Other Stories from the Arabian Nights	Anonymous	sindbad the sailor other stories from arabian nights anonymous
+1481	a	917	White Jacket	Herman Melville	white jacket herman melville
+1482	a	281	Love of Life, and Other Stories	Jack London	love of life and other stories jack london
+1483	f	391	The Beasts of Tarzan	Edgar Rice Burroughs	the beasts of tarzan edgar rice burroughs
+1484	c	566	Historic Boys	Elbridge S. Brooks	historic boys elbridge s brooks
+1485	p	177	The Secrets of the Self (Asrar-i Khudi) — A Philosophical Poem	Muhammad Iqbal	the secrets of self asrar i khudi a philosophical poem muhammad iqbal
+1486	f	270	Old Greek Stories	James Baldwin	old greek stories james baldwin
+1487	n	484	Recollections	David Christie Murray	recollections david christie murray
+1488	c	432	Eight Cousins	Louisa May Alcott	eight cousins louisa may alcott
+1489	m	339	The Rover Boys on the Farm	Edward Stratemeyer	the rover boys on farm edward stratemeyer
+1490	f	880	Norse mythology	Rasmus Björn Anderson	norse mythology rasmus bjorn anderson
+1491	f	777	The Life and Letters of Lewis Carroll (Rev. C. L. Dodgson)	Stuart Dodgson Collingwood	the life and letters of lewis carroll rev c l dodgson stuart collingwood
+1492	f	535	The Story Girl	L. M. Montgomery	the story girl l m montgomery
+1493	c	415	Betty Wales, Senior	Edith K. Dunton	betty wales senior edith k dunton
+1494	n	336	Bel Ami	Guy de Maupassant	bel ami guy de maupassant
+1495	p	45	The Madman	Kahlil Gibran	the madman kahlil gibran
+1496	f	182	Davy and the Goblin	Charles E. Carryl	davy and the goblin charles e carryl
+1497	a	1087	The Buccaneer	S. C. Hall	the buccaneer s c hall
+1498	f	573	Bantu Beliefs and Magic	C. W. Hobley	bantu beliefs and magic c w hobley
+1499	c	239	The Flight of Pony Baker	William Dean Howells	the flight of pony baker william dean howells
+1500	a	355	Dave Darrin on Mediterranean Service	H. Irving Hancock	dave darrin on mediterranean service h irving hancock
+1501	n	384	Love, and Other Stories	Anton Pavlovich Chekhov	love and other stories anton pavlovich chekhov
+1502	c	425	Further Chronicles of Avonlea	L. M. Montgomery	further chronicles of avonlea l m montgomery
+1503	a	1071	The Expedition to Borneo of H.M.S. Dido	Henry Keppel	the expedition to borneo of h m s dido henry keppel
+1504	p	622	Play-Making	William Archer	play making william archer
+1505	f	75	The Sleeping Beauty	C. S. Evans	the sleeping beauty c s evans
+1506	f	319	Mighty Mikko	Parker Fillmore	mighty mikko parker fillmore
+1507	c	271	The Great Big Treasury of Beatrix Potter	Beatrix Potter	the great big treasury of beatrix potter
+1508	c	548	Rose in Bloom	Louisa May Alcott	rose in bloom louisa may alcott
+1509	n	20	Mrs Dalloway in Bond Street	Virginia Woolf	mrs dalloway in bond street virginia woolf
+1510	c	446	Five Little Peppers and How They Grew	Margaret Sidney	five little peppers and how they grew margaret sidney
+1511	p	276	Poems by Currer, Ellis, and Acton Bell	Charlotte Brontë	poems by currer ellis and acton bell charlotte bronte
+1512	f	617	The Literature of the Ancient Egyptians	E. A. Wallis Budge	the literature of ancient egyptians e a wallis budge
+1513	a	1232	The Vicomte de Bragelonne	Alexandre Dumas	the vicomte de bragelonne alexandre dumas
+1514	n	413	The Horse-Stealers and Other Stories	Anton Pavlovich Chekhov	the horse stealers and other stories anton pavlovich chekhov
+1515	a	250	A Negro Explorer at the North Pole	Matthew Alexander Henson	a negro explorer at the north pole matthew alexander henson
+1516	n	304	A Woman for Mayor	Helen M. Winslow	a woman for mayor helen m winslow
+1517	n	394	Sixes and Sevens	O. Henry	sixes and sevens o henry
+1518	a	391	The Little White Bird	J. M. Barrie	the little white bird j m barrie
+1519	a	601	Doom Castle	Neil Munro	doom castle neil munro
+1520	n	316	Mr. Opp	Alice Caldwell Hegan Rice	mr opp alice caldwell hegan rice
+1521	n	1522	The Small House at Allington	Anthony Trollope	the small house at allington anthony trollope
+1522	n	887	Blow The Man Down	Holman Day	blow the man down holman day
+1523	a	259	The Last of the Legions and Other Tales of Long Ago	Arthur Conan Doyle	the last of legions and other tales long ago arthur conan doyle
+1524	p	464	Poems by William Cullen Bryant	William Cullen Bryant	poems by william cullen bryant
+1525	a	371	A Wounded Name	Charles King	a wounded name charles king
+1526	s	235	The Description of a New World, Called the Blazing-World	Margaret Cavendish Newcastle	the description of a new world called blazing margaret cavendish newcastle
+1527	m	1059	Uncle Silas	Joseph Sheridan Le Fanu	uncle silas joseph sheridan le fanu
+1528	p	311	Pride and Prejudice, a Play Founded on Jane Austen's Novel	Steele MacKaye	pride and prejudice a play founded on jane austens novel steele mackaye austen s
+1529	f	604	Omens and Superstitions of Southern India	Edgar Thurston	omens and superstitions of southern india edgar thurston
+1530	m	372	The Red Triangle	Arthur Morrison	the red triangle arthur morrison
+1531	f	249	Vathek	William Beckford	vathek william beckford
+1532	p	336	Indian Poetry	Edwin Arnold	indian poetry edwin arnold
+1533	f	1082	Indian Myth and Legend	Donald A. Mackenzie	indian myth and legend donald a mackenzie
+1534	a	728	Redburn. His First Voyage	Herman Melville	redburn his first voyage herman melville
+1535	s	713	The Tunnel Thru the Air	William D. Gann	the tunnel thru air william d gann
+1536	s	181	The Poison Belt	Arthur Conan Doyle	the poison belt arthur conan doyle
+1537	a	612	Robinson Crusoe	Daniel Defoe	robinson crusoe daniel defoe
+1538	c	169	The Doers	William John Hopkins	the doers william john hopkins
+1539	c	448	Frank Merriwell's Son	Burt L. Standish	frank merriwells son burt l standish merriwell s
+1540	n	633	The Message	A. J. Dawson	the message a j dawson
+1541	n	1089	The Monastery	Walter Scott	the monastery walter scott
+1542	p	179	Ancient Ballads and Legends of Hindustan	Toru Dutt	ancient ballads and legends of hindustan toru dutt
+1543	a	634	The Adventures of Huckleberry Finn (Tom Sawyer's Comrade)	Mark Twain	the adventures of huckleberry finn tom sawyers comrade mark twain sawyer s
+1544	f	217	Montezuma's Castle, and Other Weird Tales	Charles B. Cory	montezumas castle and other weird tales charles b cory montezuma s
+1545	p	1267	The Lusiad	Luís de Camões	the lusiad luis de camoes
+1546	p	197	The Man from Snowy River	A. B. Paterson	the man from snowy river a b paterson
+1547	f	94	The Were-Wolf	Clemence Housman	the were wolf clemence housman
+1548	n	486	Aladdin of London	Max Pemberton	aladdin of london max pemberton
+1549	n	437	The Coast of Bohemia	William Dean Howells	the coast of bohemia william dean howells
+1550	n	410	Flappers and Philosophers	F. Scott Fitzgerald	flappers and philosophers f scott fitzgerald
+1551	p	212	Major Barbara	Bernard Shaw	major barbara bernard shaw
+1552	p	1671	The Complete Plays of Gilbert and Sullivan	Arthur Sullivan	the complete plays of gilbert and sullivan arthur
+1553	n	467	A Romantic Young Lady	Robert Grant	a romantic young lady robert grant
+1554	n	284	A Tale of a Tub	Jonathan Swift	a tale of tub jonathan swift
+1555	p	208	Aeschylus' Prometheus Bound and the Seven Against Thebes	Aeschylus	aeschylus prometheus bound and the seven against thebes
+1556	n	388	The £1,000,000 Bank-note, and Other New Stories	Mark Twain	the 1 000 bank note and other new stories mark twain
+1557	f	293	Dick, Marjorie and Fidge	G. E. Farrow	dick marjorie and fidge g e farrow
+1558	p	973	Greek tragedy	Gilbert Norwood	greek tragedy gilbert norwood
+1559	f	775	The Myths of the North American Indians	Lewis Spence	the myths of north american indians lewis spence
+1560	c	785	Operas Every Child Should Know	Mary Schell Hoke Bacon	operas every child should know mary schell hoke bacon
+1561	p	346	Wilhelm Tell	Friedrich Schiller	wilhelm tell friedrich schiller
+1562	p	221	Poems of the Past and the Present	Thomas Hardy	poems of the past and present thomas hardy
+1563	f	417	Sylvie and Bruno	Lewis Carroll	sylvie and bruno lewis carroll
+1564	n	410	At the Sign of the Jack O'Lantern	Myrtle Reed	at the sign of jack olantern myrtle reed o lantern
+1565	p	391	Divine Comedy, Longfellow's Translation, Paradise	Dante Alighieri	divine comedy longfellows translation paradise dante alighieri longfellow s
+1566	a	524	Beasts, Men and Gods	Ferdynand Antoni Ossendowski	beasts men and gods ferdynand antoni ossendowski
+1567	c	331	The Nicest Girl in the School	Angela Brazil	the nicest girl in school angela brazil
+1568	n	1292	The Goose Man	Jakob Wassermann	the goose man jakob wassermann
+1569	p	254	Seven Short Plays	Lady Gregory	seven short plays lady gregory
+1570	n	369	The Forged Coupon, and Other Stories	Leo Tolstoy	the forged coupon and other stories leo tolstoy
+1571	p	168	Justice	John Galsworthy	justice john galsworthy
+1572	p	142	The Frogs	Aristophanes	the frogs aristophanes
+1573	f	993	Zanoni	Edward Bulwer Lytton Lytton	zanoni edward bulwer lytton
+1574	a	1981	The Adventures of Peregrine Pickle	T. Smollett	the adventures of peregrine pickle t smollett
+1575	p	705	Back to Methuselah	Bernard Shaw	back to methuselah bernard shaw
+1576	m	881	The Dead Secret	Wilkie Collins	the dead secret wilkie collins
+1577	p	467	Nathan the Wise	Gotthold Ephraim Lessing	nathan the wise gotthold ephraim lessing
+1578	n	468	The Blithedale Romance	Nathaniel Hawthorne	the blithedale romance nathaniel hawthorne
+1579	m	519	The Jewel of Seven Stars	Bram Stoker	the jewel of seven stars bram stoker
+1580	f	131	The Babylonian Legends of the Creation	E. A. Wallis Budge	the babylonian legends of creation e a wallis budge
+1581	n	111	The Man That Corrupted Hadleyburg	Mark Twain	the man that corrupted hadleyburg mark twain
+1582	c	719	The Border Watch	Joseph A. Altsheler	the border watch joseph a altsheler
+1583	n	761	The Man That Corrupted Hadleyburg, and Other Stories	Mark Twain	the man that corrupted hadleyburg and other stories mark twain
+1584	c	401	Chronicles of Avonlea	L. M. Montgomery	chronicles of avonlea l m montgomery
+1585	f	130	Peter Pan in Kensington Gardens	J. M. Barrie	peter pan in kensington gardens j m barrie
+1586	p	254	The Patriotic Poems of Walt Whitman	Walt Whitman	the patriotic poems of walt whitman
+1587	m	241	The Black Wolf Pack	Daniel Carter Beard	the black wolf pack daniel carter beard
+1588	f	339	Uncle Remus, His Songs and His Sayings	Joel Chandler Harris	uncle remus his songs and sayings joel chandler harris
+1589	n	573	The Job	Sinclair Lewis	the job sinclair lewis
+1590	m	459	Arsène Lupin	Maurice Leblanc	arsene lupin maurice leblanc
+1591	a	322	First Through the Grand Canyon	John Wesley Powell	first through the grand canyon john wesley powell
+1592	n	334	Stanford Stories	Charles K. Field	stanford stories charles k field
+1593	p	268	Tales of a Wayside Inn	Henry Wadsworth Longfellow	tales of a wayside inn henry wadsworth longfellow
+1594	m	876	Caleb Williams	William Godwin	caleb williams william godwin
+1595	n	373	Under the Greenwood Tree	Thomas Hardy	under the greenwood tree thomas hardy
+1596	p	1252	The Beginnings of Poetry	Francis Barton Gummere	the beginnings of poetry francis barton gummere
+1597	f	555	Old Mackinaw	W. P. Strickland	old mackinaw w p strickland
+1598	a	462	Among the Pines	James R. Gilmore	among the pines james r gilmore
+1599	n	969	The Amazing Marriage — Complete	George Meredith	the amazing marriage complete george meredith
+1600	p	264	The Winter's Tale	William Shakespeare	the winters tale william shakespeare winter s
+1601	c	105	Raggedy Ann stories	Johnny Gruelle	raggedy ann stories johnny gruelle
+1602	a	459	The Story of the Barbary Corsairs	Stanley Lane-Poole	the story of barbary corsairs stanley lane poole
+1603	p	39	The Baby's Bouquet	Walter Crane	the babys bouquet walter crane baby s
+1604	n	298	Sketches	Benjamin Disraeli	sketches benjamin disraeli
+1605	n	397	Old Ebenezer	Opie Percival Read	old ebenezer opie percival read
+1606	c	338	Ten Boys from History	Kate Dickinson Sweetser	ten boys from history kate dickinson sweetser
+1607	p	99	Fruit-Gathering	Rabindranath Tagore	fruit gathering rabindranath tagore
+1608	a	514	While the Billy Boils	Henry Lawson	while the billy boils henry lawson
+1609	n	217	The Love Affairs of an Old Maid	Lilian Bell	the love affairs of an old maid lilian bell
+1610	a	694	Due West	Maturin M. Ballou	due west maturin m ballou
+1611	c	530	Reels and Spindles	Evelyn Raymond	reels and spindles evelyn raymond
+1612	f	951	Gypsy folk-tales	Francis Hindes Groome	gypsy folk tales francis hindes groome
+1613	a	565	John Gayther's Garden and the Stories Told Therein	Frank R. Stockton	john gaythers garden and the stories told therein frank r stockton gayther s
+1614	c	562	Nobody's Boy (Sans Famille)	Hector Malot	nobodys boy sans famille hector malot nobody s
+1615	n	420	Eugenie Grandet	Honoré de Balzac	eugenie grandet honore de balzac
+1616	c	179	Aunt Madge's Story	Sophie May	aunt madges story sophie may madge s
+1617	n	1470	The Heart of Mid-Lothian, Complete	Walter Scott	the heart of mid lothian complete walter scott
+1618	f	80	The Popol Vuh	Lewis Spence	the popol vuh lewis spence
+1619	a	295	Ben Comee	M. J. Canavan	ben comee m j canavan
+1620	p	225	Enthusiasm and Other Poems	Susanna Moodie	enthusiasm and other poems susanna moodie
+1621	n	1303	Doctor Thorne	Anthony Trollope	doctor thorne anthony trollope
+1622	c	487	Under the Lilacs	Louisa May Alcott	under the lilacs louisa may alcott
+1623	c	313	Winning His Way	Charles Carleton Coffin	winning his way charles carleton coffin
+1624	p	384	Four Plays of Aeschylus	Aeschylus	four plays of aeschylus
+1625	c	91	The Biography of a Grizzly	Ernest Thompson Seton	the biography of a grizzly ernest thompson seton
+1626	m	609	Children of the Whirlwind	Leroy Scott	children of the whirlwind leroy scott
+1627	n	388	Hunger	Knut Hamsun	hunger knut hamsun
+1628	p	1619	The Sonnets, Triumphs, and Other Poems of Petrarch	Francesco Petrarca	the sonnets triumphs and other poems of petrarch francesco petrarca
+1629	a	167	Crossing the Plains, Days of '57	Wm. Audley Maxwell	crossing the plains days of 57 wm audley maxwell
+1630	n	874	Ninety-Three	Victor Hugo	ninety three victor hugo
+1631	f	621	Gulliver's Travels	Jonathan Swift	gullivers travels jonathan swift gulliver s
+1632	n	310	Aunt Rachel	David Christie Murray	aunt rachel david christie murray
+1633	f	934	Myths & Legends of the Celtic Race	T. W. Rolleston	myths legends of the celtic race t w rolleston
+1634	n	2047	The Last Chronicle of Barset	Anthony Trollope	the last chronicle of barset anthony trollope
+1635	n	177	Jersey Street and Jersey Lane	H. C. Bunner	jersey street and lane h c bunner
+1636	m	723	The Leavenworth Case	Anna Katharine Green	the leavenworth case anna katharine green
+1637	p	379	Mary Stuart	Friedrich Schiller	mary stuart friedrich schiller
+1638	f	917	Myths of Greece and Rome	H. A. Guerber	myths of greece and rome h a guerber
+1639	f	285	Korean Fairy Tales	William Elliot Griffis	korean fairy tales william elliot griffis
+1640	p	24	The Wonderful "One-Hoss-Shay", and Other Poems	Oliver Wendell Holmes	the wonderful one hoss shay and other poems oliver wendell holmes
+1641	n	609	The Story of an African Farm	Olive Schreiner	the story of an african farm olive schreiner
+1642	p	197	Rubáiyát of Omar Khayyam, Rendered into English Verse	Omar Khayyam	rubaiyat of omar khayyam rendered into english verse
+1643	m	1754	Armadale	Wilkie Collins	armadale wilkie collins
+1644	m	232	The Old Stone House and Other Stories	Anna Katharine Green	the old stone house and other stories anna katharine green
+1645	n	314	Margaret Montfort	Laura Elizabeth Howe Richards	margaret montfort laura elizabeth howe richards
+1646	p	240	King Richard II	William Shakespeare	king richard ii william shakespeare
+1647	f	175	A Hundred Fables of La Fontaine	Jean de La Fontaine	a hundred fables of la fontaine jean de
+1648	f	984	Curious Facts in the History of Insects	Frank Cowan	curious facts in the history of insects frank cowan
+1649	n	342	The Ape, the Idiot & Other People	W. C. Morrow	the ape idiot other people w c morrow
+1650	a	1274	From Sea to Sea	Rudyard Kipling	from sea to rudyard kipling
+1651	f	749	Folklore as an Historical Science	George Laurence Gomme	folklore as an historical science george laurence gomme
+1652	p	182	The Congo, and Other Poems	Vachel Lindsay	the congo and other poems vachel lindsay
+1653	n	259	Literary Lapses	Stephen Leacock	literary lapses stephen leacock
+1654	c	538	Jack and Jill	Louisa May Alcott	jack and jill louisa may alcott
+1655	a	540	Cynthia's Chauffeur	Louis Tracy	cynthias chauffeur louis tracy cynthia s
+1656	p	485	Baudelaire	Charles Baudelaire	baudelaire charles
+1657	p	533	Shakespeare, Ben Jonson, Beaumont and Fletcher	Samuel Taylor Coleridge	shakespeare ben jonson beaumont and fletcher samuel taylor coleridge
+1658	p	1338	The Tragedies of Seneca	Lucius Annaeus Seneca	the tragedies of seneca lucius annaeus
+1659	a	572	Macaria	Augusta J. Evans	macaria augusta j evans
+1660	n	867	The Custom of the Country	Edith Wharton	the custom of country edith wharton
+1661	c	3	The Story of Miss Moppet	Beatrix Potter	the story of miss moppet beatrix potter
+1662	f	483	The Ball and the Cross	G. K. Chesterton	the ball and cross g k chesterton
+1663	p	228	The Princess	Alfred Tennyson Tennyson	the princess alfred tennyson
+1664	n	1008	Pierre	Herman Melville	pierre herman melville
+1665	p	229	Roister Doister	Nicholas Udall	roister doister nicholas udall
+1666	n	240	Nathaniel Hawthorne	Nathaniel Hawthorne	nathaniel hawthorne
+1667	f	257	In Ghostly Japan	Lafcadio Hearn	in ghostly japan lafcadio hearn
+1668	n	363	The Mistress of Shenstone	Florence L. Barclay	the mistress of shenstone florence l barclay
+1669	a	210	The Land of Little Rain	Mary Austin	the land of little rain mary austin
+1670	p	307	The Defence of Guenevere and Other Poems	William Morris	the defence of guenevere and other poems william morris
+1671	p	595	Tales from Shakespeare	Charles Lamb	tales from shakespeare charles lamb
+1672	f	60	Eirik the Red's Saga	John Sephton	eirik the reds saga john sephton red s
+1673	s	606	A Voyage to Arcturus	David Lindsay	a voyage to arcturus david lindsay
+1674	f	432	The Story of the Amulet	E. Nesbit	the story of amulet e nesbit
+1675	a	328	The Surprising Adventures of Baron Munchausen	Rudolf Erich Raspe	the surprising adventures of baron munchausen rudolf erich raspe
+1676	f	803	The World's Sixteen Crucified Saviors	Kersey Graves	the worlds sixteen crucified saviors kersey graves world s
+1677	n	1645	No Name	Wilkie Collins	no name wilkie collins
+1678	a	260	Tam O' the Scoots	Edgar Wallace	tam o the scoots edgar wallace
+1679	s	643	From the Earth to the Moon, Direct in Ninety-Seven Hours and Twenty Minutes	Jules Verne	from the earth to moon direct in ninety seven hours and twenty minutes jules verne
+1680	a	763	The Oregon Trail	Francis Parkman	the oregon trail francis parkman
+1681	a	463	Daniel Boone	John S. C. Abbott	daniel boone john s c abbott
+1682	n	399	The Cossacks	Leo Tolstoy	the cossacks leo tolstoy
+1683	p	336	Adonais	Percy Bysshe Shelley	adonais percy bysshe shelley
+1684	p	260	Battle-Pieces and Aspects of the War	Herman Melville	battle pieces and aspects of the war herman melville
+1685	s	492	The Sleeper Awakes	H. G. Wells	the sleeper awakes h g wells
+1686	f	2122	Bible Myths and Their Parallels in Other Religions	T. W. Doane	bible myths and their parallels in other religions t w doane
+1687	p	356	The Biglow Papers	James Russell Lowell	the biglow papers james russell lowell
+1688	f	361	The Magic World	E. Nesbit	the magic world e nesbit
+1689	s	57	The Hyborian Age	Robert E. Howard	the hyborian age robert e howard
+1690	p	136	Barrack-room ballads	Rudyard Kipling	barrack room ballads rudyard kipling
+1691	m	392	The Haunted Hotel	Wilkie Collins	the haunted hotel wilkie collins
+1692	n	84	Sarrasine	Honoré de Balzac	sarrasine honore de balzac
+1693	c	362	The Young Alaskans	Emerson Hough	the young alaskans emerson hough
+1694	a	1236	Ten Years Later	Alexandre Dumas	ten years later alexandre dumas
+1695	a	363	The Man of the Desert	Grace Livingston Hill	the man of desert grace livingston hill
+1696	n	445	The Snow-image, and Other Twice-told Tales	Nathaniel Hawthorne	the snow image and other twice told tales nathaniel hawthorne
+1697	c	419	Things To Make	Archibald Williams	things to make archibald williams
+1698	n	62	The Unknown Masterpiece	Honoré de Balzac	the unknown masterpiece honore de balzac
+1699	c	19	The Tale of Samuel Whiskers	Beatrix Potter	the tale of samuel whiskers beatrix potter
+1700	c	354	Boy Scouts on Hudson Bay	G. Harvey Ralphson	boy scouts on hudson bay g harvey ralphson
+1701	f	356	A Stable for Nightmares	Joseph Sheridan Le Fanu	a stable for nightmares joseph sheridan le fanu
+1702	n	1020	The Betrothed	Alessandro Manzoni	the betrothed alessandro manzoni
+1703	m	424	A Sicilian Romance	Ann Ward Radcliffe	a sicilian romance ann ward radcliffe
+1704	c	32	The Tale of Mr. Tod	Beatrix Potter	the tale of mr tod beatrix potter
+1705	n	433	Samantha Among the Brethren, Complete	Marietta Holley	samantha among the brethren complete marietta holley
+1706	a	432	The Pirate of Panama	William MacLeod Raine	the pirate of panama william macleod raine
+1707	f	119	Fables in Slang	George Ade	fables in slang george ade
+1708	n	247	When Patty Went to College	Jean Webster	when patty went to college jean webster
+1709	c	377	The Phantom of the River	Edward Sylvester Ellis	the phantom of river edward sylvester ellis
+1710	p	604	The Carmina of Caius Valerius Catullus	Gaius Valerius Catullus	the carmina of caius valerius catullus gaius
+1711	c	466	Camp-fire and Wigwam	Edward Sylvester Ellis	camp fire and wigwam edward sylvester ellis
+1712	f	914	Folk-Lore of West and Mid-Wales	Jonathan Ceredig Davies	folk lore of west and mid wales jonathan ceredig davies
+1713	p	145	The Beggar's Opera	John Gay	the beggars opera john gay beggar s
+1714	f	946	The Story of Burnt Njal	George Webbe Dasent	the story of burnt njal george webbe dasent
+1715	c	327	Swept Out to Sea	W. Bert Foster	swept out to sea w bert foster
+1716	p	70	Poems	Wilfred Owen	poems wilfred owen
+1717	n	772	Tales and Stories	Mary Wollstonecraft Shelley	tales and stories mary wollstonecraft shelley
+1718	c	653	Anecdotes of the Habits and Instinct of Animals	R. Lee	anecdotes of the habits and instinct animals r lee
+1719	p	271	The Rivals	Richard Brinsley Sheridan	the rivals richard brinsley sheridan
+1720	f	649	Russian Folk-Tales	A. N. Afanas'ev	russian folk tales a n afanasev afanas ev
+1721	p	558	The Autocrat of the Breakfast-Table	Oliver Wendell Holmes	the autocrat of breakfast table oliver wendell holmes
+1722	n	924	L'Assommoir	Émile Zola	lassommoir emile zola l assommoir
+1723	p	149	Poems by Emily Dickinson, Third Series	Emily Dickinson	poems by emily dickinson third series
+1724	m	397	The Escape of Mr. Trimm	Irvin S. Cobb	the escape of mr trimm irvin s cobb
+1725	n	370	The Europeans	Henry James	the europeans henry james
+1726	f	341	The Lair of the White Worm	Bram Stoker	the lair of white worm bram stoker
+1727	p	520	William Morris	Elisabeth Luther Cary	william morris elisabeth luther cary
+1728	n	454	The Witch, and Other Stories	Anton Pavlovich Chekhov	the witch and other stories anton pavlovich chekhov
+1729	n	46	Mr. Bennett and Mrs. Brown	Virginia Woolf	mr bennett and mrs brown virginia woolf
+1730	a	148	The Woman with a Stone Heart	O. W. Coursey	the woman with a stone heart o w coursey
+1731	p	292	In The Yule-Log Glow, Book IV	Harrison S. Morris	in the yule log glow book iv harrison s morris
+1732	n	825	Otherwise Phyllis	Meredith Nicholson	otherwise phyllis meredith nicholson
+1733	a	1372	The Knights of the Cross, Or, Krzyzacy	Henryk Sienkiewicz	the knights of cross or krzyzacy henryk sienkiewicz
+1734	n	390	Cabbages and Kings	O. Henry	cabbages and kings o henry
+1735	n	912	Molly Bawn	Duchess	molly bawn duchess
+1736	f	595	A Book of Myths	Jean Lang	a book of myths jean lang
+1737	c	402	Right End Emerson	Ralph Henry Barbour	right end emerson ralph henry barbour
+1738	a	362	The Pirates of Panama	A. O. Exquemelin	the pirates of panama a o exquemelin
+1739	a	872	Among Cannibals	Carl Lumholtz	among cannibals carl lumholtz
+1740	p	53	Hero and Leander	Christopher Marlowe	hero and leander christopher marlowe
+1741	a	159	The Isle Of Pines (1668)	Henry Neville	the isle of pines 1668 henry neville
+1742	n	489	The Scarlet Feather	Houghton Townley	the scarlet feather houghton townley
+1743	f	274	Nine Unlikely Tales	E. Nesbit	nine unlikely tales e nesbit
+1744	a	45	The Adventures of Tom Sawyer, Part 1.	Mark Twain	the adventures of tom sawyer part 1 mark twain
+1745	p	71	Poems of William Blake	William Blake	poems of william blake
+1746	m	406	The Motor Pirate	G. Sidney Paternoster	the motor pirate g sidney paternoster
+1747	c	879	The Boy's Playbook of Science	John Henry Pepper	the boys playbook of science john henry pepper boy s
+1748	a	464	An Explorer's Adventures in Tibet	Arnold Henry Savage Landor	an explorers adventures in tibet arnold henry savage landor explorer s
+1749	c	351	The Blue Birds' Winter Nest	Lillian Elizabeth Roy	the blue birds winter nest lillian elizabeth roy
+1750	p	329	The House of Atreus	Aeschylus	the house of atreus aeschylus
+1751	c	97	Sara Crewe	Frances Hodgson Burnett	sara crewe frances hodgson burnett
+1752	n	481	The Black Tulip	Alexandre Dumas	the black tulip alexandre dumas
+1753	p	107	Jack the Giant Killer	Percival Leigh	jack the giant killer percival leigh
+1754	f	614	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood	travels and adventures of little baron trump his wonderful dog bulger ingersoll lockwood
+1755	n	247	Behind a Mask	Louisa May Alcott	behind a mask louisa may alcott
+1756	f	207	Ting-a-ling	Frank R. Stockton	ting a ling frank r stockton
+1757	m	465	The Flaming Jewel	Robert W. Chambers	the flaming jewel robert w chambers
+1758	n	264	A Sentimental Journey Through France and Italy	Laurence Sterne	a sentimental journey through france and italy laurence sterne
+1759	n	664	Salammbo	Gustave Flaubert	salammbo gustave flaubert
+1760	n	1227	The Golden Bowl — Complete	Henry James	the golden bowl complete henry james
+1761	n	878	The Odd Women	George Gissing	the odd women george gissing
+1762	c	304	Fame and Fortune	Horatio Alger	fame and fortune horatio alger
+1763	n	1060	The Exemplary Novels of Cervantes	Miguel de Cervantes Saavedra	the exemplary novels of cervantes miguel de saavedra
+1764	a	363	The Strange Adventures of Mr. Middleton	Wardon Allan Curtis	the strange adventures of mr middleton wardon allan curtis
+1765	p	145	Sir P.S.	Philip Sidney	sir p s philip sidney
+1766	n	1865	Can You Forgive Her?	Anthony Trollope	can you forgive her anthony trollope
+1767	p	321	The Merry Wives of Windsor	William Shakespeare	the merry wives of windsor william shakespeare
+1768	f	392	Fairy Tales of the Slav Peasants and Herdsmen	Alexander Chodzko	fairy tales of the slav peasants and herdsmen alexander chodzko
+1769	f	183	The Life and Adventures of Santa Claus	L. Frank Baum	the life and adventures of santa claus l frank baum
+1770	m	664	That Affair Next Door	Anna Katharine Green	that affair next door anna katharine green
+1771	a	427	The Romance of a Mummy and Egypt	Théophile Gautier	the romance of a mummy and egypt theophile gautier
+1772	n	322	Baboo Jabberjee, B.A.	F. Anstey	baboo jabberjee b a f anstey
+1773	p	613	The Temple of Nature	Erasmus Darwin	the temple of nature erasmus darwin
+1774	n	325	The uncalled	Paul Laurence Dunbar	the uncalled paul laurence dunbar
+1775	f	179	Wigwam Evenings	Charles A. Eastman	wigwam evenings charles a eastman
+1776	n	650	Trilby	George Du Maurier	trilby george du maurier
+1777	f	989	The Aquarian Gospel of Jesus the Christ	Levi	the aquarian gospel of jesus christ levi
+1778	n	792	The Bride of Lammermoor	Walter Scott	the bride of lammermoor walter scott
+1783	n	192	Zadig	Voltaire	zadig voltaire
+1785	c	10	The Tale of Timmy Tiptoes	Beatrix Potter	the tale of timmy tiptoes beatrix potter
+1786	f	68	Little Wizard Stories of Oz	L. Frank Baum	little wizard stories of oz l frank baum
+1789	p	345	King Richard III	William Shakespeare	king richard iii william shakespeare
+1790	f	9	The Tale of Johnny Town-Mouse	Beatrix Potter	the tale of johnny town mouse beatrix potter
