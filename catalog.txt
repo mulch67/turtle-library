@@ -10,7 +10,7 @@
 10	f	372	Aesop's Fables	Aesop	aesops fables aesop s
 11	a	415	Treasure Island	Robert Louis Stevenson	treasure island robert louis stevenson
 12	a	474	Kidnapped	Robert Louis Stevenson	kidnapped robert louis stevenson
-13	m	152	The strange case of Dr. Jekyll and Mr. Hyde	Robert Louis Stevenson	the strange case of dr jekyll and mr hyde robert louis stevenson
+13	m	152	The Strange Case of Dr. Jekyll and Mr. Hyde	Robert Louis Stevenson	the strange case of dr jekyll and mr hyde robert louis stevenson
 14	a	641	The Life and Adventures of Robinson Crusoe	Daniel Defoe	the life and adventures of robinson crusoe daniel defoe
 15	a	1366	Moby Dick	Herman Melville	moby dick herman melville
 16	a	423	Around the World in Eighty Days	Jules Verne	around the world in eighty days jules verne
@@ -154,5 +154,57 @@
 154	n	1944	Middlemarch	George Eliot	middlemarch george eliot
 155	n	420	Silas Marner	George Eliot	silas marner george eliot
 156	n	884	Far from the Madding Crowd	Thomas Hardy	far from the madding crowd thomas hardy
-157	n	941	Tess of the d'Urbervilles	Thomas Hardy	tess of the durbervilles thomas hardy d urbervilles
+157	n	941	Tess of the D'Urbervilles	Thomas Hardy	tess of the durbervilles thomas hardy d urbervilles
 158	n	527	The Scarlet Letter	Nathaniel Hawthorne	the scarlet letter nathaniel hawthorne
+159	n	3743	Les Misérables	Victor Hugo	les miserables victor hugo
+160	n	1610	Notre-Dame de Paris	Victor Hugo	notre dame de paris victor hugo
+161	n	3695	War and Peace	Leo Tolstoy	war and peace leo tolstoy
+162	n	2239	Anna Karenina	Leo Tolstoy	anna karenina leo tolstoy
+163	n	1235	Crime and Punishment	Fyodor Dostoyevsky	crime and punishment fyodor dostoyevsky
+164	n	2102	The Brothers Karamazov	Fyodor Dostoyevsky	the brothers karamazov fyodor dostoyevsky
+165	n	699	White Nights, and Other Stories	Fyodor Dostoyevsky	white nights and other stories fyodor dostoyevsky
+166	n	637	The Age of Innocence	Edith Wharton	the age of innocence edith wharton
+167	n	207	Ethan Frome	Edith Wharton	ethan frome edith wharton
+168	n	310	The Great Gatsby	F. Scott Fitzgerald	the great gatsby f scott fitzgerald
+169	n	414	Dubliners	James Joyce	dubliners james joyce
+170	n	405	Three Men in a Boat (to Say Nothing of the Dog)	Jerome K. Jerome	three men in a boat to say nothing of the dog jerome k
+171	n	2469	Don Quixote	Miguel de Cervantes Saavedra	don quixote miguel de cervantes saavedra
+172	n	650	Walden, and On The Duty Of Civil Disobedience	Henry David Thoreau	walden and on the duty of civil disobedience henry david thoreau
+173	p	179	A Midsummer Night's Dream	William Shakespeare	a midsummer nights dream william shakespeare night s
+174	p	200	The Tempest	William Shakespeare	the tempest william shakespeare
+175	p	275	Romeo and Juliet	William Shakespeare	romeo and juliet william shakespeare
+176	p	343	Hamlet	William Shakespeare	hamlet william shakespeare
+177	p	213	Macbeth	William Shakespeare	macbeth william shakespeare
+178	p	227	Twelfth Night	William Shakespeare	twelfth night william shakespeare
+179	p	205	The Importance of Being Earnest	Oscar Wilde	the importance of being earnest oscar wilde
+180	p	215	Pygmalion	Bernard Shaw	pygmalion bernard shaw
+181	p	456	Cyrano de Bergerac	Edmond Rostand	cyrano de bergerac edmond rostand
+182	p	1104	Leaves of Grass	Walt Whitman	leaves of grass walt whitman
+183	p	453	Poems by Emily Dickinson, Three Series, Complete	Emily Dickinson	poems by emily dickinson three series complete
+184	p	39	The Rime of the Ancient Mariner	Samuel Taylor Coleridge	the rime of ancient mariner samuel taylor coleridge
+185	p	130	The Rubaiyat of Omar Khayyam	Omar Khayyam	the rubaiyat of omar khayyam
+186	p	39	The Book of Nonsense	Edward Lear	the book of nonsense edward lear
+187	p	71	Songs of Innocence and of Experience	William Blake	songs of innocence and experience william blake
+188	p	89	Gitanjali	Rabindranath Tagore	gitanjali rabindranath tagore
+189	p	128	The Prophet	Kahlil Gibran	the prophet kahlil gibran
+190	p	691	Paradise Lost	John Milton	paradise lost john milton
+191	p	1178	Divine Comedy, Longfellow's Translation, Complete	Dante Alighieri	divine comedy longfellows translation complete dante alighieri longfellow s
+192	p	455	Faust [part 1]. Translated Into English in the Original Metres	Johann Wolfgang von Goethe	faust part 1 translated into english in the original metres johann wolfgang von goethe
+193	w	720	The Odyssey	Homer	the odyssey homer
+194	w	1135	The Iliad	Homer	the iliad homer
+195	w	2076	Bulfinch's Mythology	Thomas Bulfinch	bulfinchs mythology thomas bulfinch s
+196	w	891	The Metamorphoses of Ovid, Books I-VII	Ovid	the metamorphoses of ovid books i vii
+197	w	496	The Younger Edda	Snorri Sturluson	the younger edda snorri sturluson
+198	w	429	Beowulf	J. Lesslie Hall	beowulf j lesslie hall
+199	w	418	Meditations	Emperor of Rome Marcus Aurelius	meditations emperor of rome marcus aurelius
+200	w	1351	The Republic	Plato	the republic plato
+201	w	70	The Tao Teh King, or the Tao and its Characteristics	Laozi	the tao teh king or and its characteristics laozi
+202	w	341	The Art of War	Sunzi	the art of war sunzi
+203	w	113	The Book of Tea	Kakuzo Okakura	the book of tea kakuzo okakura
+204	w	994	On the Origin of Species By Means of Natural Selection	Charles Darwin	on the origin of species by means natural selection charles darwin
+205	w	1217	The Voyage of the Beagle	Charles Darwin	the voyage of beagle charles darwin
+206	w	1240	The Story of the Heavens	Robert S. Ball	the story of heavens robert s ball
+207	w	433	Astronomy for Amateurs	Camille Flammarion	astronomy for amateurs camille flammarion
+208	w	312	Astronomy with an Opera-Glass	Garrett Putman Serviss	astronomy with an opera glass garrett putman serviss
+209	w	426	The Life of the Spider	Jean-Henri Fabre	the life of spider jean henri fabre
+210	w	231	The Chemical History of a Candle	Michael Faraday	the chemical history of a candle michael faraday
