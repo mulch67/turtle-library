@@ -1714,8 +1714,219 @@
 1776	n	650	Trilby	George Du Maurier	trilby george du maurier
 1777	f	989	The Aquarian Gospel of Jesus the Christ	Levi	the aquarian gospel of jesus christ levi
 1778	n	792	The Bride of Lammermoor	Walter Scott	the bride of lammermoor walter scott
+1779	f	903	The Gods of Mexico	Lewis Spence	the gods of mexico lewis spence
+1780	n	1198	The Octopus	Frank Norris	the octopus frank norris
+1781	a	862	The Fortunate Mistress (Parts 1 and 2)	Daniel Defoe	the fortunate mistress parts 1 and 2 daniel defoe
+1782	a	667	Omoo	Herman Melville	omoo herman melville
 1783	n	192	Zadig	Voltaire	zadig voltaire
+1784	m	539	The Green Rust	Edgar Wallace	the green rust edgar wallace
 1785	c	10	The Tale of Timmy Tiptoes	Beatrix Potter	the tale of timmy tiptoes beatrix potter
 1786	f	68	Little Wizard Stories of Oz	L. Frank Baum	little wizard stories of oz l frank baum
+1787	n	462	The Merry Men, and Other Tales and Fables	Robert Louis Stevenson	the merry men and other tales fables robert louis stevenson
+1788	f	636	Eric Brighteyes	H. Rider Haggard	eric brighteyes h rider haggard
 1789	p	345	King Richard III	William Shakespeare	king richard iii william shakespeare
 1790	f	9	The Tale of Johnny Town-Mouse	Beatrix Potter	the tale of johnny town mouse beatrix potter
+1791	c	373	Make or Break	Oliver Optic	make or break oliver optic
+1792	n	1002	Droll Stories — Complete	Honoré de Balzac	droll stories complete honore de balzac
+1793	c	184	Children's Books and Their Illustrators	Gleeson White	childrens books and their illustrators gleeson white children s
+1794	p	410	Ballads of Robin Hood and Other Outlaws	Frank Sidgwick	ballads of robin hood and other outlaws frank sidgwick
+1795	a	730	The Aztec Treasure-House	Thomas A. Janvier	the aztec treasure house thomas a janvier
+1796	f	270	The Improvement of Human Reason	Muhammad ibn 'Abd al-Malik Ibn Tufayl	the improvement of human reason muhammad ibn abd al malik tufayl
+1797	a	793	Scaramouche	Rafael Sabatini	scaramouche rafael sabatini
+1798	c	261	Carpentry for Boys	James Slough Zerbe	carpentry for boys james slough zerbe
+1799	n	596	The Regent's Daughter	Alexandre Dumas	the regents daughter alexandre dumas regent s
+1800	n	1580	Hung Lou Meng, Or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao	hung lou meng or the dream of red chamber a chinese novel book ii xueqin cao
+1801	m	278	Ghost Stories of an Antiquary Part 2	M. R. James	ghost stories of an antiquary part 2 m r james
+1802	m	174	A Thin Ghost and Others	M. R. James	a thin ghost and others m r james
+1803	m	201	A Warning to the Curious, and Other Ghost Stories	M. R. James	a warning to the curious and other ghost stories m r james
+1804	m	301	Carnacki, the Ghost Finder	William Hope Hodgson	carnacki the ghost finder william hope hodgson
+1805	m	312	The Ghost Pirates	William Hope Hodgson	the ghost pirates william hope hodgson
+1806	m	328	The Boats of the "Glen Carrig"	William Hope Hodgson	the boats of glen carrig william hope hodgson
+1807	m	149	Grim Tales	E. Nesbit	grim tales e nesbit
+1808	m	195	Black Spirits & White	Ralph Adams Cram	black spirits white ralph adams cram
+1809	m	77	Clarimonde	Théophile Gautier	clarimonde theophile gautier
+1810	m	83	The Jolly Corner	Henry James	the jolly corner henry james
+1811	m	558	Curious, if True	Elizabeth Cleghorn Gaskell	curious if true elizabeth cleghorn gaskell
+1812	m	102	The Parasite	Arthur Conan Doyle	the parasite arthur conan doyle
+1813	m	284	The Case of Charles Dexter Ward	H. P. Lovecraft	the case of charles dexter ward h p lovecraft
+1814	m	204	The Haunted Man and the Ghost's Bargain	Charles Dickens	the haunted man and ghosts bargain charles dickens ghost s
+1815	m	336	The Three Impostors	Arthur Machen	the three impostors arthur machen
+1816	m	384	Wandering ghosts	F. Marion Crawford	wandering ghosts f marion crawford
+1817	m	166	Green Tea	Joseph Sheridan Le Fanu	green tea joseph sheridan le fanu
+1818	m	340	Border Ghost Stories	Howard Pease	border ghost stories howard pease
+1819	m	509	The Room in the Tower, and Other Stories	E. F. Benson	the room in tower and other stories e f benson
+1820	m	427	Visible and Invisible	E. F. Benson	visible and invisible e f benson
+1821	m	331	The Old English Baron	Clara Reeve	the old english baron clara reeve
+1822	m	118	Present at a Hanging and Other Ghost Stories	Ambrose Bierce	present at a hanging and other ghost stories ambrose bierce
+1823	m	450	Day and Night Stories	Algernon Blackwood	day and night stories algernon blackwood
+1824	m	654	John Silence, Physician Extraordinary	Algernon Blackwood	john silence physician extraordinary algernon blackwood
+1825	m	244	The Wind in the Rose-Bush, and Other Stories of the Supernatural	Mary Eleanor Wilkins Freeman	the wind in rose bush and other stories of supernatural mary eleanor wilkins freeman
+1826	m	613	Round the Fire Stories	Arthur Conan Doyle	round the fire stories arthur conan doyle
+1827	m	29	The Mummy's Foot	Théophile Gautier	the mummys foot theophile gautier mummy s
+1828	m	785	The Lady of the Shroud	Bram Stoker	the lady of shroud bram stoker
+1829	m	156	The Abbot's Ghost, or Maurice Treherne's Temptation	Louisa May Alcott	the abbots ghost or maurice trehernes temptation louisa may alcott abbot s treherne
+1830	m	343	Four Weird Tales	Algernon Blackwood	four weird tales algernon blackwood
+1831	m	203	Nightmare Abbey	Thomas Love Peacock	nightmare abbey thomas love peacock
+1832	m	59	The Haunter of the Dark	H. P. Lovecraft	the haunter of dark h p lovecraft
+1833	m	284	The Ghost-Seer	Friedrich Schiller	the ghost seer friedrich schiller
+1834	m	66	The Haunted and the Haunters	Edward Bulwer Lytton Lytton	the haunted and haunters edward bulwer lytton
+1835	m	294	The Lost Stradivarius	John Meade Falkner	the lost stradivarius john meade falkner
+1836	m	362	The Bell in the Fog and Other Stories	Gertrude Franklin Horn Atherton	the bell in fog and other stories gertrude franklin horn atherton
+1837	m	50	The Tapestried Chamber, and Death of the Laird's Jock	Walter Scott	the tapestried chamber and death of lairds jock walter scott laird s
+1838	m	66	The Thing on the Door-step	H. P. Lovecraft	the thing on door step h p lovecraft
+1839	m	551	The Wolf-Leader	Alexandre Dumas	the wolf leader alexandre dumas
+1840	m	412	The Mystery of Choice	Robert W. Chambers	the mystery of choice robert w chambers
+1841	m	855	The Phantom Ship	Frederick Marryat	the phantom ship frederick marryat
+1842	m	51	The Lurking Fear	H. P. Lovecraft	the lurking fear h p lovecraft
+1843	m	316	The Uninhabited House	J. H. Riddell	the uninhabited house j h riddell
+1844	m	28	To Be Read at Dusk	Charles Dickens	to be read at dusk charles dickens
+1845	m	125	The White People	Frances Hodgson Burnett	the white people frances hodgson burnett
+1846	m	388	The Watcher, and Other Weird Stories	Joseph Sheridan Le Fanu	the watcher and other weird stories joseph sheridan le fanu
+1847	m	22	Cool air	H. P. Lovecraft	cool air h p lovecraft
+1848	m	22	The festival	H. P. Lovecraft	the festival h p lovecraft
+1849	m	312	The Ghost Ship	Richard Middleton	the ghost ship richard middleton
+1850	m	424	Knock, Knock, Knock and Other Stories	Ivan Sergeevich Turgenev	knock and other stories ivan sergeevich turgenev
+1851	m	370	The Thing from the Lake	Eleanor M. Ingram	the thing from lake eleanor m ingram
+1852	m	56	Kerfol	Edith Wharton	kerfol edith wharton
+1853	m	241	The Stoneground Ghost Tales	E. G. Swain	the stoneground ghost tales e g swain
+1854	m	80	Madam Crowl's Ghost and the Dead Sexton	Joseph Sheridan Le Fanu	madam crowls ghost and the dead sexton joseph sheridan le fanu crowl s
+1855	m	147	The Shape of Fear	Elia Wilkinson Peattie	the shape of fear elia wilkinson peattie
+1856	m	312	The Scarecrow, and Other Stories	G. Ranger Wormser	the scarecrow and other stories g ranger wormser
+1857	m	308	Tom Ossington's Ghost	Richard Marsh	tom ossingtons ghost richard marsh ossington s
+1858	m	378	Uncanny Stories	May Sinclair	uncanny stories may sinclair
+1859	m	188	From Whose Bourne	Robert Barr	from whose bourne robert barr
+1860	m	750	A Book of Ghosts	S. Baring-Gould	a book of ghosts s baring gould
+1861	m	67	Told After Supper	Jerome K. Jerome	told after supper jerome k
+1862	m	690	Tales of Terror	Dick Donovan	tales of terror dick donovan
+1863	m	412	The Ghost of Charlotte Cray, and Other Stories	Florence Marryat	the ghost of charlotte cray and other stories florence marryat
+1864	m	295	The Sociable Ghost	Olive Harper	the sociable ghost olive harper
+1865	m	32	Pickman's model	H. P. Lovecraft	pickmans model h p lovecraft pickman s
+1866	m	33	The temple	H. P. Lovecraft	the temple h p lovecraft
+1867	m	332	Hauntings	Vernon Lee	hauntings vernon lee
+1868	m	596	Tales of Men and Ghosts	Edith Wharton	tales of men and ghosts edith wharton
+1869	m	32	Dig Me No Grave	Robert E. Howard	dig me no grave robert e howard
+1870	m	333	Twenty-Five Ghost Stories	W. Bob Holland	twenty five ghost stories w bob holland
+1871	m	393	Fiends, Ghosts, and Sprites	John Netten Radcliffe	fiends ghosts and sprites john netten radcliffe
+1872	m	486	The Lodger	Marie Belloc Lowndes	the lodger marie belloc lowndes
+1873	m	446	The Red Thumb Mark	R. Austin Freeman	the red thumb mark r austin freeman
+1874	m	494	John Thorndyke's Cases	R. Austin Freeman	john thorndykes cases r austin freeman thorndyke s
+1875	m	452	The Old Man in the Corner	Emmuska Orczy Orczy	the old man in corner emmuska orczy
+1876	m	493	The Crystal Stopper	Maurice Leblanc	the crystal stopper maurice leblanc
+1877	m	435	The Blonde Lady	Maurice Leblanc	the blonde lady maurice leblanc
+1878	m	326	Raffles	E. W. Hornung	raffles e w hornung
+1879	m	560	The Mystery of a Hansom Cab	Fergus Hume	the mystery of a hansom cab fergus hume
+1880	m	875	The Law and the Lady	Wilkie Collins	the law and lady wilkie collins
+1881	m	548	The Golden Slipper, and Other Problems for Violet Strange	Anna Katharine Green	the golden slipper and other problems for violet strange anna katharine green
+1882	m	65	The Adventure of the Bruce-Partington Plans	Arthur Conan Doyle	the adventure of bruce partington plans arthur conan doyle
+1883	m	37	The Adventure of the Dying Detective	Arthur Conan Doyle	the adventure of dying detective arthur conan doyle
+1884	m	137	Tom Sawyer, Detective	Mark Twain	tom sawyer detective mark twain
+1885	f	294	The Lost Princess of Oz	L. Frank Baum	the lost princess of oz l frank baum
+1886	f	379	The Patchwork Girl of Oz	L. Frank Baum	the patchwork girl of oz l frank baum
+1887	f	263	The Magic of Oz	L. Frank Baum	the magic of oz l frank baum
+1888	f	313	Tik-Tok of Oz	L. Frank Baum	tik tok of oz l frank baum
+1889	f	292	The Scarecrow of Oz	L. Frank Baum	the scarecrow of oz l frank baum
+1890	f	280	The Tin Woodman of Oz	L. Frank Baum	the tin woodman of oz l frank baum
+1891	f	254	Glinda of Oz	L. Frank Baum	glinda of oz l frank baum
+1892	f	253	Queen Zixi of Ix	L. Frank Baum	queen zixi of ix l frank baum
+1893	f	216	The Master Key	L. Frank Baum	the master key l frank baum
+1894	f	200	American Fairy Tales	L. Frank Baum	american fairy tales l frank baum
+1895	f	281	Mother Goose in Prose	L. Frank Baum	mother goose in prose l frank baum
+1896	f	552	The Orange Fairy Book	Andrew Lang	the orange fairy book andrew lang
+1897	f	537	The Crimson Fairy Book	Andrew Lang	the crimson fairy book andrew lang
+1898	f	553	The Lilac Fairy Book	Andrew Lang	the lilac fairy book andrew lang
+1899	f	540	The Brown Fairy Book	Andrew Lang	the brown fairy book andrew lang
+1900	f	551	The Olive Fairy Book	Andrew Lang	the olive fairy book andrew lang
+1901	f	551	The Grey Fairy Book	Andrew Lang	the grey fairy book andrew lang
+1902	f	387	More English Fairy Tales	Joseph Jacobs	more english fairy tales joseph jacobs
+1903	f	427	Indian Fairy Tales	Joseph Jacobs	indian fairy tales joseph jacobs
+1904	f	387	More Celtic Fairy Tales	Joseph Jacobs	more celtic fairy tales joseph jacobs
+1905	f	728	Fairy and Folk Tales of the Irish Peasantry	W. B. Yeats	fairy and folk tales of the irish peasantry w b yeats
+1906	f	638	The Chinese Fairy Book	Richard Wilhelm	the chinese fairy book richard wilhelm
+1907	f	198	Viking Tales	Jennie Hall	viking tales jennie hall
+1908	f	289	In the Days of Giants	Abbie Farwell Brown	in the days of giants abbie farwell brown
+1909	f	687	A Wonder Book and Tanglewood Tales, for Girls and Boys	Nathaniel Hawthorne	a wonder book and tanglewood tales for girls boys nathaniel hawthorne
+1910	f	428	The High Deeds of Finn, and Other Bardic Romances of Ancient Ireland	T. W. Rolleston	the high deeds of finn and other bardic romances ancient ireland t w rolleston
+1911	f	394	The Knights of the Round Table	William Henry Frost	the knights of round table william henry frost
+1912	f	415	Stories from the Odyssey	H. L. Havell	stories from the odyssey h l havell
+1913	f	403	Mother's Nursery Tales	Katharine Pyle	mothers nursery tales katharine pyle mother s
+1914	f	289	Dutch Fairy Tales for Young Folks	William Elliot Griffis	dutch fairy tales for young folks william elliot griffis
+1915	f	339	Belgian Fairy Tales	William Elliot Griffis	belgian fairy tales william elliot griffis
+1916	f	258	Korean Tales	Horace Newton Allen	korean tales horace newton allen
+1917	f	342	Shadowings	Lafcadio Hearn	shadowings lafcadio hearn
+1918	f	251	Kotto	Lafcadio Hearn	kotto lafcadio hearn
+1919	f	596	Myths and Legends of Ancient Egypt	Lewis Spence	myths and legends of ancient egypt lewis spence
+1920	f	719	The Myths of Mexico & Peru	Lewis Spence	the myths of mexico peru lewis spence
+1921	f	222	The Celtic Twilight	W. B. Yeats	the celtic twilight w b yeats
+1922	f	534	Fairy Legends and Traditions of the South of Ireland	Thomas Crofton Croker	fairy legends and traditions of the south ireland thomas crofton croker
+1923	f	1063	Ancient Legends, Mystic Charms & Superstitions of Ireland	Lady Wilde	ancient legends mystic charms superstitions of ireland lady wilde
+1924	f	371	The Magic City	E. Nesbit	the magic city e nesbit
+1925	f	184	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik	the little lame prince and his travelling cloak dinah maria mulock craik
+1926	f	25	The Magic Fishbone	Charles Dickens	the magic fishbone charles dickens
+1927	f	454	Rewards and Fairies	Rudyard Kipling	rewards and fairies rudyard kipling
+1928	f	850	What the Moon Saw	H. C. Andersen	what the moon saw h c andersen
+1929	f	64	The King of the Golden River	John Ruskin	the king of golden river john ruskin
+1930	f	491	Sylvie and Bruno Concluded (Illustrated)	Lewis Carroll	sylvie and bruno concluded illustrated lewis carroll
+1931	f	337	The Crock of Gold	James Stephens	the crock of gold james stephens
+1932	f	333	The Marvellous Land of Snergs	E. A. Wyke-Smith	the marvellous land of snergs e a wyke smith
+1933	f	357	Russian Fairy Tales from the Skazki of Polevoi	P. Polevoi	russian fairy tales from the skazki of polevoi p
+1934	f	143	Folk Tales from the Russian	Verra Xenophontovna Kalamatiano de Blumenthal	folk tales from the russian verra xenophontovna kalamatiano de blumenthal
+1935	f	370	Europa's Fairy Book	Joseph Jacobs	europas fairy book joseph jacobs europa s
+1936	f	115	Old Indian Legends	Zitkala-Sa	old indian legends zitkala sa
+1937	f	228	The History of Caliph Vathek	William Beckford	the history of caliph vathek william beckford
+1938	f	66	The Angels of Mons	Arthur Machen	the angels of mons arthur machen
+1939	f	336	The Spook Ballads	William Theodore Parkes	the spook ballads william theodore parkes
+1940	c	185	The Real Mother Goose	Blanche Fisher Wright	the real mother goose blanche fisher wright
+1941	c	10	The Little Red Hen	Florence White Williams	the little red hen florence white williams
+1942	c	228	Dream Days	Kenneth Grahame	dream days kenneth grahame
+1943	c	302	What Katy Did	Susan Coolidge	what katy did susan coolidge
+1944	c	413	Dear Enemy	Jean Webster	dear enemy jean webster
+1945	c	486	Freckles	Gene Stratton-Porter	freckles gene stratton porter
+1946	c	594	The Lost Prince	Frances Hodgson Burnett	the lost prince frances hodgson burnett
+1947	c	508	Beautiful Joe	Marshall Saunders	beautiful joe marshall saunders
+1948	c	283	The Peterkin Papers	Lucretia P. Hale	the peterkin papers lucretia p hale
+1949	c	20	The Tale of the Pie and the Patty Pan	Beatrix Potter	the tale of pie and patty pan beatrix potter
+1950	c	169	Otto of the Silver Hand	Howard Pyle	otto of the silver hand howard pyle
+1951	c	415	Men of Iron	Howard Pyle	men of iron howard pyle
+1952	c	13	A Cat Book	E. V. Lucas	a cat book e v lucas
+1953	s	551	The Lost Continent	C. J. Cutcliffe Hyne	the lost continent c j cutcliffe hyne
+1954	s	613	The Purple Cloud	M. P. Shiel	the purple cloud m p shiel
+1955	s	602	The War in the Air	H. G. Wells	the war in air h g wells
+1956	s	439	Twelve Stories and a Dream	H. G. Wells	twelve stories and a dream h g wells
+1957	s	472	The Plattner Story, and Others	H. G. Wells	the plattner story and others h g wells
+1958	s	351	Pellucidar	Edgar Rice Burroughs	pellucidar edgar rice burroughs
+1959	s	742	Last and First Men	Olaf Stapledon	last and first men olaf stapledon
+1960	s	566	The Ship of Ishtar	Abraham Merritt	the ship of ishtar abraham merritt
+1961	s	1044	The Mummy! A Tale of the Twenty-Second Century	Mrs. Loudon	the mummy a tale of twenty second century mrs loudon
+1962	s	507	After London	Richard Jefferies	after london richard jefferies
+1963	s	229	Before Adam	Jack London	before adam jack london
+1964	s	615	The Jacket (The Star-Rover)	Jack London	the jacket star rover jack london
+1965	a	1031	In Search of the Castaways	Jules Verne	in search of the castaways jules verne
+1966	a	686	Ayesha, the Return of She	H. Rider Haggard	ayesha the return of she h rider haggard
+1967	a	611	Allan Quatermain	H. Rider Haggard	allan quatermain h rider haggard
+1968	a	632	The Frozen Pirate	William Clark Russell	the frozen pirate william clark russell
+1969	a	734	The sea-hawk	Rafael Sabatini	the sea hawk rafael sabatini
+1970	a	584	The Lone Star Ranger	Zane Grey	the lone star ranger zane grey
+1971	n	413	Three Men on the Bummel	Jerome K. Jerome	three men on the bummel jerome k
+1972	n	246	The Idle Thoughts of an Idle Fellow	Jerome K. Jerome	the idle thoughts of an fellow jerome k
+1973	n	189	The Cricket on the Hearth	Charles Dickens	the cricket on hearth charles dickens
+1974	n	972	The Last Days of Pompeii	Edward Bulwer Lytton Lytton	the last days of pompeii edward bulwer lytton
+1975	n	56	The Story of the Other Wise Man	Henry Van Dyke	the story of other wise man henry van dyke
+1976	n	89	Extract from Captain Stormfield's Visit to Heaven	Mark Twain	extract from captain stormfields visit to heaven mark twain stormfield s
+1977	n	751	Billy Budd	Herman Melville	billy budd herman melville
+1978	n	350	Sunshine Sketches of a Little Town	Stephen Leacock	sunshine sketches of a little town stephen leacock
+1979	c	6	A Visit From Saint Nicholas	Clement Clarke Moore	a visit from saint nicholas clement clarke moore
+1980	w	575	The Ghost World	T. F. Thiselton-Dyer	the ghost world t f thiselton dyer
+1981	w	489	The Book of Dreams and Ghosts	Andrew Lang	the book of dreams and ghosts andrew lang
+1982	w	392	Real Ghost Stories	W. T. Stead	real ghost stories w t stead
+1983	w	537	Ghosts I Have Seen, and Other Psychic Experiences	Violet Tweedale	ghosts i have seen and other psychic experiences violet tweedale
+1984	w	1019	The Night-Side of Nature	Catherine Crowe	the night side of nature catherine crowe
+1985	w	202	An Adventure	C. A. E. Moberly	an adventure c a e moberly
+1986	w	105	The Haunted House	Walter Hubbell	the haunted house walter hubbell
+1987	w	228	Vampires and Vampirism	Dudley Wright	vampires and vampirism dudley wright
+1988	w	788	Mythical Monsters	Charles Gould	mythical monsters charles gould
+1989	w	422	Sea Monsters Unmasked, and Sea Fables Explained	Henry Lee	sea monsters unmasked and fables explained henry lee
+1990	w	563	Curious Creatures in Zoology	John Ashton	curious creatures in zoology john ashton
+1991	w	908	Atlantis	Ignatius Donnelly	atlantis ignatius donnelly
+1992	w	755	The Book of Buried Treasure	Ralph Delahaye Paine	the book of buried treasure ralph delahaye paine
+1993	w	323	Curiosities of the Sky	Garrett Putman Serviss	curiosities of the sky garrett putman serviss
+1994	w	193	The Secret Commonwealth of Elves, Fauns & Fairies	Robert Kirk	the secret commonwealth of elves fauns fairies robert kirk
