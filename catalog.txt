@@ -1930,3 +1930,5 @@
 1992	w	755	The Book of Buried Treasure	Ralph Delahaye Paine	the book of buried treasure ralph delahaye paine
 1993	w	323	Curiosities of the Sky	Garrett Putman Serviss	curiosities of the sky garrett putman serviss
 1994	w	193	The Secret Commonwealth of Elves, Fauns & Fairies	Robert Kirk	the secret commonwealth of elves fauns fairies robert kirk
+1995	n	1691	Ulysses	James Joyce	ulysses james joyce
+1996	c	158	Winnie-the-Pooh	A. A. Milne	winnie the pooh a milne
